@@ -64,6 +64,7 @@
        "quote": "The winner of the hackathon, Trust Loop, clinched first place",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 30000000,
         "currency": "NGN",
         "state": "awarded",
@@ -88,6 +89,7 @@
        ],
        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
        "prize": {
+        "kind": "cash",
         "amount": 10000000,
         "currency": "NGN",
         "state": "awarded",
@@ -111,6 +113,7 @@
        ],
        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
        "prize": {
+        "kind": "cash",
         "amount": 10000000,
         "currency": "NGN",
         "state": "awarded",
@@ -134,6 +137,7 @@
        ],
        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
        "prize": {
+        "kind": "cash",
         "amount": 10000000,
         "currency": "NGN",
         "state": "awarded",
@@ -157,6 +161,7 @@
        ],
        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
        "prize": {
+        "kind": "cash",
         "amount": 10000000,
         "currency": "NGN",
         "state": "awarded",

@@ -56,6 +56,7 @@
        "quote": "We’re thrilled to announce NoteNest as the winner of the Port Harcourt Tech Expo 2025 Hackathon, taking home a grand cash prize of ₦5,000,000!",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 5000000,
         "currency": "NGN",
         "state": "awarded",
@@ -106,6 +107,7 @@
        "quote": "MiGrid took the top prize, walking away with ₦5 million in cash",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 5000000,
         "currency": "NGN",
         "state": "awarded",

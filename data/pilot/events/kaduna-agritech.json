@@ -66,6 +66,7 @@
        "quote": "Futura Agric has emerged as the winner of the inaugural Kaduna Agritech Hackathon 2025!",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 2000000,
         "currency": "NGN",
         "state": "awarded",

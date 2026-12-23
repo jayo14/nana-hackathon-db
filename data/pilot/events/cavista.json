@@ -76,6 +76,7 @@
        "quote": "Winner, 1st Place Prize money — Cavista Hackathon 2024",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 1000000,
         "currency": "NGN",
         "state": "awarded",
@@ -103,6 +104,7 @@
        "quote": "Winner, 2nd Place Prize money — Cavista Hackathon 2024",
        "rank": 2,
        "prize": {
+        "kind": "cash",
         "amount": 750000,
         "currency": "NGN",
         "state": "awarded",
@@ -130,6 +132,7 @@
        "quote": "Winner, 3rd Place Prize money — Cavista Hackathon 2024",
        "rank": 3,
        "prize": {
+        "kind": "cash",
         "amount": 500000,
         "currency": "NGN",
         "state": "awarded",
@@ -257,6 +260,7 @@
        "quote": "Team Stark Underflow clinched the N2 million prize",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 2000000,
         "currency": "NGN",
         "state": "awarded",
@@ -283,6 +287,7 @@
        "quote": "Team Stark Underflow from LASUSTECH coming tops. The second-place winner was Team Trendsetters, from UNILAG, with prize money of N1 million and Team TechStars",
        "rank": 2,
        "prize": {
+        "kind": "cash",
         "amount": 1000000,
         "currency": "NGN",
         "state": "awarded",
@@ -309,6 +314,7 @@
        "quote": "Team Stark Underflow from LASUSTECH coming tops. The second-place winner was Team Trendsetters, from UNILAG, with prize money of N1 million and Team TechStars",
        "rank": 3,
        "prize": {
+        "kind": "cash",
         "amount": 500000,
         "currency": "NGN",
         "state": "awarded",
@@ -349,6 +355,7 @@
        "quote": "ByteBros, from Lagos State University (LASU), Ojo, emerged winner",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 2000000,
         "currency": "NGN",
         "state": "awarded",
@@ -378,6 +385,7 @@
        "quote": "team Mannalon from Pan Atlantic University (PAU), Ajah and Nibble from the Lagos State University of Science and Technology ( LASUSTECH), Ikorodu, emerged in second and third positions",
        "rank": 2,
        "prize": {
+        "kind": "cash",
         "amount": 1000000,
         "currency": "NGN",
         "state": "awarded",
@@ -406,6 +414,7 @@
        "quote": "team Mannalon from Pan Atlantic University (PAU), Ajah and Nibble from the Lagos State University of Science and Technology ( LASUSTECH), Ikorodu, emerged in second and third positions",
        "rank": 3,
        "prize": {
+        "kind": "cash",
         "amount": 500000,
         "currency": "NGN",
         "state": "awarded",

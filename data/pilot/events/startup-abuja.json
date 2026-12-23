@@ -46,6 +46,7 @@
        "quote": "Grand Winner: OneClick-Med",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 5000000,
         "currency": "NGN",
         "state": "awarded",
@@ -70,6 +71,7 @@
        "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package.",
        "rank": 2,
        "prize": {
+        "kind": "in_kind",
         "amount": 8000000,
         "currency": "NGN",
         "state": "announced",
@@ -95,6 +97,7 @@
        "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package.",
        "rank": 3,
        "prize": {
+        "kind": "in_kind",
         "amount": 7000000,
         "currency": "NGN",
         "state": "announced",
@@ -119,6 +122,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "announced",
@@ -143,6 +147,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "awarded",
@@ -167,6 +172,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "announced",
@@ -191,6 +197,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "awarded",
@@ -215,6 +222,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "awarded",
@@ -239,6 +247,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "announced",
@@ -263,6 +272,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "awarded",
@@ -287,6 +297,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "awarded",
@@ -311,6 +322,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "announced",
@@ -335,6 +347,7 @@
        ],
        "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
        "prize": {
+        "kind": "cash",
         "amount": 200000,
         "currency": "NGN",
         "state": "announced",

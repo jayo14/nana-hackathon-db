@@ -67,6 +67,7 @@
        "quote": "Team Growdex emerged as the overall winner",
        "rank": 1,
        "prize": {
+        "kind": "investment",
         "amount": 5000,
         "currency": "USD",
         "state": "announced",
@@ -95,6 +96,7 @@
        "quote": "came second and won $3,500 investment grant",
        "rank": 2,
        "prize": {
+        "kind": "investment",
         "amount": 3500,
         "currency": "USD",
         "state": "announced",
@@ -123,6 +125,7 @@
        "quote": "came third and got US$2,500 investment grant",
        "rank": 3,
        "prize": {
+        "kind": "investment",
         "amount": 2500,
         "currency": "USD",
         "state": "announced",
@@ -152,6 +155,7 @@
        "rank": 1,
        "category": "DeepTech",
        "prize": {
+        "kind": "investment",
         "amount": 2500,
         "currency": "USD",
         "state": "announced",

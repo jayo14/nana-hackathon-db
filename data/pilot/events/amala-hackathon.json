@@ -49,6 +49,7 @@
        "quote": "We are proud to announce Team PRL",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 2000000,
         "currency": "NGN",
         "state": "awarded",

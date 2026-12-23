@@ -64,6 +64,7 @@
        "quote": "First Place: Capriko | ₦2,500,000",
        "rank": 1,
        "prize": {
+        "kind": "cash",
         "amount": 2500000,
         "currency": "NGN",
         "state": "awarded",
@@ -92,6 +93,7 @@
        "quote": "Second Place: Vital Tag | ₦1,500,000",
        "rank": 2,
        "prize": {
+        "kind": "cash",
         "amount": 1500000,
         "currency": "NGN",
         "state": "awarded",
@@ -120,6 +122,7 @@
        "quote": "Third Place: Maths Genius | ₦1,000,000",
        "rank": 3,
        "prize": {
+        "kind": "cash",
         "amount": 1000000,
         "currency": "NGN",
         "state": "awarded",
