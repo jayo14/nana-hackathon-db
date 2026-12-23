@@ -1,0 +1,47 @@
+x-app: &app
+  build:
+    context: .
+    dockerfile: docker/Dockerfile
+  env_file: .env
+  environment:
+    NHI_DATABASE_URL: postgresql+psycopg://nhi:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@db:5432/nhi
+    NHI_REDIS_URL: redis://redis:6379/0
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: nhi
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: nhi
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nhi"]
+      interval: 5s
+      retries: 10
+  redis:
+    image: redis:7
+  migrate:
+    <<: *app
+    command: alembic upgrade head
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    <<: *app
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  worker:
+    <<: *app
+    command: celery -A app.workers.celery_app worker --loglevel=info
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      redis: {condition: service_started}
+  beat:
+    <<: *app
+    command: celery -A app.workers.celery_app beat --loglevel=info --schedule=/tmp/celerybeat-schedule
+    depends_on:
+      redis: {condition: service_started}
+
+volumes:
+  pgdata:
