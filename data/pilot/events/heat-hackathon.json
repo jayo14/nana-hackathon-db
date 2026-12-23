@@ -1,0 +1,114 @@
+{
+ "id": "heat-hackathon",
+ "hackathon": {
+  "name": "HEAT Hackathon"
+ },
+ "sources": {
+  "kasitda": {
+   "url": "https://kasitda.kn.gov.ng/programmes/heat-hackathon-2025",
+   "authority": "official"
+  },
+  "newsworth": {
+   "url": "https://www.newsworthmagazine.com/2025/10/kano-startups-secure-50000-cloud-support/",
+   "authority": "independent"
+  },
+  "punch": {
+   "url": "https://punchng.com/kano-secures-50000-to-drive-startups-digital-programme/",
+   "authority": "independent"
+  },
+  "edu": {
+   "authority": "personal",
+   "url_withheld": true
+  },
+  "def": {
+   "authority": "personal",
+   "url_withheld": true
+  }
+ },
+ "organisers": [
+  {
+   "name": "Kano State Information Technology Development Agency",
+   "role": "host",
+   "src": "punch",
+   "quote": "Kano State Information Technology Development Agency secured $50,000 worth of cloud credits for top-performing startups"
+  },
+  {
+   "name": "CloudPlexo",
+   "role": "sponsor",
+   "src": "newsworth",
+   "quote": "through a partnership with CloudPlexo, an Amazon AWS partner"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "state": "Kano",
+   "src": "newsworth",
+   "quote": "held on October 11 at the E-Health Africa Auditorium in Kano",
+   "entries": [
+    {
+     "src": "edu",
+     "quote": "I'm proud to say we finished in 3rd place",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "edu"
+       ],
+       "quote": "I'm proud to say we finished in 3rd place",
+       "rank": 3
+      }
+     ],
+     "team": "EduTrack",
+     "project": "EduTrack"
+    },
+    {
+     "src": "def",
+     "quote": "Defensera for securing the seventh position (7th) from the top 10 winners",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "def"
+       ],
+       "quote": "Defensera for securing the seventh position (7th) from the top 10 winners",
+       "rank": 7
+      }
+     ],
+     "team": "Defensera",
+     "project": "Defensera"
+    }
+   ],
+   "city": "Kano",
+   "venue": "E-Health Africa Auditorium",
+   "start_date": "2025-10-11",
+   "format": "physical",
+   "team_count": 36
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2025",
+   "field": "team_count",
+   "note": "Participant posts and news give different team counts.",
+   "claims": [
+    {
+     "value": 36,
+     "src": "punch",
+     "quote": "brought together 36 teams of innovators"
+    },
+    {
+     "value": 20,
+     "src": "def",
+     "quote": "from the top 10 winners out of the 20 startups participated"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "first and second place",
+  "judges named by the organiser",
+  "most of the top ten"
+ ]
+}

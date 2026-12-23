@@ -1,0 +1,141 @@
+{
+ "id": "ph-tech-expo",
+ "hackathon": {
+  "name": "Port Harcourt Tech Expo Hackathon",
+  "recurrence": "annual"
+ },
+ "sources": {
+  "phx-post": {
+   "url": "https://www.linkedin.com/posts/port-harcourt-tech-expo-99457428b_phtechexpo2025-hackathon-innovation-activity-7362158118794842112-n6Vd",
+   "authority": "official"
+  },
+  "techblit": {
+   "url": "https://www.techblit.com/phtechexpo-2026-just-proved-port-harcourt-is-serious-about-tech",
+   "authority": "independent"
+  },
+  "techeleqt": {
+   "authority": "personal",
+   "url_withheld": true
+  },
+  "gh-migrid": {
+   "url": "https://github.com/emughki4/MiGrid_PHTechExpo_Hackathon",
+   "authority": "repository"
+  }
+ },
+ "organisers": [
+  {
+   "name": "TechNexus Limited",
+   "role": "host",
+   "src": "techblit",
+   "quote": "organised by TechNexus Limited in partnership with the Niger Delta Development Commission"
+  },
+  {
+   "name": "Niger Delta Development Commission",
+   "role": "partner",
+   "src": "techblit",
+   "quote": "in partnership with the Niger Delta Development Commission"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "state": "Rivers",
+   "src": "phx-post",
+   "quote": "Port Harcourt Tech Expo 2025 Hackathon",
+   "entries": [
+    {
+     "src": "phx-post",
+     "quote": "We’re thrilled to announce NoteNest as the winner of the Port Harcourt Tech Expo 2025 Hackathon, taking home a grand cash prize of ₦5,000,000!",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "phx-post"
+       ],
+       "quote": "We’re thrilled to announce NoteNest as the winner of the Port Harcourt Tech Expo 2025 Hackathon, taking home a grand cash prize of ₦5,000,000!",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "phx-post"
+        ],
+        "quote": "We’re thrilled to announce NoteNest as the winner of the Port Harcourt Tech Expo 2025 Hackathon, taking home a grand cash prize of ₦5,000,000!"
+       }
+      }
+     ],
+     "team": "NoteNest",
+     "project": "NoteNest"
+    },
+    {
+     "src": "techeleqt",
+     "quote": "AgroBridge was discovered to not just be an e-commerce platform",
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "techeleqt"
+       ],
+       "quote": "AgroBridge was discovered to not just be an e-commerce platform"
+      }
+     ],
+     "project": "AgroBridge"
+    }
+   ],
+   "city": "Port Harcourt",
+   "format": "physical"
+  },
+  {
+   "label": "2026",
+   "year": 2026,
+   "state": "Rivers",
+   "src": "techblit",
+   "quote": "on June 11 and 12, 2026",
+   "entries": [
+    {
+     "src": "techblit",
+     "quote": "MiGrid took the top prize, walking away with ₦5 million in cash",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "techblit"
+       ],
+       "quote": "MiGrid took the top prize, walking away with ₦5 million in cash",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techblit"
+        ],
+        "quote": "MiGrid took the top prize, walking away with ₦5 million in cash"
+       }
+      }
+     ],
+     "repository": "https://github.com/emughki4/MiGrid_PHTechExpo_Hackathon",
+     "team": "MiGrid",
+     "project": "MiGrid"
+    }
+   ],
+   "city": "Port Harcourt",
+   "venue": "EUI Events Centre",
+   "start_date": "2026-06-11",
+   "end_date": "2026-06-12",
+   "format": "physical",
+   "theme": "Syntropy"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "judges",
+  "2025 dates and venue",
+  "runners-up in both editions",
+  "editions before 2025 (a post mentions a previous winner)"
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "id": "ogun-innovate",
+ "hackathon": {
+  "name": "Ogun Innovate Hackathon",
+  "aliases": [
+   "Nobus Cloud Hackathon"
+  ]
+ },
+ "sources": {
+  "nobus": {
+   "url": "https://nobus.io/blog/posts/nobus-cloud-champions-young-innovators-through-first-hackathon-in-partnership-with-the-ogun-digital-summit",
+   "authority": "official"
+  },
+  "secondarycity": {
+   "url": "https://secondarycity.tech/news/three-teams-5-million-meet-the-winners-of-ogun-innovate-hackathon-2026",
+   "authority": "independent"
+  },
+  "sct-post": {
+   "url": "https://www.linkedin.com/posts/secondary-city-tech_at-the-ogun-innovate-hackathon-part-of-ogun-activity-7534955443811540993-WRvR",
+   "authority": "personal"
+  },
+  "site": {
+   "url": "https://www.ogundigitalsummit.com/hackathon",
+   "authority": "official"
+  },
+  "gh-ego": {
+   "url": "https://github.com/nevodesigns/egotrack-ods26",
+   "authority": "repository"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Ogun Digital Summit",
+   "role": "host",
+   "src": "site",
+   "quote": "Ogun Digital Summit"
+  },
+  {
+   "name": "Nobus Cloud",
+   "role": "sponsor",
+   "src": "nobus",
+   "quote": "the first edition of the Nobus Cloud Hackathon, hosted in partnership with Ogun Digital Summit"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "state": "Ogun",
+   "src": "site",
+   "quote": "Ogun Tech Hub, Kobape November 25, 2026",
+   "entries": [
+    {
+     "src": "nobus",
+     "quote": "First Place: Capriko | ₦2,500,000",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "nobus",
+        "secondarycity",
+        "sct-post"
+       ],
+       "quote": "First Place: Capriko | ₦2,500,000",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "nobus",
+         "secondarycity"
+        ],
+        "quote": "First Place: Capriko | ₦2,500,000"
+       }
+      }
+     ],
+     "team": "Team 200",
+     "project": "Capriko"
+    },
+    {
+     "src": "nobus",
+     "quote": "Second Place: Vital Tag | ₦1,500,000",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "nobus",
+        "secondarycity",
+        "sct-post"
+       ],
+       "quote": "Second Place: Vital Tag | ₦1,500,000",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 1500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "nobus",
+         "secondarycity"
+        ],
+        "quote": "Second Place: Vital Tag | ₦1,500,000"
+       }
+      }
+     ],
+     "team": "Team Vital Tag",
+     "project": "Vital Tag"
+    },
+    {
+     "src": "nobus",
+     "quote": "Third Place: Maths Genius | ₦1,000,000",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "nobus",
+        "secondarycity",
+        "sct-post"
+       ],
+       "quote": "Third Place: Maths Genius | ₦1,000,000",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "nobus",
+         "secondarycity"
+        ],
+        "quote": "Third Place: Maths Genius | ₦1,000,000"
+       }
+      }
+     ],
+     "team": "MathGenius",
+     "project": "MathGenius"
+    },
+    {
+     "src": "gh-ego",
+     "quote": "Built live at the Ogun Innovate Hackathon, 25 Nov 2026.",
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "gh-ego"
+       ],
+       "quote": "Built live at the Ogun Innovate Hackathon, 25 Nov 2026."
+      }
+     ],
+     "repository": "https://github.com/nevodesigns/egotrack-ods26",
+     "project": "EgoTrack"
+    }
+   ],
+   "city": "Abeokuta",
+   "venue": "Ogun Tech Hub, Kobape",
+   "start_date": "2026-11-25",
+   "format": "physical",
+   "team_count": 50
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2026",
+   "field": "event_name",
+   "note": "The sponsor calls the same event by its own name.",
+   "claims": [
+    {
+     "value": "Nobus Cloud Hackathon",
+     "src": "nobus",
+     "quote": "This was the first edition of the Nobus Cloud Hackathon"
+    },
+    {
+     "value": "Ogun Innovate Hackathon",
+     "src": "secondarycity",
+     "quote": "The Ogun Innovate Hackathon formed part of the wider Ogun Digital Summit 2026"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "team members (only social handles found, on a mirror of X that was not used)",
+  "the rest of the judging panel"
+ ]
+}

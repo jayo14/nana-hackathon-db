@@ -4,7 +4,7 @@ import uuid
 from datetime import date
 from decimal import Decimal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from app.models.enums import EventFormat, Maturity, NigeriaLink, PlacementType, PrizeState
 
@@ -119,9 +119,15 @@ class ProjectArtifactCreate(Create):
 
 class SubmissionCreate(Create):
     edition_id: uuid.UUID
-    project_id: uuid.UUID
+    project_id: uuid.UUID | None = None
     team_id: uuid.UUID | None = None
     track_id: uuid.UUID | None = None
+
+    @model_validator(mode="after")
+    def names_an_entrant(self):
+        if not (self.project_id or self.team_id):
+            raise ValueError("A submission needs a project or a team")
+        return self
 
 
 class ResultCreate(Create):

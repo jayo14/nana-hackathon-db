@@ -35,3 +35,9 @@ Operational tables: `candidates`, `research_jobs`, `review_tasks`, `merge_histor
 - A rank only on overall, category or track placements; a category award must be named.
 - A prize amount needs a currency.
 - Foreign keys restrict deletion. The API has no delete endpoints.
+
+## Entries without a known project
+
+`submissions.project_id` is optional so a named team can hold a result before anyone knows what it built.
+A submission needs a project or a team, and a team has at most one project-less entry per edition.
+No placeholder project is ever invented.

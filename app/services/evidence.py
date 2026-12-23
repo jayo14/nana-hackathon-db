@@ -44,6 +44,13 @@ SINGLE_VALUED = {
     "state",
     "venue",
     "submission_count",
+    "participant_count",
+    "team_count",
+    "prize_pool",
+    "winner_name",
+    "event_name",
+    "first_edition",
+    "spelling",
 }
 _SUPPORTED = {VS.VERIFIED, VS.CORROBORATED, VS.SELF_REPORTED}
 

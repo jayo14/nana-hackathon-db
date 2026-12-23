@@ -1,0 +1,82 @@
+{
+ "id": "abuja-hackathon",
+ "hackathon": {
+  "name": "Abuja Hackathon"
+ },
+ "sources": {
+  "positivenaija": {
+   "url": "https://www.positivenaija.com/2026-abuja-hackathon-winners-emerge/",
+   "authority": "independent"
+  }
+ },
+ "organisers": [],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "state": "FCT",
+   "src": "positivenaija",
+   "quote": "the 2026 Abuja Hackathon, which ended on May 16 in Abuja",
+   "entries": [
+    {
+     "src": "positivenaija",
+     "quote": "Team Alpha Flyers, which developed a drone project",
+     "results": [
+      {
+       "type": "unknown",
+       "src": [
+        "positivenaija"
+       ],
+       "quote": "Winners have emerged in the drone and robotics challenges"
+      }
+     ],
+     "team": "Alpha Flyers"
+    },
+    {
+     "src": "positivenaija",
+     "quote": "Team Spark, which won the Robotic Senior Category Challenge",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "positivenaija"
+       ],
+       "quote": "Team Spark, which won the Robotic Senior Category Challenge",
+       "rank": 1,
+       "category": "Robotic Senior"
+      }
+     ],
+     "team": "Team Spark",
+     "project": "Rescue Naija"
+    },
+    {
+     "src": "positivenaija",
+     "quote": "a member of the Everest team in the same category",
+     "results": [
+      {
+       "type": "unknown",
+       "src": [
+        "positivenaija"
+       ],
+       "quote": "a member of the Everest team in the same category"
+      }
+     ],
+     "team": "Everest"
+    }
+   ],
+   "city": "Abuja",
+   "end_date": "2026-05-16",
+   "theme": "Code, Create, Innovate: Building a Smarter Nigeria"
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "organiser",
+  "venue",
+  "judges",
+  "prizes",
+  "positions",
+  "number of teams",
+  "team members: the event appears to include school children, so no names are recorded"
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "id": "enugu-campus-hackathon",
+ "hackathon": {
+  "name": "Enugu Campus Hackathon"
+ },
+ "sources": {
+  "dailytrust": {
+   "url": "https://dailytrust.com/innovators-win-us10000-at-maiden-enugu-hackathon/",
+   "authority": "independent"
+  },
+  "businessday": {
+   "url": "https://businessday.ng/news/article/enugu-govt-announces-21000-prize-pool-for-campus-hackathon-winners/",
+   "authority": "independent"
+  },
+  "obgist": {
+   "url": "https://www.obgist.com/2026/02/enugu-campus-hackathon-growdex-wins-prize.html",
+   "authority": "independent"
+  },
+  "refmedia": {
+   "url": "https://refmediagist.com/2026/02/27/from-campus-innovation-to-capital-deployment-enugu-is-building-the-future/",
+   "authority": "independent"
+  },
+  "programme": {
+   "url": "https://ycxvfymcuibtwzyunhuf.supabase.co/storage/v1/object/public/media/documents/1785185634005-Enugu_Hackaton_2026.pdf",
+   "authority": "official",
+   "title": "Grand finale programme"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Enugu SME Center",
+   "role": "host",
+   "src": "programme",
+   "quote": "MD/CEO, Enugu MSME & Startup Agency (Enugu SME Center) Convener, Enugu Campus Hackathon"
+  },
+  {
+   "name": "Genesys Tech Hub",
+   "role": "implementer",
+   "src": "dailytrust",
+   "quote": "collaboration with Genesys Tech Hub, The Garage, and Capitis Global Ventures"
+  },
+  {
+   "name": "African DeepTech Foundation",
+   "role": "sponsor",
+   "src": "dailytrust",
+   "quote": "the DeepTech category powered by the African DeepTech Foundation"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "state": "Enugu",
+   "src": "programme",
+   "quote": "Date: 20 February 2026 Time: 10:00 AM Venue: ICC Enugu (International Conference Centre)",
+   "entries": [
+    {
+     "src": "dailytrust",
+     "quote": "to produce Growdex, an AI-powered advertising automation platform",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "obgist",
+        "dailytrust"
+       ],
+       "quote": "Team Growdex emerged as the overall winner",
+       "rank": 1,
+       "prize": {
+        "kind": "investment",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "dailytrust",
+         "obgist",
+         "businessday"
+        ],
+        "quote": "Their efforts earned them the star prize of $5,000 in investment grant."
+       }
+      }
+     ],
+     "team": "Growdex",
+     "project": "Growdex"
+    },
+    {
+     "src": "dailytrust",
+     "quote": "came second and won $3,500 investment grant",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "dailytrust",
+        "refmedia"
+       ],
+       "quote": "came second and won $3,500 investment grant",
+       "rank": 2,
+       "prize": {
+        "kind": "investment",
+        "amount": 3500,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "dailytrust",
+         "obgist",
+         "businessday"
+        ],
+        "quote": "came second and won $3,500 investment grant"
+       }
+      }
+     ],
+     "team": "High Flyer",
+     "project": "Zaddy Express"
+    },
+    {
+     "src": "dailytrust",
+     "quote": "came third and got US$2,500 investment grant",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "dailytrust",
+        "obgist"
+       ],
+       "quote": "came third and got US$2,500 investment grant",
+       "rank": 3,
+       "prize": {
+        "kind": "investment",
+        "amount": 2500,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "dailytrust",
+         "obgist",
+         "businessday"
+        ],
+        "quote": "came third and got US$2,500 investment grant"
+       }
+      }
+     ],
+     "team": "Linia Finance",
+     "project": "Linia Finance"
+    },
+    {
+     "src": "dailytrust",
+     "quote": "Ambu Gynacare, a health-tech startup",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "dailytrust",
+        "obgist"
+       ],
+       "quote": "In the DeepTech category",
+       "rank": 1,
+       "category": "DeepTech",
+       "prize": {
+        "kind": "investment",
+        "amount": 2500,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "dailytrust"
+        ],
+        "quote": "taking home the sum of US$2,500 in investment grant"
+       }
+      }
+     ],
+     "team": "Ambu Gynacare",
+     "project": "Ambu Gynacare"
+    },
+    {
+     "src": "programme",
+     "quote": "Finalist",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "programme"
+       ],
+       "quote": "Finalist"
+      }
+     ],
+     "project": "Mindnest"
+    },
+    {
+     "src": "programme",
+     "quote": "Finalist",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "programme"
+       ],
+       "quote": "Finalist"
+      }
+     ],
+     "project": "StokOps"
+    },
+    {
+     "src": "programme",
+     "quote": "Finalist",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "programme"
+       ],
+       "quote": "Finalist"
+      }
+     ],
+     "project": "ChainMove"
+    },
+    {
+     "src": "programme",
+     "quote": "Finalist",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "programme"
+       ],
+       "quote": "Finalist"
+      }
+     ],
+     "project": "TellPerson"
+    },
+    {
+     "src": "programme",
+     "quote": "Finalist",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "programme"
+       ],
+       "quote": "Finalist"
+      }
+     ],
+     "project": "AgroTrack"
+    },
+    {
+     "src": "programme",
+     "quote": "Finalist",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "programme"
+       ],
+       "quote": "Finalist"
+      }
+     ],
+     "project": "FLOF Mart"
+    },
+    {
+     "src": "programme",
+     "quote": "Finalist",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "programme"
+       ],
+       "quote": "Finalist"
+      }
+     ],
+     "project": "VentroPay"
+    },
+    {
+     "src": "programme",
+     "quote": "Finalist",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "programme"
+       ],
+       "quote": "Finalist"
+      }
+     ],
+     "project": "ZEMPAA"
+    }
+   ],
+   "city": "Enugu",
+   "venue": "International Conference Centre",
+   "start_date": "2026-02-20",
+   "format": "physical"
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2026",
+   "field": "prize_pool",
+   "note": "The figures may cover different prizes (campus rounds included or not).",
+   "claims": [
+    {
+     "value": 21000,
+     "src": "businessday",
+     "quote": "announced a total prize pool of $21,000"
+    },
+    {
+     "value": 10000,
+     "src": "dailytrust",
+     "quote": "Young innovators won US$10,000"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "campus round winners"
+ ]
+}

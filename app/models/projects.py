@@ -1,7 +1,7 @@
 import uuid
 from decimal import Decimal
 
-from sqlalchemy import CheckConstraint, Numeric, Text, UniqueConstraint
+from sqlalchemy import CheckConstraint, Index, Numeric, Text, UniqueConstraint, text
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.models.base import Record, fk, str_enum
@@ -33,13 +33,23 @@ class ProjectArtifact(Record):
 
 
 class Submission(Record):
-    """One project's entry into one edition. The project itself is never duplicated."""
+    """One entry into one edition: a project, or a team whose project isn't known yet."""
 
     __tablename__ = "submissions"
-    __table_args__ = (UniqueConstraint("edition_id", "project_id"),)
+    __table_args__ = (
+        UniqueConstraint("edition_id", "project_id"),
+        CheckConstraint("project_id IS NOT NULL OR team_id IS NOT NULL", "entry_is_identified"),
+        Index(
+            "uq_submissions_edition_team_without_project",
+            "edition_id",
+            "team_id",
+            unique=True,
+            postgresql_where=text("project_id IS NULL"),
+        ),
+    )
 
     edition_id: Mapped[uuid.UUID] = fk("editions")
-    project_id: Mapped[uuid.UUID] = fk("projects")
+    project_id: Mapped[uuid.UUID | None] = fk("projects")
     team_id: Mapped[uuid.UUID | None] = fk("teams")
     track_id: Mapped[uuid.UUID | None] = fk("challenge_tracks")
 
