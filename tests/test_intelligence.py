@@ -68,3 +68,11 @@ def test_history_and_coverage_show_unknowns(api):
     reply = api.get(f"/editions/{ed['id']}/submissions")
     assert reply["coverage"]["reported"] is None and reply["coverage"]["found"] == 1
     assert api.get(f"/editions/{ed['id']}/judges")["known"] is False
+
+
+def test_coverage_is_reported_per_field(api):
+    seed(api)
+    reply = api.get("/quality/coverage")
+    row = next(r for r in reply["editions"] if r["year"] == 2024)
+    assert (row["with_results"], row["with_judges"], row["state"]) == (1, 0, "Lagos")
+    assert reply["placements_by_status"] == {"verified": 2, "self_reported": 1}
