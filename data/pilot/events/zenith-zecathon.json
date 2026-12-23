@@ -1,0 +1,206 @@
+{
+ "id": "zenith-zecathon",
+ "hackathon": {
+  "name": "Zenith Bank Zecathon",
+  "recurrence": "annual"
+ },
+ "sources": {
+  "techcabal": {
+   "url": "https://techcabal.com/2026/01/06/zecathon-5-0/",
+   "authority": "independent",
+   "title": "Zecathon 5.0 winners (partner press release)"
+  },
+  "beyondlimits": {
+   "url": "https://www.linkedin.com/posts/beyond-limits-global_zenithbankzecathon-hackathon-startuppitch-activity-7399121275685601280-Khxn",
+   "authority": "official",
+   "title": "Beyond Limits Global winners post"
+  },
+  "punch": {
+   "url": "https://punchng.com/zenith-bank-tech-fair-awards-n140m-to-hackathon-winners/",
+   "authority": "independent"
+  },
+  "thisday": {
+   "url": "https://www.thisdaylive.com/2025/11/24/zenith-bank-celebrates-tech-excellence-rewards-hackathon-winners-with-n140-million-at-tech-fair-5-0/",
+   "authority": "independent"
+  },
+  "uptown": {
+   "url": "https://uptownpress.com.ng/5th-tech-fair-zenith-bank-awards-%E2%82%A6140m-to-young-entrepreneurs-innovators/",
+   "authority": "independent"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Zenith Bank",
+   "role": "host",
+   "src": "punch",
+   "quote": "the fifth edition of the Zenith Tech Fair organised by Zenith Bank"
+  },
+  {
+   "name": "Beyond Limits Global",
+   "role": "implementer",
+   "src": "techcabal",
+   "quote": "Head, Tech & Entrepreneurship Programs at Beyond Limits Global"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "state": "Lagos",
+   "src": "thisday",
+   "quote": "held on Thursday, November 20, 2025, at the Eko Convention Centre, Eko Hotels & Suites, Victoria Island, Lagos",
+   "entries": [
+    {
+     "src": "punch",
+     "quote": "The winner of the hackathon, Trust Loop, clinched first place",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "punch",
+        "beyondlimits",
+        "techcabal"
+       ],
+       "quote": "The winner of the hackathon, Trust Loop, clinched first place",
+       "rank": 1,
+       "prize": {
+        "amount": 30000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techcabal",
+         "beyondlimits"
+        ],
+        "quote": "The winning team, TrustLoop, which was solving for seamless digital KYC and Liveness Verification, earned the top prize of N30 million"
+       }
+      }
+     ],
+     "team": "TrustLoop"
+    },
+    {
+     "src": "techcabal",
+     "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "techcabal"
+       ],
+       "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+       "prize": {
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techcabal"
+        ],
+        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million"
+       }
+      }
+     ],
+     "team": "Konfam"
+    },
+    {
+     "src": "techcabal",
+     "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "techcabal"
+       ],
+       "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+       "prize": {
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techcabal"
+        ],
+        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million"
+       }
+      }
+     ],
+     "team": "The Very Hacked Men"
+    },
+    {
+     "src": "techcabal",
+     "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "techcabal"
+       ],
+       "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+       "prize": {
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techcabal"
+        ],
+        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million"
+       }
+      }
+     ],
+     "team": "Zenith IntelliScore"
+    },
+    {
+     "src": "techcabal",
+     "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "techcabal"
+       ],
+       "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+       "prize": {
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techcabal"
+        ],
+        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million"
+       }
+      }
+     ],
+     "team": "ZeraX"
+    }
+   ],
+   "city": "Lagos",
+   "venue": "Eko Convention Centre",
+   "start_date": "2025-11-20",
+   "format": "physical",
+   "theme": "Future Forward 5.0: Tech for Success - Innovate, Adapt, Accelerate",
+   "team_count": 492
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2025",
+   "field": "winner_name",
+   "note": "One outlet names the champion 'Team Trustu' and lists different runner-up names.",
+   "claims": [
+    {
+     "value": "Team Trustu",
+     "src": "uptown",
+     "quote": "Team Trustu emerged as overall hackathon champion, securing a ₦30 million grant"
+    },
+    {
+     "value": "TrustLoop",
+     "src": "beyondlimits",
+     "quote": "TrustLoop claimed the ₦30M Hackathon grand prize"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "judges",
+  "team members",
+  "project names",
+  "ranks below first"
+ ]
+}

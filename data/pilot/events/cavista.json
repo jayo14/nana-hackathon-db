@@ -1,0 +1,680 @@
+{
+ "id": "cavista",
+ "hackathon": {
+  "name": "Cavista Hackathon",
+  "recurrence": "annual",
+  "first_known_year": 2023
+ },
+ "sources": {
+  "dp24": {
+   "url": "https://cavista-hackathon-2024.devpost.com/project-gallery",
+   "authority": "official"
+  },
+  "techpoint": {
+   "url": "https://techpoint.africa/coverage/second-edition-of-the-cavista-hackathon/",
+   "authority": "independent"
+  },
+  "guardian": {
+   "url": "https://guardian.ng/technology/winners-emerge-in-cavista-hackathon-minister-pledges-collaboration/",
+   "authority": "independent"
+  },
+  "holdings25": {
+   "url": "https://www.cavistaholdings.com/team-stark-underflow-emerges-winner-at-the-3rd-cavista-technologies-hackathon-as-minister-pledges-collaboration/",
+   "authority": "official"
+  },
+  "independent26": {
+   "url": "https://independent.ng/lasus-bytebros-wins-at-cavista-hackathon-as-nigerian-undergraduates-innovate-build-impactful-tech/",
+   "authority": "independent"
+  },
+  "thesun": {
+   "url": "https://thesun.ng/cavista-empowers-next-generation-innovators-as-lasu-emerges-winner-of-hackathon/",
+   "authority": "independent"
+  },
+  "dp26": {
+   "url": "https://cavista-hackathon-2026.devpost.com/project-gallery",
+   "authority": "official"
+  },
+  "dp26-2": {
+   "url": "https://cavista-hackathon-2026.devpost.com/project-gallery?page=2",
+   "authority": "official"
+  },
+  "dp26home": {
+   "url": "https://cavista-hackathon-2026.devpost.com/",
+   "authority": "official"
+  },
+  "dp24home": {
+   "url": "https://cavista-hackathon-2024.devpost.com/",
+   "authority": "official"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Cavista Technologies",
+   "role": "host",
+   "src": "guardian",
+   "quote": "The third Cavista Technologies hackathon"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2024",
+   "year": 2024,
+   "state": "Lagos",
+   "src": "techpoint",
+   "quote": "concluded on Saturday, April 27, 2024, at the esteemed Afe Babalola Auditorium, University of Lagos",
+   "entries": [
+    {
+     "src": "dp24",
+     "quote": "Winner, 1st Place Prize money — Cavista Hackathon 2024",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "dp24",
+        "techpoint"
+       ],
+       "quote": "Winner, 1st Place Prize money — Cavista Hackathon 2024",
+       "rank": 1,
+       "prize": {
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techpoint",
+         "dp24"
+        ],
+        "quote": "The winners went home with ₦1 million, while the first and second runner-ups won ₦750,000 and ₦500,000, respectively."
+       }
+      }
+     ],
+     "link_inferred": "only one first place",
+     "team": "Team Jupiter",
+     "project": "Eternal AI"
+    },
+    {
+     "src": "dp24",
+     "quote": "Winner, 2nd Place Prize money — Cavista Hackathon 2024",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "dp24"
+       ],
+       "quote": "Winner, 2nd Place Prize money — Cavista Hackathon 2024",
+       "rank": 2,
+       "prize": {
+        "amount": 750000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techpoint"
+        ],
+        "quote": "The winners went home with ₦1 million, while the first and second runner-ups won ₦750,000 and ₦500,000, respectively."
+       }
+      }
+     ],
+     "link_inferred": "rank order in the news report",
+     "team": "Tech Med",
+     "project": "Rescue Link"
+    },
+    {
+     "src": "dp24",
+     "quote": "Winner, 3rd Place Prize money — Cavista Hackathon 2024",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "dp24",
+        "techpoint"
+       ],
+       "quote": "Winner, 3rd Place Prize money — Cavista Hackathon 2024",
+       "rank": 3,
+       "prize": {
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techpoint"
+        ],
+        "quote": "The winners went home with ₦1 million, while the first and second runner-ups won ₦750,000 and ₦500,000, respectively."
+       }
+      }
+     ],
+     "link_inferred": "only one third place",
+     "team": "Farm Ceris",
+     "project": "healthALT"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "DiagAI"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "Konsume"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "MedVaultConnect"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "Zhemied"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "InnovationEngineers_HealthSynch"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "Auxilium HealthCare Service"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "HealthLog"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "MedAssist"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "ProximaCare"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "CavisMed-Orpheus-Snipers"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "Vital Aid"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "tech_xplorers"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "MEDSPOT"
+    },
+    {
+     "src": "dp24",
+     "quote": "1 – 17 of 17",
+     "results": [],
+     "project": "Proxima care"
+    }
+   ],
+   "city": "Lagos",
+   "venue": "Afe Babalola Auditorium, University of Lagos",
+   "start_date": "2024-04-26",
+   "end_date": "2024-04-27",
+   "format": "physical",
+   "participant_count": 150,
+   "submission_count": 17
+  },
+  {
+   "label": "2025",
+   "year": 2025,
+   "state": "Lagos",
+   "src": "holdings25",
+   "quote": "This year’s edition took place at the Yaba College of Technology",
+   "entries": [
+    {
+     "src": "guardian",
+     "quote": "Team Stark Underflow from LASUSTECH coming tops. The second-place winner was Team Trendsetters, from UNILAG, with prize money of N1 million and Team TechStars",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian",
+        "holdings25"
+       ],
+       "quote": "Team Stark Underflow clinched the N2 million prize",
+       "rank": 1,
+       "prize": {
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "guardian",
+         "holdings25"
+        ],
+        "quote": "Team Stark Underflow clinched the N2 million prize"
+       }
+      }
+     ],
+     "team": "Team Stark Underflow"
+    },
+    {
+     "src": "guardian",
+     "quote": "Team Stark Underflow from LASUSTECH coming tops. The second-place winner was Team Trendsetters, from UNILAG, with prize money of N1 million and Team TechStars",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian",
+        "holdings25"
+       ],
+       "quote": "Team Stark Underflow from LASUSTECH coming tops. The second-place winner was Team Trendsetters, from UNILAG, with prize money of N1 million and Team TechStars",
+       "rank": 2,
+       "prize": {
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "guardian",
+         "holdings25"
+        ],
+        "quote": "Team Stark Underflow from LASUSTECH coming tops. The second-place winner was Team Trendsetters, from UNILAG, with prize money of N1 million and Team TechStars"
+       }
+      }
+     ],
+     "team": "Team Trendsetters"
+    },
+    {
+     "src": "guardian",
+     "quote": "Team Stark Underflow from LASUSTECH coming tops. The second-place winner was Team Trendsetters, from UNILAG, with prize money of N1 million and Team TechStars",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian",
+        "holdings25"
+       ],
+       "quote": "Team Stark Underflow from LASUSTECH coming tops. The second-place winner was Team Trendsetters, from UNILAG, with prize money of N1 million and Team TechStars",
+       "rank": 3,
+       "prize": {
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "holdings25"
+        ],
+        "quote": "Team TechStars, also from UNILAG, as third place winner with a prize money of five hundred thousand naira"
+       }
+      }
+     ],
+     "team": "Team TechStars"
+    }
+   ],
+   "city": "Lagos",
+   "venue": "Yaba College of Technology",
+   "format": "physical",
+   "team_count": 30,
+   "theme": "Smart Automation: Enhancing Care Through Integrated Systems"
+  },
+  {
+   "label": "2026",
+   "year": 2026,
+   "state": "Lagos",
+   "src": "dp26home",
+   "quote": "Feb 21 – 22, 2026",
+   "entries": [
+    {
+     "src": "independent26",
+     "quote": "ByteBros, from Lagos State University (LASU), Ojo, emerged winner",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "independent26",
+        "thesun",
+        "dp26"
+       ],
+       "quote": "ByteBros, from Lagos State University (LASU), Ojo, emerged winner",
+       "rank": 1,
+       "prize": {
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "independent26",
+         "thesun"
+        ],
+        "quote": "The team won the N2 million star prize."
+       }
+      }
+     ],
+     "link_inferred": "project URL slug and text name Bytebros",
+     "team": "ByteBros",
+     "project": "MIRA"
+    },
+    {
+     "src": "independent26",
+     "quote": "team Mannalon from Pan Atlantic University (PAU), Ajah and Nibble from the Lagos State University of Science and Technology ( LASUSTECH), Ikorodu, emerged in second and third positions",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "independent26",
+        "thesun",
+        "dp26"
+       ],
+       "quote": "team Mannalon from Pan Atlantic University (PAU), Ajah and Nibble from the Lagos State University of Science and Technology ( LASUSTECH), Ikorodu, emerged in second and third positions",
+       "rank": 2,
+       "prize": {
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "independent26"
+        ],
+        "quote": "They also received a cash prize of one million naira and N500,000, respectively."
+       }
+      }
+     ],
+     "link_inferred": "only one second place",
+     "team": "Team Mannalon",
+     "project": "Nigeria Health Intelligence System"
+    },
+    {
+     "src": "independent26",
+     "quote": "team Mannalon from Pan Atlantic University (PAU), Ajah and Nibble from the Lagos State University of Science and Technology ( LASUSTECH), Ikorodu, emerged in second and third positions",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "independent26",
+        "thesun",
+        "dp26"
+       ],
+       "quote": "team Mannalon from Pan Atlantic University (PAU), Ajah and Nibble from the Lagos State University of Science and Technology ( LASUSTECH), Ikorodu, emerged in second and third positions",
+       "rank": 3,
+       "prize": {
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "independent26",
+         "thesun"
+        ],
+        "quote": "They also received a cash prize of one million naira and N500,000, respectively."
+       }
+      }
+     ],
+     "link_inferred": "only one third place",
+     "team": "Team Nibble",
+     "project": "Alavia - Ai"
+    },
+    {
+     "src": "independent26",
+     "quote": "the Dream Team Award was won by Team Excellence",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "independent26"
+       ],
+       "quote": "the Dream Team Award was won by Team Excellence",
+       "category": "Dream Team Award"
+      }
+     ],
+     "team": "Team Excellence"
+    },
+    {
+     "src": "independent26",
+     "quote": "Team Plugins won the best implementation award",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "independent26"
+       ],
+       "quote": "Team Plugins won the best implementation award",
+       "category": "Best Implementation"
+      }
+     ],
+     "team": "Team Plugins"
+    },
+    {
+     "src": "independent26",
+     "quote": "the best use of Specific Technology Award went to Team Unik",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "independent26"
+       ],
+       "quote": "the best use of Specific Technology Award went to Team Unik",
+       "category": "Best Use of Specific Technology"
+      }
+     ],
+     "team": "Team Unik"
+    },
+    {
+     "src": "independent26",
+     "quote": "Team Bug Busters won the Tech Visionary Award",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "independent26"
+       ],
+       "quote": "Team Bug Busters won the Tech Visionary Award",
+       "category": "Tech Visionary"
+      }
+     ],
+     "team": "Team Bug Busters"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Ecograph Engine"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "ADL Pro"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Digitwin"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "CIPHER"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "CamPulse"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "SafeWomb"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "ElderCare AI"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Sabi Health"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Seek"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Cor"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "EcoBreathe AI"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "stroke Guard"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Alpha"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Spag"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "HealthShield"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "AidCare Copilot"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Auris"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "CardioTwin AI"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Wellah"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "UPIP APP"
+    },
+    {
+     "src": "dp26",
+     "quote": "1 – 24 of 27",
+     "results": [],
+     "project": "Healix: Unified Intelligent Health Care Platform"
+    },
+    {
+     "src": "dp26-2",
+     "quote": "25 – 27 of 27",
+     "results": [],
+     "project": "Sentinel AI"
+    },
+    {
+     "src": "dp26-2",
+     "quote": "25 – 27 of 27",
+     "results": [],
+     "project": "BloodLink"
+    },
+    {
+     "src": "dp26-2",
+     "quote": "25 – 27 of 27",
+     "results": [],
+     "project": "Pulse"
+    }
+   ],
+   "city": "Lagos",
+   "start_date": "2026-02-21",
+   "end_date": "2026-02-22",
+   "format": "physical",
+   "theme": "From Data to Prevention, AI as your Health Partner",
+   "participant_count": 127,
+   "submission_count": 27,
+   "team_count": 47
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2024",
+   "field": "participant_count",
+   "note": "Devpost and a news report disagree.",
+   "claims": [
+    {
+     "value": 98,
+     "src": "dp24home",
+     "quote": "98 participants"
+    },
+    {
+     "value": 150,
+     "src": "techpoint",
+     "quote": "witnessed the participation of 150 students"
+    }
+   ]
+  },
+  {
+   "edition": "2026",
+   "field": "participant_count",
+   "note": "Devpost, a news report and a judge count different things or disagree.",
+   "claims": [
+    {
+     "value": 127,
+     "src": "dp26home",
+     "quote": "127 participants"
+    },
+    {
+     "value": 200,
+     "src": "thesun",
+     "quote": "participation jumped to 200 students across five tertiary institutions"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "2023 first edition results (Babcock University)",
+  "names of the 4th and 5th placed teams, 2026",
+  "projects of the 2025 winners"
+ ]
+}

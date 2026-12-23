@@ -1,0 +1,112 @@
+{
+ "id": "kaduna-agritech",
+ "hackathon": {
+  "name": "Kaduna Agritech Hackathon",
+  "recurrence": "annual",
+  "first_known_year": 2024
+ },
+ "sources": {
+  "greysoft-fb": {
+   "url": "https://www.facebook.com/greysoftng/posts/-congratulations-to-futura-agric-winners-of-the-kaduna-agritech-hackathon-2025-w/658434890041932/",
+   "authority": "official"
+  },
+  "greysoft-li": {
+   "url": "https://www.linkedin.com/posts/greysoft-tech_the-agritech-bootcamp-2025-win-n200000000-activity-7292255096397029377-QrOb",
+   "authority": "official"
+  },
+  "attendee": {
+   "authority": "personal",
+   "url_withheld": true
+  },
+  "judge2024": {
+   "authority": "personal",
+   "url_withheld": true
+  }
+ },
+ "organisers": [
+  {
+   "name": "Greysoft Technologies",
+   "role": "implementer",
+   "src": "judge2024",
+   "quote": "Implemented by Greysoft Technologies"
+  },
+  {
+   "name": "Kaduna State Ministry of Agriculture",
+   "role": "host",
+   "src": "judge2024",
+   "quote": "Organized by the Kaduna State Ministry of Agriculture (MOA)"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2024",
+   "year": 2024,
+   "state": "Kaduna",
+   "src": "judge2024",
+   "quote": "the Kaduna AgriTech Bootcamp 2024 was a remarkable success",
+   "entries": []
+  },
+  {
+   "label": "2025",
+   "year": 2025,
+   "state": "Kaduna",
+   "src": "greysoft-li",
+   "quote": "Hackathon - 26th February, 2025",
+   "entries": [
+    {
+     "src": "greysoft-fb",
+     "quote": "Futura Agric has emerged as the winner of the inaugural Kaduna Agritech Hackathon 2025!",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "greysoft-fb",
+        "attendee"
+       ],
+       "quote": "Futura Agric has emerged as the winner of the inaugural Kaduna Agritech Hackathon 2025!",
+       "rank": 1,
+       "prize": {
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "attendee",
+         "greysoft-li"
+        ],
+        "quote": "Team Futura Agric's innovative approach to leveraging larvae in animal feed production earning them the top prize of ₦2 million"
+       }
+      }
+     ],
+     "team": "Futura Agric"
+    }
+   ],
+   "city": "Kaduna",
+   "start_date": "2025-02-26",
+   "format": "physical"
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2025",
+   "field": "first_edition",
+   "note": "The 2025 result calls itself inaugural, but a judge describes a 2024 edition.",
+   "claims": [
+    {
+     "value": "2025",
+     "src": "greysoft-fb",
+     "quote": "winner of the inaugural Kaduna Agritech Hackathon 2025"
+    },
+    {
+     "value": "2024",
+     "src": "judge2024",
+     "quote": "Winners of this year's bootcamp bagged the 1million naira star prize"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "2024 winner",
+  "2025 runners-up and judges",
+  "the 2026 edition was a pitch competition, not recorded as a hackathon"
+ ]
+}

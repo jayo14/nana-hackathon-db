@@ -1,0 +1,92 @@
+{
+ "id": "amala-hackathon",
+ "hackathon": {
+  "name": "The Amala Hackathon"
+ },
+ "sources": {
+  "gdg-post": {
+   "url": "https://www.linkedin.com/posts/gdg-lagos_opensource-ai-maps-activity-7377712060115345409-LE-c",
+   "authority": "official"
+  },
+  "devpost": {
+   "url": "https://the-amala-hackathon.devpost.com/",
+   "authority": "official"
+  },
+  "gh-atlas": {
+   "url": "https://github.com/gdg-lagos/amala-atlas",
+   "authority": "repository"
+  },
+  "gh-orekoya": {
+   "url": "https://github.com/R4heem-Orekoya/amala-atlas",
+   "authority": "repository"
+  }
+ },
+ "organisers": [
+  {
+   "name": "GDG Lagos",
+   "role": "host",
+   "src": "devpost",
+   "quote": "GDG Lagos"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "state": "Lagos",
+   "src": "devpost",
+   "quote": "230 Herbert Macaulay Wy, Alagomeji-Yaba, Lagos 101245, Lagos, Nigeria",
+   "entries": [
+    {
+     "src": "gdg-post",
+     "quote": "We are proud to announce Team PRL",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "gdg-post"
+       ],
+       "quote": "We are proud to announce Team PRL",
+       "rank": 1,
+       "prize": {
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "gdg-post"
+        ],
+        "quote": "taking home ₦2,000,000 (winner-takes-all)"
+       }
+      }
+     ],
+     "team": "Team PRL"
+    },
+    {
+     "src": "gh-orekoya",
+     "quote": "Built at Amala Hackathon – DevFest Lagos 2025.",
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "gh-orekoya"
+       ],
+       "quote": "Built at Amala Hackathon – DevFest Lagos 2025."
+      }
+     ],
+     "project": "amala-atlas (R4heem-Orekoya)"
+    }
+   ],
+   "city": "Lagos",
+   "venue": "GoMyCode Nigeria",
+   "start_date": "2025-09-13",
+   "format": "hybrid",
+   "participant_count": 105
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "which repository is the winner's",
+  "other finalists",
+  "number of submissions"
+ ]
+}

@@ -5,3 +5,4 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 celerybeat-schedule*
+data/pilot/people.json

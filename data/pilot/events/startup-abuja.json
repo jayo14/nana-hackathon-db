@@ -1,0 +1,382 @@
+{
+ "id": "startup-abuja",
+ "hackathon": {
+  "name": "Startup Abuja Innovation Challenge/Hackathon"
+ },
+ "sources": {
+  "zango": {
+   "url": "https://thezango.com/2025/10/27/startup-abuja-conference-2025-crowns-one-click-med-as-overall-winner-of-innovation-challenge/",
+   "authority": "independent"
+  },
+  "sa-post": {
+   "url": "https://www.linkedin.com/posts/startup-abuja_startupabujaconference2025-startupinnovationchallenge2025-activity-7389296222437675008-46Bq",
+   "authority": "official"
+  },
+  "sa-paid": {
+   "url": "https://www.linkedin.com/posts/startup-abuja_startupabuja-startupinnovationchallenge2025-activity-7416818399445630976-lT8B",
+   "authority": "official"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Startup Abuja",
+   "role": "host",
+   "src": "zango",
+   "quote": "The event, organised by Startup Abuja"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "state": "FCT",
+   "src": "zango",
+   "quote": "held on Saturday, October 25, 2025 at the Main Auditorium of the National Merit House, Maitama",
+   "entries": [
+    {
+     "src": "zango",
+     "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package.",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "sa-post",
+        "zango"
+       ],
+       "quote": "Grand Winner: OneClick-Med",
+       "rank": 1,
+       "prize": {
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "zango"
+        ],
+        "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package."
+       }
+      }
+     ],
+     "team": "OneClick-Med"
+    },
+    {
+     "src": "zango",
+     "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package.",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "zango"
+       ],
+       "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package.",
+       "rank": 2,
+       "prize": {
+        "amount": 8000000,
+        "currency": "NGN",
+        "state": "announced",
+        "src": [
+         "zango"
+        ],
+        "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package."
+       }
+      }
+     ],
+     "team": "CDail AI"
+    },
+    {
+     "src": "zango",
+     "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package.",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package.",
+       "rank": 3,
+       "prize": {
+        "amount": 7000000,
+        "currency": "NGN",
+        "state": "announced",
+        "src": [
+         "zango"
+        ],
+        "quote": "One Click Med claimed the top spot with ₦10 million worth of prize value, including ₦5 million in cash. CDail AI secured second place with ₦8 million worth of rewards, while NafoloPay finished third, taking home a ₦7 million package."
+       }
+      }
+     ],
+     "team": "NafoloPay"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "announced",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Solve"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Niteon"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "announced",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Venille AI"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Home Match"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Ledga Finance"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "announced",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Runteller"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Intellyjent"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Reap Vest"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "announced",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Ace Core"
+    },
+    {
+     "src": "zango",
+     "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "zango",
+        "sa-post"
+       ],
+       "quote": "runner-ups Solve, Niteon, Venille AI, Home Match, Ledga Finance, Runteller, Intellyjent, Reap Vest, Ace Core, and Aboki Na",
+       "prize": {
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "announced",
+        "src": [
+         "zango"
+        ],
+        "quote": "Ten runner-up teams each received ₦200,000 cash"
+       }
+      }
+     ],
+     "team": "Aboki Na"
+    }
+   ],
+   "city": "Abuja",
+   "venue": "National Merit House, Maitama",
+   "start_date": "2025-10-25",
+   "format": "physical",
+   "theme": "Accelerating Africa’s Digital Economy with Infrastructure, Innovation, and Investment"
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2025",
+   "field": "spelling",
+   "note": "Organiser and news spell one runner-up differently.",
+   "claims": [
+    {
+     "value": "Intellygent",
+     "src": "sa-post",
+     "quote": "INTELLYGENT"
+    },
+    {
+     "value": "Intellyjent",
+     "src": "sa-paid",
+     "quote": "Intellyjent Inc."
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "judges",
+  "projects",
+  "whether this startup pitch challenge should count as a hackathon"
+ ]
+}
