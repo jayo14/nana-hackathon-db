@@ -105,6 +105,13 @@ def add_source(
         source.last_seen_at = datetime.now(UTC)
         source.title = source.title or title
         source.excerpt = source.excerpt or excerpt
+        # A snippet-only source gains weight once the page itself has been seen.
+        if source.authority == SourceAuthority.SEARCH_RESULT:
+            source.authority = authority
+        if content_text and not is_restricted(canonical):
+            source.content_text = content_text
+            source.content_hash = hashlib.sha256(content_text.encode()).hexdigest()
+            source.retrieval_status = "fetched"
         return source
     if is_restricted(canonical):
         content_text = None
@@ -217,11 +224,11 @@ def check_status_allowed(db: Session, claim: Claim, status: VS, reason: str | No
     if any(e.stance == Stance.CONTRADICTS for e, _ in evidence) and not reason:
         raise RuleViolation("Contradicting evidence exists: give a reason for overruling it")
     # Two posts on one platform share a domain, so they never count as independent.
-    domains = {
-        s.publisher_domain
-        for s in support
-        if s.authority in (SourceAuthority.INDEPENDENT, SourceAuthority.REPOSITORY)
-    }
+    # A README is written by the team, so it can't independently back an outcome.
+    counted = {SourceAuthority.INDEPENDENT}
+    if claim.predicate not in ("placement", "prize"):
+        counted.add(SourceAuthority.REPOSITORY)
+    domains = {s.publisher_domain for s in support if s.authority in counted}
     if status == VS.VERIFIED:
         if not any(s.authority == SourceAuthority.OFFICIAL for s in support) and len(domains) < 2:
             raise RuleViolation("Verified needs an official source or two independent publishers")
@@ -233,7 +240,7 @@ def sync_record(db: Session, claim: Claim) -> None:
     """Reflect claim state onto the record: status always, value once it is accepted."""
     record = get_record(db, claim.subject_type, claim.subject_id)
     if claim.status in _SUPPORTED and not claim.retracted:
-        if claim.predicate in ("placement", "prize"):
+        if claim.predicate == PRIMARY_PREDICATE.get(claim.subject_type):
             for key, value in claim.value.items():
                 setattr(record, key, value)
         elif claim.subject_type == "edition" and claim.predicate in ("start_date", "end_date"):

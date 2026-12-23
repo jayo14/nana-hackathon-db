@@ -88,3 +88,14 @@ def test_conflict_keeps_both_values_and_history(db):
 def test_claim_without_source_is_refused(db):
     with pytest.raises(RuleViolation):
         claim_on(db, person(db), [])
+
+
+def test_repository_cannot_independently_back_a_placement(db):
+    record = person(db)
+    sources = [
+        source(db, "https://github.com/team/repo", A.REPOSITORY),
+        source(db, "https://news.com.ng/story", A.INDEPENDENT),
+    ]
+    claim = claim_on(db, record, sources, "placement", {"placement_type": "overall", "rank": 1})
+    with pytest.raises(RuleViolation):
+        evidence.check_status_allowed(db, claim, VS.CORROBORATED, None)
