@@ -204,11 +204,18 @@ def hackathon_editions(
     return {"items": [records.to_dict(e) for e in sorted(items, key=lambda e: e.year)]}
 
 
+def _project(db: Session, submission: Submission) -> dict | None:
+    """None when the team is known but what it built isn't."""
+    if not submission.project_id:
+        return None
+    return records.to_dict(db.get(Project, submission.project_id))
+
+
 def _submission_view(db: Session, submission: Submission) -> dict:
     results = approved(db, Result, Result.submission_id == submission.id)
     return {
         **records.to_dict(submission),
-        "project": records.to_dict(db.get(Project, submission.project_id)),
+        "project": _project(db, submission),
         "team": records.to_dict(db.get(Team, submission.team_id)) if submission.team_id else None,
         "results": [
             {
@@ -279,7 +286,7 @@ def edition_results(
         "items": [
             {
                 **records.to_dict(result),
-                "project": records.to_dict(db.get(Project, submission.project_id)),
+                "project": _project(db, submission),
                 "team_id": submission.team_id,
                 "prizes": [
                     records.to_dict(p) for p in approved(db, Prize, Prize.result_id == result.id)

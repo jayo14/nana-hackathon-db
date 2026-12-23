@@ -215,7 +215,7 @@ def merge(
             db.refresh(row)
             if table == "submissions":
                 raise Conflict(
-                    "Both projects are entered in the same edition; reject one entry first"
+                    "Both are entered in the same edition; reject one entry first"
                 ) from exc
             if isinstance(row, Record):
                 # The target already has this link, so the duplicate is withdrawn.

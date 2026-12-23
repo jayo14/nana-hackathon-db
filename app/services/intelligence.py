@@ -108,11 +108,12 @@ def competition_history(db: Session, hackathon_id: uuid.UUID) -> list[dict]:
         submissions = list(
             db.execute(
                 select(Submission, Project)
-                .join(Project, Project.id == Submission.project_id)
+                .outerjoin(Project, Project.id == Submission.project_id)
                 .where(Submission.edition_id == edition.id, Submission.review_state == APPROVED)
             )
         )
         by_id = {s.id: p for s, p in submissions}
+        projects = [p for p in by_id.values() if p]
         results = list(
             db.scalars(
                 select(Result).where(
@@ -143,8 +144,9 @@ def competition_history(db: Session, hackathon_id: uuid.UUID) -> list[dict]:
                 "theme": edition.theme,
                 "winners": [
                     {
-                        "project_id": by_id[r.submission_id].id,
-                        "project": by_id[r.submission_id].name,
+                        "project_id": p.id if (p := by_id[r.submission_id]) else None,
+                        "project": p.name if p else None,
+                        "submission_id": r.submission_id,
                         "placement_type": r.placement_type,
                         "rank": r.rank,
                         "category": r.category,
@@ -155,8 +157,8 @@ def competition_history(db: Session, hackathon_id: uuid.UUID) -> list[dict]:
                 ],
                 "judge_ids": list(judges) or None,
                 "prize_totals": dict(prizes) or None,
-                "domains": Counter(d for p in by_id.values() for d in p.domains),
-                "technologies": Counter(t for p in by_id.values() for t in p.technologies),
+                "domains": Counter(d for p in projects for d in p.domains),
+                "technologies": Counter(t for p in projects for t in p.technologies),
                 "entries_found": len(submissions),
                 "entries_reported": edition.reported_submission_count,
             }
