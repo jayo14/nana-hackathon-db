@@ -45,7 +45,9 @@ class Edition(Record):
     __tablename__ = "editions"
     __table_args__ = (
         UniqueConstraint("hackathon_id", "label"),
-        CheckConstraint("end_date IS NULL OR start_date IS NULL OR end_date >= start_date", "dates"),
+        CheckConstraint(
+            "end_date IS NULL OR start_date IS NULL OR end_date >= start_date", "dates"
+        ),
         CheckConstraint("reported_submission_count >= 0", "submission_count"),
     )
 
