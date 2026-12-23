@@ -184,6 +184,8 @@ def merge(
     target = evidence.get_record(db, record_type, target_id)
     if ReviewState.MERGED in (source.review_state, target.review_state):
         raise Conflict("One of these records is already merged")
+    if source.review_state == ReviewState.APPROVED != target.review_state:
+        raise Conflict("Approve the surviving record before merging a published one into it")
     moved: list[list[str]] = []
     rows = [
         (row, column, source_id)

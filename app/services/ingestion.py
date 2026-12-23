@@ -10,17 +10,6 @@ from app.models import Candidate, Source
 from app.models.enums import CandidateState, SourceAuthority
 from app.services import evidence
 
-# Self-publishing hosts: a page there is one person's account, not independent reporting.
-_PERSONAL_HOSTS = {"medium.com", "substack.com", "dev.to", "hashnode.dev", "blogspot.com"}
-
-
-def authority_after_retrieval(source: Source) -> SourceAuthority:
-    if source.platform == "github":
-        return SourceAuthority.REPOSITORY
-    if source.platform != "web" or source.publisher_domain in _PERSONAL_HOSTS:
-        return SourceAuthority.PERSONAL
-    return SourceAuthority.INDEPENDENT
-
 
 def run_discovery(db: Session, adapter: SearchAdapter, queries: list[str], limit: int = 10) -> dict:
     """One failing query is recorded and skipped; it doesn't abort the run."""
@@ -79,7 +68,7 @@ def crawl_source(db: Session, adapter: CrawlAdapter, source_id) -> dict:
     source.content_text = page.text
     source.retrieval_status = "fetched"
     if source.authority == SourceAuthority.SEARCH_RESULT:
-        source.authority = authority_after_retrieval(source)
+        source.authority = evidence.retrieved_authority(source.platform, source.publisher_domain)
     db.flush()
     return {"provider": adapter.name, "source_id": str(source.id), "characters": len(page.text)}
 

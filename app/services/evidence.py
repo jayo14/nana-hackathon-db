@@ -84,6 +84,19 @@ def _hash(value: dict) -> str:
     return hashlib.sha256(json.dumps(value, sort_keys=True, default=str).encode()).hexdigest()
 
 
+# Self-publishing hosts: a page there is one person's account, not independent reporting.
+_PERSONAL_HOSTS = {"medium.com", "substack.com", "dev.to", "hashnode.dev", "blogspot.com"}
+
+
+def retrieved_authority(platform: str, domain: str) -> SourceAuthority:
+    """The most a page can be assumed to be until a reviewer says otherwise."""
+    if platform == "github":
+        return SourceAuthority.REPOSITORY
+    if platform != "web" or domain in _PERSONAL_HOSTS:
+        return SourceAuthority.PERSONAL
+    return SourceAuthority.INDEPENDENT
+
+
 def add_source(
     db: Session,
     url: str,
@@ -99,6 +112,8 @@ def add_source(
         canonical = canonical_url(url)
     except ValueError as exc:
         raise RuleViolation(str(exc)) from exc
+    if authority == SourceAuthority.INDEPENDENT:
+        authority = retrieved_authority(platform_of(canonical), publisher_domain(canonical))
     source = db.scalar(select(Source).where(Source.canonical_url == canonical))
     if source:
         source.observation_count += 1
@@ -151,6 +166,19 @@ def evidence_for(db: Session, claim_id: uuid.UUID) -> list[tuple[ClaimEvidence, 
         .order_by(ClaimEvidence.created_at)
     )
     return [(e, s) for e, s in db.execute(stmt)]
+
+
+def is_published(db: Session, source_id: uuid.UUID) -> bool:
+    """True when the source backs at least one record readers can see."""
+    claims = db.scalars(
+        select(Claim)
+        .join(ClaimEvidence, ClaimEvidence.claim_id == Claim.id)
+        .where(ClaimEvidence.source_id == source_id, Claim.retracted.is_(False))
+    )
+    return any(
+        get_record(db, c.subject_type, c.subject_id).review_state == ReviewState.APPROVED
+        for c in claims
+    )
 
 
 def live_claims(
@@ -236,6 +264,29 @@ def check_status_allowed(db: Session, claim: Claim, status: VS, reason: str | No
         raise RuleViolation("Corroborated needs two independent publishers")
 
 
+def dependants(db: Session, record_type: str, record_id: uuid.UUID) -> list[tuple[str, Record]]:
+    """Records that point at this one."""
+    table = RECORD_TYPES[record_type].__tablename__
+    found = []
+    for name, model in RECORD_TYPES.items():
+        for column in model.__table__.columns:
+            if column.key != "merged_into_id" and any(
+                k.column.table.name == table for k in column.foreign_keys
+            ):
+                stmt = select(model).where(getattr(model, column.key) == record_id)
+                found += [(name, r) for r in db.scalars(stmt)]
+    return found
+
+
+def unpublish(db: Session, record_type: str, record: Record) -> None:
+    """Withdraw a record and everything published on top of it."""
+    record.review_state = ReviewState.UNRESOLVED
+    db.flush()
+    for name, child in dependants(db, record_type, record.id):
+        if child.review_state == ReviewState.APPROVED:
+            unpublish(db, name, child)
+
+
 def sync_record(db: Session, claim: Claim) -> None:
     """Reflect claim state onto the record: status always, value once it is accepted."""
     record = get_record(db, claim.subject_type, claim.subject_id)
@@ -251,7 +302,7 @@ def sync_record(db: Session, claim: Claim) -> None:
     claims = live_claims(db, claim.subject_type, claim.subject_id, primary)
     if not claims and record.review_state == ReviewState.APPROVED:
         # Nothing supports it any more, so it stops being published.
-        record.review_state = ReviewState.UNRESOLVED
+        unpublish(db, claim.subject_type, record)
     if any(c.status == VS.CONFLICTING for c in claims):
         record.verification_status = VS.CONFLICTING
     elif len(claims) == 1:
@@ -296,6 +347,8 @@ def add_claim(
             value=value,
             value_hash=value_hash,
         )
+        if stance == Stance.CONTRADICTS:
+            raise RuleViolation("Contradicting evidence must target a claim that was made")
         db.add(claim)
         db.flush()
     elif claim.retracted:
@@ -317,6 +370,10 @@ def add_claim(
                 )
             )
     db.flush()
+    if stance == Stance.CONTRADICTS and claim.status != VS.CONFLICTING:
+        _revise(db, claim, actor, "contradicting evidence was added")
+        claim.status = VS.CONFLICTING
+        _open_conflict(db, claim)
     claim.confidence = _confidence(db, claim)
     if predicate in SINGLE_VALUED:
         _flag_conflicts(db, claim, actor)
@@ -334,6 +391,10 @@ def _flag_conflicts(db: Session, claim: Claim, actor: str) -> None:
             _revise(db, other, actor, "a different value was claimed")
             other.status = VS.CONFLICTING
             other.confidence = _confidence(db, other)
+    _open_conflict(db, claim)
+
+
+def _open_conflict(db: Session, claim: Claim) -> None:
     open_task = db.scalar(
         select(ReviewTask.id).where(
             ReviewTask.kind == ReviewTaskKind.CONFLICT,

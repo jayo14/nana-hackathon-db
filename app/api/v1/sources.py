@@ -91,6 +91,8 @@ def read_source(
         raise NotFound(f"No source with id {source_id}")
     data = to_dict(source)
     if not principal.can(Role.RESEARCHER):
+        if not evidence.is_published(db, source_id):
+            raise NotFound(f"No source with id {source_id}")
         data.pop("content_text")
     return data
 

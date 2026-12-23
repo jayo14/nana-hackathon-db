@@ -41,7 +41,7 @@ def decide(
     else:
         if any(
             r.review_state == ReviewState.APPROVED
-            for _, r in records.dependants(db, record_type, record_id)
+            for _, r in evidence.dependants(db, record_type, record_id)
         ):
             raise Conflict("Approved records depend on this one; withdraw them first")
         record.review_state = (

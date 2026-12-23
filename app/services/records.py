@@ -4,7 +4,7 @@ import uuid
 from datetime import date
 from decimal import Decimal
 
-from sqlalchemy import Table, select
+from sqlalchemy import Table
 from sqlalchemy.orm import Session
 
 from app.core.errors import Conflict, RuleViolation
@@ -111,6 +111,9 @@ def update(
         setattr(record, key, getattr(merged, key))
     with db.no_autoflush:
         _validate(db, record_type, record)
+        if record.review_state == ReviewState.APPROVED:
+            if any(p.review_state != ReviewState.APPROVED for _, p in parents(db, record)):
+                raise RuleViolation("A published record can only point at published records")
     if set(changes) & set(_CLAIMED_FIELDS.get(record_type, ())):
         _restate(db, record_type, record, principal.name, reason)
     db.flush()
@@ -128,6 +131,8 @@ def update(
 def _restate(db: Session, record_type: str, record: Record, actor: str, reason: str) -> None:
     predicate, value = _primary_value(record_type, record)
     old = evidence.live_claims(db, record_type, record.id, predicate)
+    if len(old) > 1:
+        raise Conflict("Claims disagree: settle them by retracting, not by editing")
     sources = [s.id for c in old for _, s in evidence.evidence_for(db, c.id)]
     for claim in old:
         evidence.retract(db, claim.id, actor, reason)
@@ -140,17 +145,3 @@ def _restate(db: Session, record_type: str, record: Record, actor: str, reason: 
         source_ids=sources,
         actor=actor,
     )
-
-
-def dependants(db: Session, record_type: str, record_id: uuid.UUID) -> list[tuple[str, Record]]:
-    """Records that point at this one."""
-    table = RECORD_TYPES[record_type].__tablename__
-    found = []
-    for name, model in RECORD_TYPES.items():
-        for column in model.__table__.columns:
-            if column.key != "merged_into_id" and any(
-                k.column.table.name == table for k in column.foreign_keys
-            ):
-                stmt = select(model).where(getattr(model, column.key) == record_id)
-                found += [(name, r) for r in db.scalars(stmt)]
-    return found

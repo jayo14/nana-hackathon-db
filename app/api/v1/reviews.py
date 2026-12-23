@@ -3,15 +3,15 @@
 import uuid
 from typing import Literal
 
-from fastapi import APIRouter, Depends, Query
+from fastapi import APIRouter, Depends, HTTPException, Query
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
 from app.core.database import get_db
 from app.core.security import Principal, require
-from app.models.enums import ReviewTaskKind, Role
-from app.services import resolution, review
+from app.models.enums import ReviewState, ReviewTaskKind, Role
+from app.services import evidence, resolution, review
 from app.services.records import to_dict
 
 router = APIRouter()
@@ -81,6 +81,10 @@ def add_identifier(
     db: Session = Depends(get_db, scope="function"),
     principal: Principal = Depends(require(Role.RESEARCHER)),
 ):
+    # Identifiers show as soon as the record does, so published records need a reviewer.
+    record = evidence.get_record(db, payload.entity_type, payload.entity_id)
+    if record.review_state == ReviewState.APPROVED and not principal.can(Role.REVIEWER):
+        raise HTTPException(403, "Only a reviewer can add identifiers to a published record")
     identifier, task = resolution.add_identifier(db, actor=principal.name, **payload.model_dump())
     if task:
         # Returned, not raised, so the review task is committed.
