@@ -23,6 +23,7 @@ from app.models import (
 )
 from app.models.enums import (
     PlacementType,
+    ReviewState,
     ReviewTaskKind,
     SourceAuthority,
     Stance,
@@ -241,6 +242,9 @@ def sync_record(db: Session, claim: Claim) -> None:
     if claim.predicate != primary:
         return
     claims = live_claims(db, claim.subject_type, claim.subject_id, primary)
+    if not claims and record.review_state == ReviewState.APPROVED:
+        # Nothing supports it any more, so it stops being published.
+        record.review_state = ReviewState.UNRESOLVED
     if any(c.status == VS.CONFLICTING for c in claims):
         record.verification_status = VS.CONFLICTING
     elif len(claims) == 1:

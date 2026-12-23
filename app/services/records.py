@@ -12,7 +12,7 @@ from app.core.security import Principal
 from app.models import RECORD_TYPES, Base, Location, Record
 from app.models.enums import ReviewState, Role
 from app.schemas.records import CREATE_SCHEMAS, NIGERIAN_STATES, Create
-from app.services import audit, evidence
+from app.services import audit, evidence, resolution
 
 _TYPE_BY_TABLE = {model.__tablename__: name for name, model in RECORD_TYPES.items()}
 _DEAD = (ReviewState.MERGED, ReviewState.REJECTED)
@@ -82,6 +82,7 @@ def create(db: Session, record_type: str, data: Create, actor: str) -> Record:
         excerpt=data.excerpt,
     )
     audit.record(db, actor, "record.create", record_type, record.id)
+    resolution.flag_similar_names(db, record_type, record)
     return record
 
 
