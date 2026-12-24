@@ -1,13 +1,15 @@
 """Run discovery and retrieval. Results become sources, never canonical records."""
 
 import hashlib
-from datetime import UTC, datetime, timedelta
+import re
+from datetime import UTC, date, datetime, timedelta
 
 from sqlalchemy import case, or_, select
 from sqlalchemy.orm import Session
 
 from app.discovery.base import CrawlAdapter, ProviderError, SearchAdapter
 from app.discovery.urls import RESTRICTED_PLATFORMS, platform_of
+from app.discovery.x import PAGE_MIN, XAdapter, collect
 from app.extraction.schemas import Extraction
 from app.models import Candidate, Source
 from app.models.enums import CandidateState, SourceAuthority
@@ -54,6 +56,62 @@ def run_discovery(db: Session, adapter: SearchAdapter, queries: list[str], limit
         "new_source_ids": new_source_ids,
         "yield_by_query": per_query,
         "errors": errors,
+    }
+
+
+# A post worth a model call says who won or where something is being held.
+_REPORTS = re.compile(
+    r"\b(won|winners?|winning|champions?|finalists?|runner.?up|1st|2nd|3rd|first place|second place"
+    r"|third place|emerged|lagos|abuja|enugu|port harcourt|ogun|yaba|ikeja|lekki)\b|🏆|🥇",
+    re.IGNORECASE,
+)
+
+
+def run_x_search(
+    db: Session,
+    adapter: XAdapter,
+    queries: list[str],
+    *,
+    cursors: dict[str, dict],
+    budget: int,
+    since: date,
+) -> dict:
+    """Store each post with the date it was made. The budget is shared between the queries."""
+    updated, per_query, errors, wanted = {}, {}, [], []
+    read = 0
+    for index, query in enumerate(queries):
+        share = (budget - read) // (len(queries) - index)
+        if share < PAGE_MIN:
+            share = min(PAGE_MIN, budget - read)
+        try:
+            posts, updated[query] = collect(adapter, query, cursors.get(query, {}), share, since)
+        except ProviderError as exc:
+            errors.append({"query": query, "error": str(exc), "retryable": exc.retryable})
+            continue
+        read += len(posts)
+        per_query[query] = len(posts)
+        for post in posts:
+            known = db.scalar(select(Source.id).where(Source.canonical_url == post.url))
+            source = evidence.add_source(
+                db,
+                post.url,
+                authority=SourceAuthority.PERSONAL,
+                title=" ".join(post.text.split())[:120],
+                published_at=post.posted,
+                content_text=f"Posted on {post.posted.isoformat()}.\n{post.text}",
+                licensed=True,
+            )
+            if not known and _REPORTS.search(post.text):
+                wanted.append(str(source.id))
+    if errors and len(errors) == len(queries):
+        raise ProviderError(errors[0]["error"], retryable=errors[0]["retryable"])
+    return {
+        "provider": adapter.name,
+        "posts_read": read,
+        "posts_by_query": per_query,
+        "cursors": updated,
+        "errors": errors,
+        "source_ids_to_extract": wanted,
     }
 
 

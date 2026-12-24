@@ -18,9 +18,10 @@ from app.discovery.firecrawl import FirecrawlAdapter
 from app.discovery.github import GitHubAdapter
 from app.discovery.tavily import TavilyAdapter
 from app.discovery.urls import is_restricted
+from app.discovery.x import XAdapter
 from app.extraction.extractor import ClaudeExtractor
-from app.models import ResearchJob, Source
-from app.models.enums import JobStatus
+from app.models import Hackathon, ResearchJob, Source
+from app.models.enums import JobStatus, ReviewState
 from app.research import promote
 from app.services import ingestion
 
@@ -45,6 +46,12 @@ class EventDiscoveryParams(DiscoveryParams):
     event_name: str = Field(min_length=3)
 
 
+class XParams(_Params):
+    queries: list[str] = []  # empty means "generate them"
+    max_posts: int | None = Field(None, ge=10, le=20000)  # None means the configured cap
+    follow: bool = True  # extract and publish the posts that report something
+
+
 class SourceParams(_Params):
     source_id: uuid.UUID
     follow: bool = False
@@ -59,6 +66,7 @@ PARAMS: dict[str, type[_Params]] = {
     "discover_events": DiscoveryParams,
     "discover_projects": EventDiscoveryParams,
     "search_github": DiscoveryParams,
+    "search_x": XParams,
     "crawl_source": SourceParams,
     "extract_source": SourceParams,
     "refresh_sources": RefreshParams,
@@ -67,6 +75,7 @@ JobKind = Literal[
     "discover_events",
     "discover_projects",
     "search_github",
+    "search_x",
     "crawl_source",
     "extract_source",
     "refresh_sources",
@@ -84,6 +93,9 @@ class Providers:
 
     def github(self):
         return GitHubAdapter(self.settings.github_token)
+
+    def x(self):
+        return XAdapter(self.settings.x_bearer_token)
 
     def crawler(self):
         return FirecrawlAdapter(self.settings.firecrawl_api_key)
@@ -115,8 +127,45 @@ def past_yields(db: Session) -> dict[str, int]:
         .order_by(ResearchJob.finished_at)
     )
     for summary in db.scalars(stmt):
-        yields.update((summary or {}).get("yield_by_query", {}))
+        for query, found in (summary or {}).get("yield_by_query", {}).items():
+            yields.pop(query, None)  # so the order is least recently run first
+            yields[query] = found
     return yields
+
+
+def past_cursors(db: Session) -> dict[str, dict]:
+    """Where each X query got to, so the same posts aren't bought twice."""
+    cursors: dict[str, dict] = {}
+    stmt = (
+        select(ResearchJob.result_summary)
+        .where(ResearchJob.status == JobStatus.SUCCEEDED, ResearchJob.kind == "search_x")
+        .order_by(ResearchJob.finished_at)
+    )
+    for summary in db.scalars(stmt):
+        cursors.update((summary or {}).get("cursors", {}))
+    return cursors
+
+
+def _series(db: Session) -> list[str]:
+    """Hackathons already found, so their other editions are searched for too."""
+    stmt = select(Hackathon.name).where(Hackathon.review_state == ReviewState.APPROVED)
+    return list(db.scalars(stmt.order_by(Hackathon.created_at)))
+
+
+def _search_x(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict, list]:
+    params = XParams.model_validate(job.params)
+    budget = params.max_posts or providers.settings.x_max_posts_per_run
+    summary = ingestion.run_x_search(
+        db,
+        providers.x(),
+        params.queries or query_generator.x_queries(_series(db)),
+        cursors=past_cursors(db),
+        budget=budget,
+        since=providers.settings.x_since,
+    )
+    found = summary.pop("source_ids_to_extract")
+    follow = [("extract_source", {"source_id": s}) for s in found] if params.follow else []
+    return summary, follow
 
 
 def _discover(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict, list]:
@@ -128,7 +177,9 @@ def _discover(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict
         elif job.kind == "search_github":
             queries = [f"hackathon {p}" for p in ("Nigeria", "Lagos", "Abuja", "Enugu", "Ogun")]
         else:
-            queries = query_generator.generate(params.max_queries, yields=past_yields(db))
+            queries = query_generator.generate(
+                params.max_queries, yields=past_yields(db), series=_series(db)
+            )
     adapter = providers.github() if job.kind == "search_github" else providers.web_search()
     summary = ingestion.run_discovery(db, adapter, queries[: params.max_queries])
     follow_ups = []
@@ -166,6 +217,8 @@ def _execute(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict,
         if providers.settings.auto_publish:
             summary["publishing"] = promote.promote(db)
         return summary, []
+    if job.kind == "search_x":
+        return _search_x(db, job, providers)
     if job.kind == "refresh_sources":
         return _refresh(db, job)
     return _discover(db, job, providers)
