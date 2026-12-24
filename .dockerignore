@@ -1,5 +1,6 @@
 .git
 .venv
 .env
+data/pilot/people.json
 **/__pycache__
 tests
