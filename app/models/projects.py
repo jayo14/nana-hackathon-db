@@ -71,6 +71,7 @@ class Result(Record):
     placement_type: Mapped[PlacementType] = mapped_column(str_enum(PlacementType))
     rank: Mapped[int | None]
     category: Mapped[str | None]
+    win_reason: Mapped[str | None]
 
 
 class Prize(Record):

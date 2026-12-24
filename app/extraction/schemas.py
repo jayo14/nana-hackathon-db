@@ -51,6 +51,11 @@ class ResultCandidate(BaseModel):
     prize_amount: float | None = None
     prize_currency: str | None = None
     prize_description: str | None = None
+    win_reason: str | None = Field(
+        None,
+        description="Why it won or what set it apart, copied verbatim from what the page quotes "
+        "a judge, organiser or the winner as saying. Empty if the page does not say.",
+    )
     evidence_excerpt: str = Field(description=_EXCERPT)
 
 
