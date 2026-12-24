@@ -64,6 +64,19 @@ the others. `NHI_MAX_FOLLOW` (10), `NHI_MAX_REFRESH` (20), `NHI_STALE_AFTER_DAYS
 
 A page that has not changed is not sent to the model again.
 
+## Zura Hack: Beta Edition
+
+The organiser's results page is loaded by its own command, so participants' names stay out of this
+repository. In the `nhi-worker` shell, which has the Firecrawl key:
+
+```bash
+python -m app.pilot.zura
+```
+
+Then publish as in step 2. It reads every listed project with its rank, pitch, track, team and
+links, and refuses to load a partial read. Look-alike names within the list are kept as separate
+entries; one resembling a record from elsewhere waits for review (`GET /api/v1/reviews/tasks`).
+
 ## Adding your own dataset
 
 Add one JSON file per event to `data/pilot/events`, in the same shape as the files there: every
