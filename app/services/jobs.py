@@ -20,7 +20,7 @@ from app.discovery.compliance import ComplianceAdapter
 from app.discovery.firecrawl import FirecrawlAdapter
 from app.discovery.github import GitHubAdapter
 from app.discovery.tavily import TavilyAdapter
-from app.discovery.teapawt import TeapawtAdapter
+from app.discovery.teapawt import TeapawtScraper
 from app.discovery.urls import is_restricted
 from app.discovery.x import XAdapter
 from app.extraction.extractor import ClaudeExtractor
@@ -104,19 +104,7 @@ class Providers:
         return XAdapter(self.settings.x_bearer_token)
 
     def teapawt(self):
-        return TeapawtAdapter(self.settings.teapawt_api_key, self.settings.teapawt_url)
-
-    def post_search(self) -> list:
-        """X first, then the fallback, keeping whichever has its key."""
-        found, missing = [], []
-        for make in (self.x, self.teapawt):
-            try:
-                found.append(make())
-            except ProviderError as exc:
-                missing.append(str(exc))
-        if not found:
-            raise ProviderError("; ".join(missing))
-        return found
+        return TeapawtScraper(self.settings.teapawt_url, pause=self.settings.teapawt_pause_seconds)
 
     def compliance(self):
         return ComplianceAdapter(self.settings.x_bearer_token)
@@ -167,6 +155,21 @@ def past_cursors(db: Session) -> dict[str, dict]:
     )
     for summary in db.scalars(stmt):
         cursors.update((summary or {}).get("cursors", {}))
+    return cursors
+
+
+def past_accounts(db: Session) -> dict[str, dict]:
+    """How far each account's timeline has been read, least recently read first."""
+    cursors: dict[str, dict] = {}
+    stmt = (
+        select(ResearchJob.result_summary)
+        .where(ResearchJob.status == JobStatus.SUCCEEDED, ResearchJob.kind == "search_x")
+        .order_by(ResearchJob.finished_at)
+    )
+    for summary in db.scalars(stmt):
+        for account, state in (summary or {}).get("account_cursors", {}).items():
+            cursors.pop(account, None)
+            cursors[account] = state
     return cursors
 
 
@@ -243,16 +246,37 @@ def _series(db: Session) -> list[str]:
 
 
 def _search_x(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict, list]:
+    """Search X. If its API can't be used, read organisers' timelines on teapawt instead."""
     params = XParams.model_validate(job.params)
-    budget = params.max_posts or providers.settings.x_max_posts_per_run
-    summary = ingestion.run_x_search(
-        db,
-        providers.post_search(),
-        params.queries or query_generator.x_queries(_series(db)),
-        cursors=past_cursors(db),
-        budget=budget,
-        since=providers.settings.x_since,
-    )
+    settings = providers.settings
+    try:
+        summary = ingestion.run_x_search(
+            db,
+            providers.x(),
+            params.queries or query_generator.x_queries(_series(db)),
+            cursors=past_cursors(db),
+            budget=params.max_posts or settings.x_max_posts_per_run,
+            since=settings.x_since,
+        )
+    except ProviderError as exc:
+        if not settings.teapawt_url:
+            raise
+        read = past_accounts(db)
+        accounts = [a.lower() for a in settings.watch_accounts]
+        accounts += ingestion.mentioned_accounts(db, settings.max_mentioned_accounts)
+        order = list(read)  # never read first, then the longest ago
+        accounts = sorted(
+            dict.fromkeys(accounts), key=lambda a: order.index(a) if a in order else -1
+        )
+        summary = ingestion.run_timelines(
+            db,
+            providers.teapawt(),
+            accounts,
+            cursors=read,
+            budget=settings.teapawt_pages_per_run,
+            since=settings.x_since,
+        )
+        summary["x_error"] = str(exc)
     found = summary.pop("source_ids_to_extract")
     follow = [("extract_source", {"source_id": s}) for s in found] if params.follow else []
     return summary, follow

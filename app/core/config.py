@@ -18,9 +18,21 @@ class Settings(BaseSettings):
     x_bearer_token: str = ""
     x_max_posts_per_run: int = 200
     x_since: date = date(2020, 1, 1)  # how far back the archive is read
-    # Fallback when X's API fails: a third-party service that needs a paid Search Pass key.
-    teapawt_api_key: str = ""
+    # Fallback when X's API can't be used: account timelines scraped from teapawt, which needs
+    # no key. Empty teapawt_url turns it off.
     teapawt_url: str = "https://teapawt.org"
+    teapawt_pause_seconds: float = 5.0
+    teapawt_pages_per_run: int = 80
+    max_mentioned_accounts: int = 30
+    watch_accounts: list[str] = [
+        "CavistaHoldings",
+        "cavistatech",
+        "dsn_ai_network",
+        "3MTTNigeria",
+        "OfficialSquadCo",
+        "zura_hack",
+        "ZenithBank",
+    ]
     removal_checks_per_run: int = 100  # one request each, only used when X can't be asked
     extraction_model: str = "claude-opus-5-6"
     # Publish extracted records at once, marked unverified. Off: they wait for a reviewer.

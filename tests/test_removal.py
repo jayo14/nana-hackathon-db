@@ -4,7 +4,7 @@ import pytest
 from app.core.config import Settings
 from app.discovery.base import ProviderError
 from app.discovery.compliance import ComplianceAdapter
-from app.discovery.teapawt import TeapawtAdapter
+from app.discovery.teapawt import TeapawtScraper
 from app.models import Candidate, Project, Result, Source
 from app.research.promote import promote
 from app.services import jobs
@@ -37,8 +37,8 @@ def x_says(*gone: str, status: str = "complete"):
     return ComplianceAdapter("token", client(answer))
 
 
-def teapawt(answer) -> TeapawtAdapter:
-    return TeapawtAdapter("tpk_test", client=client(answer), pause=0)
+def teapawt(answer) -> TeapawtScraper:
+    return TeapawtScraper(client=client(answer), pause=0)
 
 
 class _Providers(jobs.Providers):
@@ -92,11 +92,9 @@ def test_what_another_source_also_saw_stays_published(db):
 
 def test_the_fallback_removes_only_what_it_says_is_gone(db):
     published(db, POST)
-    down = _Providers(
-        None, teapawt(lambda r: httpx.Response(503, json={"errors": [{"code": "unavailable"}]}))
-    )
+    down = _Providers(None, teapawt(lambda r: httpx.Response(503)))
     with pytest.raises(ProviderError):
         run(db, down)
-    gone = teapawt(lambda r: httpx.Response(404, json={"errors": [{"code": "not_found"}]}))
+    gone = teapawt(lambda r: httpx.Response(404, text="<title>Tweet not found | teapawt</title>"))
     summary = run(db, _Providers(None, gone))
     assert (summary["checked_by"], summary["posts_removed"]) == ("teapawt", 1)

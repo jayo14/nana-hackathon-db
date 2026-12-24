@@ -2,14 +2,16 @@
 
 import hashlib
 import re
+from collections import Counter
 from datetime import UTC, date, datetime, timedelta
 
 from sqlalchemy import case, or_, select
 from sqlalchemy.orm import Session
 
 from app.discovery.base import CrawlAdapter, ProviderError, SearchAdapter
+from app.discovery.teapawt import TeapawtScraper
 from app.discovery.urls import RESTRICTED_PLATFORMS, platform_of
-from app.discovery.x import PAGE_MIN, collect
+from app.discovery.x import PAGE_MIN, XAdapter, collect
 from app.extraction.schemas import Extraction
 from app.models import Candidate, Source
 from app.models.enums import CandidateState, SourceAuthority
@@ -69,57 +71,129 @@ _REPORTS = re.compile(
 
 def run_x_search(
     db: Session,
-    adapters: list,
+    adapter: XAdapter,
     queries: list[str],
     *,
     cursors: dict[str, dict],
     budget: int,
     since: date,
 ) -> dict:
-    """Store each post with the date it was made. The budget is shared between the queries.
-
-    `adapters` are tried in order for each query, so a later one covers for one that fails.
-    Each keeps its own place, but all share the newest post seen, as post IDs are the same.
-    """
-    updated, per_query, errors, wanted = {}, {}, [], []
-    read, answered = 0, 0
-    used: dict[str, int] = {}
+    """Store each post with the date it was made. The budget is shared between the queries."""
+    updated, per_query, errors, wanted, read = {}, {}, [], [], 0
     for index, query in enumerate(queries):
         share = (budget - read) // (len(queries) - index)
         if share < PAGE_MIN:
             share = min(PAGE_MIN, budget - read)
-        known = cursors.get(query, {})
-        newest = max(
-            (c["newest"] for c in known.values() if c.get("newest")), key=int, default=None
-        )
-        for adapter in adapters:
-            cursor = {**known.get(adapter.name, {}), "newest": newest}
-            try:
-                posts, cursor = collect(adapter, query, cursor, share, since)
-            except ProviderError as exc:
-                errors.append(
-                    {
-                        "provider": adapter.name,
-                        "query": query,
-                        "error": str(exc),
-                        "retryable": exc.retryable,
-                    }
-                )
-                continue
-            answered += 1
-            updated[query] = {**known, adapter.name: cursor}
-            read += len(posts)
-            per_query[query] = len(posts)
-            used[adapter.name] = used.get(adapter.name, 0) + len(posts)
-            wanted += _store_posts(db, posts)
-            break
-    if errors and not answered:
+        try:
+            posts, updated[query] = collect(adapter, query, cursors.get(query, {}), share, since)
+        except ProviderError as exc:
+            errors.append({"query": query, "error": str(exc), "retryable": exc.retryable})
+            continue
+        read += len(posts)
+        per_query[query] = len(posts)
+        wanted += _store_posts(db, posts)
+    if errors and len(errors) == len(queries):
         raise ProviderError(errors[0]["error"], retryable=errors[0]["retryable"])
     return {
         "posts_read": read,
-        "posts_by_provider": used,
         "posts_by_query": per_query,
         "cursors": updated,
+        "errors": errors,
+        "source_ids_to_extract": wanted,
+    }
+
+
+# A timeline holds everything an account says, so only posts about hackathons are kept.
+_ABOUT = re.compile(r"hackathon|hackaholics|hackfest|zecathon|zura ?hack|demo day", re.IGNORECASE)
+_MENTION = re.compile(r"(?<![\w@])@(\w{2,15})")
+
+
+def mentioned_accounts(db: Session, limit: int) -> list[str]:
+    """Accounts that hackathon posts name at least twice, most named first."""
+    stmt = select(Source.content_text).where(
+        Source.platform == "x", Source.content_text.is_not(None)
+    )
+    counts = Counter()
+    for text in db.scalars(stmt):
+        if _ABOUT.search(text):
+            counts.update({m.lower() for m in _MENTION.findall(text)})
+    return [name for name, seen in counts.most_common() if seen >= 2][:limit]
+
+
+def _read_timeline(
+    scraper: TeapawtScraper, account: str, state: dict, share: int, since: date
+) -> tuple[list, dict, int, ProviderError | None]:
+    """Up to `share` pages: what is new since last time, then any stretch left unread.
+
+    A stretch is where to carry on from (None is the top) and the post to stop at, if any.
+    Returns the posts, the state for next time, the pages read and what stopped the reading.
+    """
+    newest = state.get("newest")
+    left = list(state.get("pending", []))
+    if newest:
+        left.insert(0, [None, newest])
+    elif not left:
+        left = [[None, None]]
+    posts, pages, failure = [], 0, None
+    while left and pages < share and not failure:
+        cursor, stop = left[0]
+        try:
+            found, following = scraper.timeline(account, cursor)
+        except ProviderError as exc:
+            failure = exc
+            break
+        pages += 1
+        posts += [post for post, _ in found]
+        newest = max([post.id for post, _ in found] + [newest or "0"], key=int)
+        ordinary = [post for post, pinned in found if not pinned]  # pinned ones are out of order
+        if (
+            not following
+            or any(post.posted < since for post in ordinary)
+            or (stop and any(int(post.id) <= int(stop) for post in ordinary))
+        ):
+            left.pop(0)
+        else:
+            left[0] = [following, stop]
+    # A look at the top that read nothing is asked again next time anyway.
+    return posts, {"newest": newest, "pending": [w for w in left if w[0]]}, pages, failure
+
+
+def run_timelines(
+    db: Session,
+    scraper: TeapawtScraper,
+    accounts: list[str],
+    *,
+    cursors: dict[str, dict],
+    budget: int,
+    since: date,
+) -> dict:
+    """Read accounts' posts. `budget` is the pages for the whole run, shared between them."""
+    updated, per_account, errors, wanted, used = {}, {}, [], [], 0
+    for index, account in enumerate(accounts):
+        if used >= budget:
+            break
+        share = max(1, (budget - used) // (len(accounts) - index))
+        posts, state, pages, failure = _read_timeline(
+            scraper, account, cursors.get(account, {}), share, since
+        )
+        if failure:
+            errors.append(
+                {"account": account, "error": str(failure), "retryable": failure.retryable}
+            )
+        if not pages:
+            continue
+        used += pages
+        updated[account] = state
+        kept = [p for p in posts if p.posted >= since and _ABOUT.search(p.text)]
+        per_account[account] = len(kept)
+        wanted += _store_posts(db, kept)
+    if errors and not used:
+        raise ProviderError(errors[0]["error"], retryable=errors[0]["retryable"])
+    return {
+        "pages_read": used,
+        "posts_read": sum(per_account.values()),
+        "posts_by_account": per_account,
+        "account_cursors": updated,
         "errors": errors,
         "source_ids_to_extract": wanted,
     }

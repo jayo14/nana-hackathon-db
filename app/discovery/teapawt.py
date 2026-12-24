@@ -1,72 +1,137 @@
-"""Posts from teapawt.org, a third-party front end to X, used when X's own API fails.
+"""Posts read from teapawt.org, a third-party front end to X, used when X's own API is not.
 
-Only its documented JSON API is called, with a paid Search Pass key. It is not X and reads X
-through unofficial means, so it is the fallback and never the first choice.
+The project says its own instances may be scraped, and their robots file allows profiles and
+posts. It disallows search, which also sits behind a human check, so search is never requested.
+Pages are fetched one at a time with a pause between them.
 """
 
 import time
-from datetime import datetime
+from dataclasses import dataclass, field
+from datetime import date, datetime
+from html.parser import HTMLParser
+from urllib.parse import unquote
 
 import httpx
 
-from app.discovery.base import ProviderError, request_json
+from app.discovery.base import ProviderError
 from app.discovery.x import Post
 
-_GONE = ("not_found", "suspended", "protected")
+USER_AGENT = "nhi-research/0.3 (hackathon research bot)"
+_VOID = {"br", "img", "meta", "link", "input", "source", "path", "circle", "rect", "hr"}
 
 
-class TeapawtAdapter:
+@dataclass
+class _Item:
+    id: str = ""
+    posted: date | None = None
+    text: list[str] = field(default_factory=list)
+    pinned: bool = False
+
+
+class _Timeline(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.items: list[_Item] = []
+        self.cursor: str | None = None
+        self.is_timeline = False
+        self._stack: list[str] = []  # classes of the open elements
+
+    def _inside(self, name: str) -> bool:
+        return any(name in classes.split() for classes in self._stack)
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        classes = attrs.get("class") or ""
+        names = classes.split()
+        if "timeline" in names:
+            self.is_timeline = True
+        if "timeline-item" in names and "show-more" not in names:
+            self.items.append(_Item())
+        item = self.items[-1] if self.items and self._inside("timeline-item") else None
+        href = attrs.get("href") or ""
+        if item:
+            if "tweet-link" in names and "/status/" in href:
+                item.id = href.split("/status/")[1].split("#")[0]
+            if "pinned" in names:
+                item.pinned = True
+            quoted = self._inside("quote")
+            title = attrs.get("title") or ""
+            if tag == "a" and self._inside("tweet-date") and not quoted and title:
+                item.posted = datetime.strptime(title.split(" · ")[0], "%b %d, %Y").date()
+            if tag == "br" and self._inside("tweet-content"):
+                item.text.append("\n")
+        if tag == "a" and self._inside("show-more") and "cursor=" in href:
+            self.cursor = unquote(href.split("cursor=")[1].split("&")[0])
+        if tag not in _VOID:
+            self._stack.append(classes)
+
+    def handle_startendtag(self, tag, attrs):
+        pass
+
+    def handle_endtag(self, tag):
+        if tag not in _VOID and self._stack:
+            self._stack.pop()
+
+    def handle_data(self, data):
+        if self.items and self._inside("tweet-content") and not self._inside("quote"):
+            self.items[-1].text.append(data)
+
+
+class TeapawtScraper:
     name = "teapawt"
 
     def __init__(
         self,
-        key: str,
         base_url: str = "https://teapawt.org",
         client: httpx.Client | None = None,
-        pause: float = 1.1,
+        pause: float = 5.0,
     ):
-        if not key:
-            raise ProviderError("NHI_TEAPAWT_API_KEY is not set")
-        self._headers = {"Authorization": f"Bearer {key}"}
-        self._url = base_url.rstrip("/") + "/api"
-        self._client = client or httpx.Client(timeout=50)
+        self._url = base_url.rstrip("/")
+        self._client = client or httpx.Client(timeout=45)
         self._pause = pause
 
-    def page(self, params: dict) -> tuple[list[Post], dict]:
-        """Takes the same parameters as the X adapter. Pages hold 20 posts at most."""
-        time.sleep(self._pause)
-        query = params["query"].replace("-is:retweet", "-filter:retweets")
-        if since := params.get("since_id"):
-            query += f" since_id:{since}"
-        request = {"q": query, "f": "latest"}
-        if start := params.get("start_time"):
-            request["since"] = start[:10]
-        if token := params.get("next_token"):
-            request["cursor"] = token
-        data = request_json(
-            self._client, "GET", f"{self._url}/search", headers=self._headers, params=request
-        )
-        posts = [
-            Post(p["id"], p["text"], datetime.fromisoformat(p["created_at"]).date())
-            for p in data.get("data", [])
-        ]
-        meta = {}
-        if posts:
-            meta["newest_id"] = max((p.id for p in posts), key=int)
-        if cursor := data.get("meta", {}).get("cursor"):
-            meta["next_token"] = cursor
-        return posts, meta
-
-    def is_gone(self, post_id: str) -> bool:
-        """True only when the service says the post or its author is no longer visible."""
+    def _get(self, path: str, params: dict | None = None) -> httpx.Response:
         time.sleep(self._pause)
         try:
-            response = self._client.get(f"{self._url}/tweets/{post_id}", headers=self._headers)
-            if response.is_success:
-                return False
-            code = response.json()["errors"][0]["code"]
-        except (httpx.TransportError, ValueError, KeyError, IndexError) as exc:
-            raise ProviderError(f"teapawt lookup failed: {exc}", retryable=True) from exc
-        if code in _GONE:
+            return self._client.get(
+                self._url + path, params=params, headers={"User-Agent": USER_AGENT}
+            )
+        except httpx.TransportError as exc:
+            raise ProviderError(f"teapawt unreachable: {exc}", retryable=True) from exc
+
+    def timeline(self, account: str, cursor: str | None = None) -> tuple[list, str | None]:
+        """One page of an account's own posts as (post, pinned) pairs, and the next cursor."""
+        if not account.replace("_", "").isalnum() or account.lower() in ("search", "hashtag"):
+            raise ProviderError(f"Not an account name: {account}")
+        response = self._get(f"/{account}", {"cursor": cursor} if cursor else None)
+        if response.status_code != 200:
+            raise ProviderError(
+                f"teapawt: HTTP {response.status_code} for @{account}",
+                retryable=response.status_code in (429, 500, 502, 503),
+            )
+        page = _Timeline()
+        page.feed(response.text)
+        if "timeline-protected" in response.text:
+            raise ProviderError(f"@{account} is private, so its posts can't be read")
+        if not page.is_timeline:
+            raise ProviderError(f"teapawt: no timeline on the page for @{account}")
+        posts = [
+            (Post(i.id, "".join(i.text).strip(), i.posted), i.pinned)
+            for i in page.items
+            if i.id.isdigit() and i.posted
+        ]
+        return posts, page.cursor
+
+    def is_gone(self, post_id: str) -> bool:
+        """True only when the page says the post or its account no longer exists."""
+        response = self._get(f"/i/status/{int(post_id)}")
+        if response.status_code == 200:
+            return False
+        if response.status_code == 404 and any(
+            title in response.text for title in ("Tweet not found", "Account not found")
+        ):
             return True
-        raise ProviderError(f"teapawt lookup failed: {code}", retryable=response.status_code >= 500)
+        raise ProviderError(
+            f"teapawt: HTTP {response.status_code} for post {post_id}",
+            retryable=response.status_code in (429, 500, 502, 503),
+        )
