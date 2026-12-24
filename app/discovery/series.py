@@ -10,6 +10,9 @@ SERIES = {
     "DSN Hackathon": ["Data Science Nigeria Hackathon"],
     "MSN Hackathon": [],
     "Zura Hack": [],
+    "Zenith Bank Zecathon": ["Zecathon", "Zenathon", "Zenith Tech Fair Hackathon"],
+    "GTCO HabariPay Squad Hackathon": ["Squad Hackathon", "HabariPay Squad Hackathon"],
+    "3MTT Hackathon": ["3MTT Regional Hackathon"],
 }
 _EDITION = re.compile(r"[\s:,\-–]+(?:((?:19|20)\d\d)|(\d{1,2}\.\d)|(\d{1,2})|([IVX]{1,4}))$")
 

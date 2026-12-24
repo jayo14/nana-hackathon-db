@@ -16,6 +16,9 @@ class EventCandidate(BaseModel):
     city: str | None = None
     state: str | None = None
     event_format: Literal["physical", "virtual", "hybrid"] | None = None
+    held_in_nigeria: bool | None = Field(
+        None, description="True only if the page says people attended in Nigeria"
+    )
     organiser_names: list[str] = []
     evidence_excerpt: str = Field(description=_EXCERPT)
 

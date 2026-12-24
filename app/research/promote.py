@@ -134,6 +134,8 @@ class _Run:
     def edition(self, candidate: Candidate, event_name: str) -> Edition:
         db = self.db
         series, number, year = self.read(candidate, event_name)
+        if not year and number:  # another source may have dated this numbered edition
+            year = self.facts.get((series.casefold(), number), {}).get("year")
         if not year and len(self.years.get(series.casefold(), ())) == 1:
             (year,) = self.years[series.casefold()]
         hackathon = _named(db, Hackathon, series)
@@ -153,10 +155,11 @@ class _Run:
             raise _Skip("year_unknown")
         key = (series.casefold(), number)
         facts = self.facts.get(key if number else (series.casefold(), year), {})
-        excerpt = candidate.payload["evidence_excerpt"]
+        excerpt = candidate.payload["evidence_excerpt"] or None
         state = state_of(facts.get("state"), facts.get("city"))
         online = facts.get("event_format") == "virtual"
-        if not (state or online):
+        in_nigeria = bool(state or facts.get("held_in_nigeria"))
+        if not (in_nigeria or online):
             raise _Skip("place_unknown")
         sources = self.sources(candidate)
         if hackathon is None:
@@ -177,14 +180,14 @@ class _Run:
             end_date=facts.get("end_date"),
             location_id=location and location.id,
             event_format=facts.get("event_format") or "unknown",
-            nigeria_link="held_in_nigeria" if state else "nigerian_hosted_online",
+            nigeria_link="held_in_nigeria" if in_nigeria else "nigerian_hosted_online",
         )
         self.made["edition"] += 1
         return edition
 
     def entry(self, candidate, edition, project_name=None, team_name=None) -> Submission:
         """The entry in this edition going by either name, created if there is none."""
-        db, excerpt = self.db, candidate.payload["evidence_excerpt"]
+        db, excerpt = self.db, candidate.payload["evidence_excerpt"] or None
         rows = db.execute(
             select(Submission, Project, Team)
             .outerjoin(Project, Project.id == Submission.project_id)
@@ -266,7 +269,7 @@ class _Run:
             )
         ).first()
         sources = self.sources(candidate)
-        excerpt = payload["evidence_excerpt"]
+        excerpt = payload["evidence_excerpt"] or None
         if same:
             predicate, value = records._primary_value("result", same)
             evidence.add_claim(

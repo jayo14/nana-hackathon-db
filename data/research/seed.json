@@ -1,0 +1,577 @@
+{
+ "editions": [
+  {
+   "series": "Hackaholics",
+   "number": "2.0",
+   "year": 2020,
+   "source": "https://nigeriacommunicationsweek.com.ng/wema-bank-unveils-hackaholic-2-0-bootcamp-winners",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Plumpter",
+     "type": "category",
+     "rank": 1,
+     "category": "Fintech",
+     "amount": 2187500,
+     "currency": "NGN"
+    },
+    {
+     "name": "My Lotto Hub",
+     "type": "category",
+     "rank": 1,
+     "category": "Gaming",
+     "amount": 2187500,
+     "currency": "NGN"
+    },
+    {
+     "name": "FarmSquare",
+     "type": "category",
+     "rank": 1,
+     "category": "Agritech",
+     "amount": 2187500,
+     "currency": "NGN"
+    },
+    {
+     "name": "Natal Cares",
+     "type": "category",
+     "rank": 1,
+     "category": "Healthtech",
+     "amount": 2187500,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Hackaholics",
+   "number": "3.0",
+   "year": 2022,
+   "state": "Lagos",
+   "city": "Lagos",
+   "source": "https://leadership.ng/students-win-millions-of-naira-at-hackaholics-3-0",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Roomme",
+     "type": "overall",
+     "rank": 1,
+     "amount": 2500000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Ajovest",
+     "type": "unknown",
+     "amount": 1000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Hackaholics",
+   "number": "4.0",
+   "year": 2023,
+   "source": "https://tribuneonlineng.com/healthtech-ireti-wins-n15m-at-wema-banks-hackaholics-4-0",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Ireti",
+     "type": "overall",
+     "rank": 1,
+     "amount": 15000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Hackaholics",
+   "number": "5.0",
+   "year": 2024,
+   "source": "https://nannews.ng/hackaholics-5-0-wema-bank-awards-n145m-to-7-innovators",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Feegor",
+     "type": "overall",
+     "rank": 1,
+     "amount": 50000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Empayment AI",
+     "type": "overall",
+     "rank": 2,
+     "amount": 35000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Bloom Beauty",
+     "type": "overall",
+     "rank": 3,
+     "amount": 20000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Hackaholics",
+   "number": "6.0",
+   "year": 2025,
+   "source": "https://tribuneonlineng.com/chao-voc-ai-clinch-top-honours-at-hackaholics-6-0/",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "VOC AI",
+     "type": "track",
+     "rank": 1,
+     "category": "Hackathon"
+    },
+    {
+     "name": "Illumitrust",
+     "type": "track",
+     "rank": 2,
+     "category": "Hackathon",
+     "amount": 15000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Fix Fraud AI",
+     "type": "track",
+     "rank": 3,
+     "category": "Hackathon",
+     "amount": 10000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Rapid Dev",
+     "type": "track",
+     "category": "Hackathon",
+     "amount": 5000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Chao",
+     "type": "track",
+     "rank": 1,
+     "category": "Ideathon",
+     "amount": 25000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Varsity Scape",
+     "type": "track",
+     "rank": 2,
+     "category": "Ideathon",
+     "amount": 20000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Farmslate",
+     "type": "track",
+     "rank": 3,
+     "category": "Ideathon",
+     "amount": 15000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Sane AI",
+     "type": "track",
+     "category": "Ideathon",
+     "amount": 5000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Fertitude",
+     "type": "category",
+     "rank": 1,
+     "category": "Women-led",
+     "amount": 5000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Hackaholics",
+   "number": "7.0",
+   "year": 2026,
+   "state": "Lagos",
+   "city": "Lagos",
+   "source": "https://www.thisdaylive.com/2026/11/12/wema-bank-awards-n300m-to-11-innovators-at-hackaholics-7-0/",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Niteon",
+     "type": "overall",
+     "rank": 1,
+     "amount": 60000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Acceede",
+     "type": "track",
+     "rank": 2,
+     "category": "Startup/Ideathon",
+     "amount": 40000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "All-Arbitrates",
+     "type": "track",
+     "rank": 3,
+     "category": "Startup/Ideathon",
+     "amount": 20000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Craft Planet",
+     "type": "track",
+     "rank": 1,
+     "category": "Social Impact",
+     "amount": 40000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "SocialSign",
+     "type": "track",
+     "rank": 2,
+     "category": "Social Impact",
+     "amount": 30000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Harthio",
+     "type": "track",
+     "rank": 3,
+     "category": "Social Impact",
+     "amount": 20000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "MamaAlert",
+     "type": "track",
+     "rank": 1,
+     "category": "Women-Led",
+     "amount": 20000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "URI",
+     "type": "track",
+     "rank": 2,
+     "category": "Women-Led",
+     "amount": 10000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Neural Forge",
+     "type": "track",
+     "rank": 1,
+     "category": "Hackathon",
+     "amount": 30000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Nexa AI",
+     "type": "track",
+     "rank": 2,
+     "category": "Hackathon",
+     "amount": 20000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Vhorde",
+     "type": "track",
+     "rank": 3,
+     "category": "Hackathon",
+     "amount": 10000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Cavista Hackathon",
+   "number": "2.0",
+   "year": 2024,
+   "state": "Lagos",
+   "city": "Lagos",
+   "source": "https://tribuneonlineng.com/tech-talent-lagos-state-university-claims-top-honours-at-2024-cavista-hackathon",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Eternal AI",
+     "type": "overall",
+     "rank": 1,
+     "amount": 1000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Rescue Link",
+     "type": "overall",
+     "rank": 2,
+     "amount": 750000,
+     "currency": "NGN"
+    },
+    {
+     "name": "healthALT",
+     "type": "overall",
+     "rank": 3,
+     "amount": 500000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Cavista Hackathon",
+   "number": "3.0",
+   "year": 2025,
+   "state": "Lagos",
+   "city": "Lagos",
+   "source": "https://techeconomy.ng/team-stark-underflow-wins-3rd-cavista-technologies-hackathon",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Stark Underflow",
+     "type": "overall",
+     "rank": 1,
+     "amount": 2000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Cavista Hackathon",
+   "number": "4.0",
+   "year": 2026,
+   "state": "Lagos",
+   "city": "Lagos",
+   "source": "https://techeconomy.ng/lasu-bytebros-win-4th-cavista-hackathon-lagos",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "LASU ByteBros",
+     "type": "overall",
+     "rank": 1,
+     "amount": 2000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Zenith Bank Zecathon",
+   "number": "1.0",
+   "year": 2019,
+   "state": "Lagos",
+   "city": "Lagos",
+   "source": "https://thecondia.com/zenith-tech-fair-hackathon-winners",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Octave Analytics",
+     "type": "overall",
+     "rank": 1,
+     "amount": 10000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "haulr.ng",
+     "type": "overall",
+     "rank": 2,
+     "amount": 6000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "reQuid",
+     "type": "overall",
+     "rank": 3,
+     "amount": 5000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Zenith Bank Zecathon",
+   "number": "2.0",
+   "year": 2022,
+   "source": "https://investdata.com.ng/11-finalists-win-n53m-prize-money-at-zenith-tech-fair-2-0",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Ecotutu",
+     "type": "overall",
+     "rank": 1,
+     "amount": 20000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Foris Labs",
+     "type": "overall",
+     "rank": 2,
+     "amount": 15000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Finva",
+     "type": "overall",
+     "rank": 3,
+     "amount": 10000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Zenith Bank Zecathon",
+   "number": "5.0",
+   "year": 2025,
+   "source": "https://techcabal.com/2026/01/06/zecathon-5-0",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "TrustLoop",
+     "type": "overall",
+     "rank": 1,
+     "amount": 30000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "Zenith Bank Zecathon",
+   "number": "6.0",
+   "year": 2026,
+   "source": "https://www.thisdaylive.com/2026/11/19/zenith-bank-unveils-n190m-zecathon-6-0-winners/",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "Team Solo",
+     "type": "track",
+     "rank": 1,
+     "category": "Hackathon",
+     "amount": 35000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "10x Brains",
+     "type": "track",
+     "rank": 2,
+     "category": "Hackathon",
+     "amount": 20000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Rumour Hunters",
+     "type": "track",
+     "rank": 3,
+     "category": "Hackathon",
+     "amount": 15000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Cutstruct",
+     "type": "track",
+     "rank": 1,
+     "category": "Startup Pitch",
+     "amount": 35000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Sproutly",
+     "type": "track",
+     "rank": 2,
+     "category": "Startup Pitch",
+     "amount": 20000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "PharmaRun",
+     "type": "track",
+     "rank": 3,
+     "category": "Startup Pitch",
+     "amount": 15000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "AUI Brand",
+     "type": "track",
+     "rank": 4,
+     "category": "Startup Pitch",
+     "amount": 10000000,
+     "currency": "NGN"
+    },
+    {
+     "name": "ProDevs",
+     "type": "track",
+     "rank": 5,
+     "category": "Startup Pitch",
+     "amount": 10000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "GTCO HabariPay Squad Hackathon",
+   "number": "3.0",
+   "year": 2026,
+   "state": "Lagos",
+   "city": "Lagos",
+   "source": "https://x.com/i/status/2056670537196167229",
+   "authority": "personal",
+   "results": [
+    {
+     "name": "Guild",
+     "type": "overall",
+     "rank": 1,
+     "amount": 5000000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "3MTT Hackathon",
+   "year": 2025,
+   "state": "Lagos",
+   "city": "Lagos",
+   "source": "https://techcabal.com/2025/12/10/nevo-wins-3mtt-south-west-innovation-hackathon",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "NEVO",
+     "type": "overall",
+     "rank": 1,
+     "amount": 500000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Microbiz",
+     "type": "overall",
+     "rank": 2,
+     "amount": 300000,
+     "currency": "NGN"
+    },
+    {
+     "name": "Fincoach",
+     "type": "overall",
+     "rank": 3,
+     "amount": 200000,
+     "currency": "NGN"
+    }
+   ]
+  },
+  {
+   "series": "DSN Hackathon",
+   "number": "3.0",
+   "year": 2026,
+   "source": "https://unilag.edu.ng/?p=75653",
+   "authority": "independent",
+   "results": [
+    {
+     "name": "SABI",
+     "type": "overall",
+     "rank": 2
+    },
+    {
+     "name": "PulseAgent",
+     "type": "overall",
+     "rank": 3
+    }
+   ]
+  }
+ ]
+}

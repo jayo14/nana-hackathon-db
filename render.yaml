@@ -23,7 +23,7 @@ services:
     dockerfilePath: ./docker/Dockerfile
     dockerContext: .
     preDeployCommand: alembic upgrade head
-    initialDeployHook: python -m app.pilot.loader # loads candidates; publishes nothing
+    initialDeployHook: python -m app.pilot.loader && python -m app.research.seed
     healthCheckPath: /health/ready
     envVars:
       - key: NHI_DATABASE_URL
