@@ -9,7 +9,7 @@ from sqlalchemy.orm import Session
 
 from app.discovery.base import CrawlAdapter, ProviderError, SearchAdapter
 from app.discovery.urls import RESTRICTED_PLATFORMS, platform_of
-from app.discovery.x import PAGE_MIN, XAdapter, collect
+from app.discovery.x import PAGE_MIN, collect
 from app.extraction.schemas import Extraction
 from app.models import Candidate, Source
 from app.models.enums import CandidateState, SourceAuthority
@@ -69,50 +69,79 @@ _REPORTS = re.compile(
 
 def run_x_search(
     db: Session,
-    adapter: XAdapter,
+    adapters: list,
     queries: list[str],
     *,
     cursors: dict[str, dict],
     budget: int,
     since: date,
 ) -> dict:
-    """Store each post with the date it was made. The budget is shared between the queries."""
+    """Store each post with the date it was made. The budget is shared between the queries.
+
+    `adapters` are tried in order for each query, so a later one covers for one that fails.
+    Each keeps its own place, but all share the newest post seen, as post IDs are the same.
+    """
     updated, per_query, errors, wanted = {}, {}, [], []
-    read = 0
+    read, answered = 0, 0
+    used: dict[str, int] = {}
     for index, query in enumerate(queries):
         share = (budget - read) // (len(queries) - index)
         if share < PAGE_MIN:
             share = min(PAGE_MIN, budget - read)
-        try:
-            posts, updated[query] = collect(adapter, query, cursors.get(query, {}), share, since)
-        except ProviderError as exc:
-            errors.append({"query": query, "error": str(exc), "retryable": exc.retryable})
-            continue
-        read += len(posts)
-        per_query[query] = len(posts)
-        for post in posts:
-            known = db.scalar(select(Source.id).where(Source.canonical_url == post.url))
-            source = evidence.add_source(
-                db,
-                post.url,
-                authority=SourceAuthority.PERSONAL,
-                title=" ".join(post.text.split())[:120],
-                published_at=post.posted,
-                content_text=f"Posted on {post.posted.isoformat()}.\n{post.text}",
-                licensed=True,
-            )
-            if not known and _REPORTS.search(post.text):
-                wanted.append(str(source.id))
-    if errors and len(errors) == len(queries):
+        known = cursors.get(query, {})
+        newest = max(
+            (c["newest"] for c in known.values() if c.get("newest")), key=int, default=None
+        )
+        for adapter in adapters:
+            cursor = {**known.get(adapter.name, {}), "newest": newest}
+            try:
+                posts, cursor = collect(adapter, query, cursor, share, since)
+            except ProviderError as exc:
+                errors.append(
+                    {
+                        "provider": adapter.name,
+                        "query": query,
+                        "error": str(exc),
+                        "retryable": exc.retryable,
+                    }
+                )
+                continue
+            answered += 1
+            updated[query] = {**known, adapter.name: cursor}
+            read += len(posts)
+            per_query[query] = len(posts)
+            used[adapter.name] = used.get(adapter.name, 0) + len(posts)
+            wanted += _store_posts(db, posts)
+            break
+    if errors and not answered:
         raise ProviderError(errors[0]["error"], retryable=errors[0]["retryable"])
     return {
-        "provider": adapter.name,
         "posts_read": read,
+        "posts_by_provider": used,
         "posts_by_query": per_query,
         "cursors": updated,
         "errors": errors,
         "source_ids_to_extract": wanted,
     }
+
+
+def _store_posts(db: Session, posts: list) -> list[str]:
+    """Returns the sources that are new and worth extracting."""
+    wanted = []
+    for post in posts:
+        known = db.scalar(select(Source.id).where(Source.canonical_url == post.url))
+        source = evidence.add_source(
+            db,
+            post.url,
+            authority=SourceAuthority.PERSONAL,
+            title=" ".join(post.text.split())[:120],
+            published_at=post.posted,
+            content_text=f"Posted on {post.posted.isoformat()}.\n{post.text}",
+            licensed=True,
+        )
+        if not known and _REPORTS.search(post.text):
+            wanted.append(str(source.id))
+    return wanted
 
 
 def crawl_source(db: Session, adapter: CrawlAdapter, source_id) -> dict:

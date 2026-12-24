@@ -82,7 +82,7 @@ def generate(
 
 
 def x_queries(series: list[str] | None = None) -> list[str]:
-    """Searches in X's query language, kept under its 1,024 character limit."""
+    """Searches in X's query language, under the fallback's 512 character limit."""
     won = '(winner OR winners OR won OR "1st place" OR "first place" OR finalists)'
     names = list(dict.fromkeys([*SERIES, *(series or [])]))
     aliases = [a for name in names for a in [name, *SERIES.get(name, [])]]
@@ -92,7 +92,7 @@ def x_queries(series: list[str] | None = None) -> list[str]:
     ]
     group: list[str] = []
     for alias in aliases:
-        if group and len(" OR ".join([*group, f'"{alias}"'])) > 800:
+        if group and len(" OR ".join([*group, f'"{alias}"'])) > 350:
             queries.append(f"({' OR '.join(group)}) {won} -is:retweet")
             group = []
         group.append(f'"{alias}"')

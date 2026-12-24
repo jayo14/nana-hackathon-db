@@ -1,7 +1,9 @@
 """Research jobs: what ran, with what result, and what failed."""
 
 import logging
+import re
 import uuid
+from collections import Counter
 from collections.abc import Callable
 from datetime import UTC, datetime, timedelta
 from typing import Literal
@@ -14,15 +16,17 @@ from app.core.config import Settings, get_settings
 from app.core.errors import RuleViolation
 from app.discovery import query_generator
 from app.discovery.base import ProviderError
+from app.discovery.compliance import ComplianceAdapter
 from app.discovery.firecrawl import FirecrawlAdapter
 from app.discovery.github import GitHubAdapter
 from app.discovery.tavily import TavilyAdapter
+from app.discovery.teapawt import TeapawtAdapter
 from app.discovery.urls import is_restricted
 from app.discovery.x import XAdapter
 from app.extraction.extractor import ClaudeExtractor
 from app.models import Hackathon, ResearchJob, Source
 from app.models.enums import JobStatus, ReviewState
-from app.research import promote
+from app.research import promote, removal
 from app.services import ingestion
 
 log = logging.getLogger(__name__)
@@ -67,6 +71,7 @@ PARAMS: dict[str, type[_Params]] = {
     "discover_projects": EventDiscoveryParams,
     "search_github": DiscoveryParams,
     "search_x": XParams,
+    "remove_deleted": _Params,
     "crawl_source": SourceParams,
     "extract_source": SourceParams,
     "refresh_sources": RefreshParams,
@@ -76,6 +81,7 @@ JobKind = Literal[
     "discover_projects",
     "search_github",
     "search_x",
+    "remove_deleted",
     "crawl_source",
     "extract_source",
     "refresh_sources",
@@ -96,6 +102,24 @@ class Providers:
 
     def x(self):
         return XAdapter(self.settings.x_bearer_token)
+
+    def teapawt(self):
+        return TeapawtAdapter(self.settings.teapawt_api_key, self.settings.teapawt_url)
+
+    def post_search(self) -> list:
+        """X first, then the fallback, keeping whichever has its key."""
+        found, missing = [], []
+        for make in (self.x, self.teapawt):
+            try:
+                found.append(make())
+            except ProviderError as exc:
+                missing.append(str(exc))
+        if not found:
+            raise ProviderError("; ".join(missing))
+        return found
+
+    def compliance(self):
+        return ComplianceAdapter(self.settings.x_bearer_token)
 
     def crawler(self):
         return FirecrawlAdapter(self.settings.firecrawl_api_key)
@@ -146,6 +170,72 @@ def past_cursors(db: Session) -> dict[str, dict]:
     return cursors
 
 
+def _posts_held(db: Session) -> dict[str, Source]:
+    """Every X post still on file, by post ID, longest unchecked first."""
+    stmt = (
+        select(Source)
+        .where(Source.platform == "x", Source.retrieval_status != removal.REMOVED)
+        .order_by(Source.last_checked_at.nulls_first(), Source.collected_at)
+    )
+    found = {}
+    for source in db.scalars(stmt):
+        if match := re.search(r"/status/(\d+)", source.canonical_url):
+            found[match[1]] = source
+    return found
+
+
+def _pending_compliance(db: Session) -> str | None:
+    """The X compliance job started by the last run and not yet collected."""
+    summary = db.scalar(
+        select(ResearchJob.result_summary)
+        .where(ResearchJob.status == JobStatus.SUCCEEDED, ResearchJob.kind == "remove_deleted")
+        .order_by(ResearchJob.finished_at.desc())
+        .limit(1)
+    )
+    return (summary or {}).get("pending")
+
+
+def _remove_deleted(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict, list]:
+    """Ask X which posts are gone. If X can't say, ask the fallback about some of them."""
+    held = _posts_held(db)
+    pending, gone, failed, checked_by = _pending_compliance(db), [], None, "x"
+    try:
+        x = providers.compliance()
+        if pending:
+            answer = x.gone(pending)
+            if answer is not None:
+                gone, pending = answer, None
+        elif held:
+            pending = x.start(list(held))
+    except ProviderError as exc:
+        failed, pending, checked_by = str(exc), None, "teapawt"
+        fallback = providers.teapawt()
+        for post_id, source in list(held.items())[: providers.settings.removal_checks_per_run]:
+            try:
+                if fallback.is_gone(post_id):
+                    gone.append(post_id)
+            except ProviderError as lookup:
+                if not gone:
+                    raise ProviderError(f"{exc}; {lookup}", retryable=True) from lookup
+                break
+            source.last_checked_at = datetime.now(UTC)
+    removed = [held[i] for i in gone if i in held]
+    deleted: Counter = Counter()
+    for source in removed:
+        deleted.update(removal.remove_source(db, source))
+    summary = {
+        "posts_held": len(held),
+        "checked_by": checked_by,
+        "posts_removed": len(removed),
+        "records_deleted": dict(deleted),
+        "pending": pending,
+        "x_error": failed,
+    }
+    if removed and providers.settings.auto_publish:
+        summary["publishing"] = promote.promote(db)  # what other sources still support
+    return summary, []
+
+
 def _series(db: Session) -> list[str]:
     """Hackathons already found, so their other editions are searched for too."""
     stmt = select(Hackathon.name).where(Hackathon.review_state == ReviewState.APPROVED)
@@ -157,7 +247,7 @@ def _search_x(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict
     budget = params.max_posts or providers.settings.x_max_posts_per_run
     summary = ingestion.run_x_search(
         db,
-        providers.x(),
+        providers.post_search(),
         params.queries or query_generator.x_queries(_series(db)),
         cursors=past_cursors(db),
         budget=budget,
@@ -219,6 +309,8 @@ def _execute(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict,
         return summary, []
     if job.kind == "search_x":
         return _search_x(db, job, providers)
+    if job.kind == "remove_deleted":
+        return _remove_deleted(db, job, providers)
     if job.kind == "refresh_sources":
         return _refresh(db, job)
     return _discover(db, job, providers)

@@ -18,6 +18,10 @@ class Settings(BaseSettings):
     x_bearer_token: str = ""
     x_max_posts_per_run: int = 200
     x_since: date = date(2020, 1, 1)  # how far back the archive is read
+    # Fallback when X's API fails: a third-party service that needs a paid Search Pass key.
+    teapawt_api_key: str = ""
+    teapawt_url: str = "https://teapawt.org"
+    removal_checks_per_run: int = 100  # one request each, only used when X can't be asked
     extraction_model: str = "claude-opus-5-6"
     # Publish extracted records at once, marked unverified. Off: they wait for a reviewer.
     auto_publish: bool = True

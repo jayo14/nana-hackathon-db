@@ -4,6 +4,7 @@ import httpx
 
 from app.core.config import Settings
 from app.discovery import query_generator
+from app.discovery.teapawt import TeapawtAdapter
 from app.discovery.x import XAdapter, collect
 from app.models import ResearchJob, Source
 from app.services import jobs
@@ -44,8 +45,8 @@ class _Providers(jobs.Providers):
         super().__init__(Settings(x_max_posts_per_run=20))
         self.adapter = adapter
 
-    def x(self):
-        return self.adapter
+    def post_search(self):
+        return [self.adapter]
 
 
 def test_posts_are_stored_with_their_date_and_queued_for_extraction(db):
@@ -62,4 +63,27 @@ def test_queries_put_lagos_and_recurring_series_first():
     queries = query_generator.generate(limit=12, years=[2026, 2025])
     assert sum("Lagos" in q for q in queries) >= 4
     assert any('"Hackaholics"' in q for q in queries)
-    assert all(len(q) <= 1024 for q in query_generator.x_queries(["Some Other Hack"] * 3))
+    assert all(len(q) <= 512 for q in query_generator.x_queries(["Some Other Hack"] * 3))
+
+
+def test_the_fallback_is_used_when_x_fails(db):
+    def refuse(request):
+        return httpx.Response(402, json={"title": "CreditsDepleted"})
+
+    def answer(request):
+        assert request.headers["authorization"] == "Bearer tpk_test"
+        assert "-filter:retweets" in request.url.params["q"]
+        post = {"id": "8", "text": "We won in Lagos", "created_at": "2026-05-02T10:00:00Z"}
+        return httpx.Response(200, json={"data": [post], "meta": {}})
+
+    x = XAdapter("token", httpx.Client(transport=httpx.MockTransport(refuse)), pause=0)
+    other = TeapawtAdapter(
+        "tpk_test", client=httpx.Client(transport=httpx.MockTransport(answer)), pause=0
+    )
+    providers = _Providers(x)
+    providers.post_search = lambda: [x, other]
+    job = jobs.create(db, "search_x", {"queries": ["hackathon Lagos -is:retweet"]})
+    summary, follow = jobs._execute(db, job, providers)
+    assert summary["posts_by_provider"] == {"teapawt": 1} and len(follow) == 1
+    assert summary["errors"][0]["provider"] == "x"
+    assert summary["cursors"]["hackathon Lagos -is:retweet"]["teapawt"]["newest"] == "8"

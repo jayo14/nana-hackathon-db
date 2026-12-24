@@ -55,12 +55,18 @@ class XAdapter:
 
 def _read(adapter: XAdapter, window: dict, budget: int) -> tuple:
     """Read one time window until it ends or the budget does: posts, resume token, newest id."""
-    posts, token, newest = [], window.get("token"), None
-    while budget - len(posts) >= PAGE_MIN:
+    posts, token, newest, empty = [], window.get("token"), None, 0
+    while budget - len(posts) >= PAGE_MIN and empty < 2:
         params = {**window["params"], "max_results": min(PAGE_MAX, budget - len(posts))}
         if token:
             params["next_token"] = token
-        page, meta = adapter.page(params)
+        try:
+            page, meta = adapter.page(params)
+        except ProviderError:
+            if not posts:
+                raise
+            break  # keep what was read and resume from here next time
+        empty = 0 if page else empty + 1
         posts += page
         newest = newest or meta.get("newest_id")
         token = meta.get("next_token")

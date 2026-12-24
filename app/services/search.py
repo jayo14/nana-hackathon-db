@@ -51,6 +51,8 @@ def _sources(db: Session, subjects: list[tuple[str, object]]) -> list[dict]:
     for subject_type, record in subjects:
         for claim in evidence.live_claims(db, subject_type, record.id):
             for link, source in evidence.evidence_for(db, claim.id):
+                if source.retrieval_status == "removed":
+                    continue
                 found[source.id] = {
                     "id": source.id,
                     "url": source.url,
