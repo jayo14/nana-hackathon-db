@@ -14,6 +14,8 @@ class Settings(BaseSettings):
     github_token: str = ""
     firecrawl_api_key: str = ""
     extraction_model: str = "claude-opus-5-6"
+    # Publish extracted records at once, marked unverified. Off: they wait for a reviewer.
+    auto_publish: bool = True
     # Scheduled jobs spend provider credits. Days are cron syntax: "mon" or "mon,thu".
     schedule_enabled: bool = True
     # Paces calls to providers and websites so a large batch doesn't get us limited or banned.

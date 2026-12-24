@@ -21,6 +21,7 @@ from app.discovery.urls import is_restricted
 from app.extraction.extractor import ClaudeExtractor
 from app.models import ResearchJob, Source
 from app.models.enums import JobStatus
+from app.research import promote
 from app.services import ingestion
 
 log = logging.getLogger(__name__)
@@ -161,7 +162,10 @@ def _execute(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict,
         return summary, follow
     if job.kind == "extract_source":
         source_id = uuid.UUID(job.params["source_id"])
-        return ingestion.extract_source(db, providers.extractor(), source_id, job.id), []
+        summary = ingestion.extract_source(db, providers.extractor(), source_id, job.id)
+        if providers.settings.auto_publish:
+            summary["publishing"] = promote.promote(db)
+        return summary, []
     if job.kind == "refresh_sources":
         return _refresh(db, job)
     return _discover(db, job, providers)
