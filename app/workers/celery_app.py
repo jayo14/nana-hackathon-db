@@ -33,6 +33,7 @@ celery_app.conf.update(
     task_time_limit=900,
     task_ignore_result=True,  # outcomes live in research_jobs
     timezone="Africa/Lagos",
+    task_annotations={"nhi.run_job": {"rate_limit": f"{get_settings().jobs_per_minute}/m"}},
     broker_transport_options={
         "priority_steps": list(range(10)),
         "queue_order_strategy": "priority",

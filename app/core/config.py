@@ -16,6 +16,8 @@ class Settings(BaseSettings):
     extraction_model: str = "claude-opus-5-6"
     # Scheduled jobs spend provider credits. Days are cron syntax: "mon" or "mon,thu".
     schedule_enabled: bool = True
+    # Paces calls to providers and websites so a large batch doesn't get us limited or banned.
+    jobs_per_minute: int = 10
     discovery_days: str = "mon"
     github_days: str = "tue"
     refresh_days: str = "thu"
