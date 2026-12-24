@@ -1,7 +1,30 @@
 from celery import Celery
 from celery.schedules import crontab
 
-from app.core.config import get_settings
+from app.core.config import Settings, get_settings
+
+
+def beat_schedule(settings: Settings) -> dict:
+    if not settings.schedule_enabled:
+        return {}
+    follow = {"follow": True, "max_follow": settings.max_follow}
+
+    def job(days: str, hour: int, minute: int, kind: str, params: dict) -> dict:
+        return {
+            "task": "nhi.schedule",
+            "schedule": crontab(day_of_week=days, hour=hour, minute=minute),
+            "args": (kind, params),
+        }
+
+    refresh = {"stale_days": settings.stale_after_days, "max_sources": settings.max_refresh}
+    return {
+        "event-discovery": job(
+            settings.discovery_days, 3, 17, "discover_events", {"max_queries": 20, **follow}
+        ),
+        "github-discovery": job(settings.github_days, 4, 23, "search_github", follow),
+        "source-refresh": job(settings.refresh_days, 2, 41, "refresh_sources", refresh),
+    }
+
 
 celery_app = Celery("nhi", broker=get_settings().redis_url, include=["app.workers.tasks"])
 celery_app.conf.update(
@@ -14,16 +37,5 @@ celery_app.conf.update(
         "priority_steps": list(range(10)),
         "queue_order_strategy": "priority",
     },
-    beat_schedule={
-        "daily-event-discovery": {
-            "task": "nhi.schedule",
-            "schedule": crontab(hour=3, minute=17),
-            "args": ("discover_events", {"max_queries": 20, "follow": True}),
-        },
-        "weekly-github-discovery": {
-            "task": "nhi.schedule",
-            "schedule": crontab(day_of_week="monday", hour=4, minute=23),
-            "args": ("search_github", {}),
-        },
-    },
+    beat_schedule=beat_schedule(get_settings()),
 )

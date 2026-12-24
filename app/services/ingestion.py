@@ -1,10 +1,13 @@
 """Run discovery and retrieval. Results become sources, never canonical records."""
 
-from sqlalchemy import select
+import hashlib
+from datetime import UTC, datetime, timedelta
+
+from sqlalchemy import case, or_, select
 from sqlalchemy.orm import Session
 
 from app.discovery.base import CrawlAdapter, ProviderError, SearchAdapter
-from app.discovery.urls import platform_of
+from app.discovery.urls import RESTRICTED_PLATFORMS, platform_of
 from app.extraction.schemas import Extraction
 from app.models import Candidate, Source
 from app.models.enums import CandidateState, SourceAuthority
@@ -64,13 +67,22 @@ def crawl_source(db: Session, adapter: CrawlAdapter, source_id) -> dict:
         if platform_of(source.canonical_url) != "web":
             source.retrieval_status = "not_permitted"
         raise
+    content_hash = hashlib.sha256(page.text.encode()).hexdigest()
+    changed = content_hash != source.content_hash
     source.title = source.title or page.title
     source.content_text = page.text
+    source.content_hash = content_hash
+    source.last_checked_at = datetime.now(UTC)
     source.retrieval_status = "fetched"
     if source.authority == SourceAuthority.SEARCH_RESULT:
         source.authority = evidence.retrieved_authority(source.platform, source.publisher_domain)
     db.flush()
-    return {"provider": adapter.name, "source_id": str(source.id), "characters": len(page.text)}
+    return {
+        "provider": adapter.name,
+        "source_id": str(source.id),
+        "characters": len(page.text),
+        "changed": changed,
+    }
 
 
 _KINDS = {"events": "event", "judges": "judge", "projects": "project", "results": "result"}
@@ -86,6 +98,32 @@ def _dedupe_key(kind: str, payload: dict) -> str:
     return "|".join(
         " ".join(str(payload.get(f) or "").casefold().split()) for f in _KEY_FIELDS[kind]
     )
+
+
+def _facts(payload: dict) -> dict:
+    """A candidate's claims, without the quote and bookkeeping that vary between pages."""
+    ignored = ("evidence_excerpt", "also_seen_in", "variants", "source_id")
+    return {k: v for k, v in payload.items() if k not in ignored}
+
+
+def due_for_refresh(db: Session, stale_days: int, limit: int) -> list[Source]:
+    """Retrievable pages not checked recently: the most authoritative and oldest first."""
+    cutoff = datetime.now(UTC) - timedelta(days=stale_days)
+    rank = case(
+        {a: n for n, a in enumerate(SourceAuthority)},
+        value=Source.authority,
+        else_=len(SourceAuthority),
+    )
+    stmt = (
+        select(Source)
+        .where(
+            Source.platform.not_in(RESTRICTED_PLATFORMS),
+            or_(Source.last_checked_at.is_(None), Source.last_checked_at < cutoff),
+        )
+        .order_by(rank, Source.last_checked_at.asc().nulls_first(), Source.collected_at)
+        .limit(limit)
+    )
+    return list(db.scalars(stmt))
 
 
 def store_candidates(db: Session, source: Source, extraction: Extraction, job_id=None) -> dict:
@@ -106,6 +144,12 @@ def store_candidates(db: Session, source: Source, extraction: Extraction, job_id
                         **existing.payload,
                         "also_seen_in": [*seen, str(source.id)],
                     }
+                # Keep what a later or different page says, so a correction isn't lost.
+                told = _facts(payload)
+                variants = existing.payload.get("variants", [])
+                if told != _facts(existing.payload) and all(told != _facts(v) for v in variants):
+                    variant = {**payload, "source_id": str(source.id)}
+                    existing.payload = {**existing.payload, "variants": [*variants, variant]}
                 repeated += 1
                 continue
             db.add(

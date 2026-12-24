@@ -29,6 +29,8 @@ class Source(Entity):
     excerpt: Mapped[str | None] = mapped_column(Text)
     content_text: Mapped[str | None] = mapped_column(Text)  # only where retention is permitted
     content_hash: Mapped[str | None]
+    # When the page was last retrieved, or last queued for it.
+    last_checked_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     retrieval_status: Mapped[str] = mapped_column(default="not_fetched")
 
 

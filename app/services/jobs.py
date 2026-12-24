@@ -3,7 +3,7 @@
 import logging
 import uuid
 from collections.abc import Callable
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
@@ -25,6 +25,8 @@ from app.services import ingestion
 
 log = logging.getLogger(__name__)
 MAX_ATTEMPTS = 4
+# Longer than the task time limit, so a job still "running" after this lost its worker.
+ABANDONED_AFTER = timedelta(minutes=20)
 
 
 class _Params(BaseModel):
@@ -47,15 +49,26 @@ class SourceParams(_Params):
     follow: bool = False
 
 
+class RefreshParams(_Params):
+    stale_days: int = Field(7, ge=1, le=365)
+    max_sources: int = Field(20, ge=1, le=200)
+
+
 PARAMS: dict[str, type[_Params]] = {
     "discover_events": DiscoveryParams,
     "discover_projects": EventDiscoveryParams,
     "search_github": DiscoveryParams,
     "crawl_source": SourceParams,
     "extract_source": SourceParams,
+    "refresh_sources": RefreshParams,
 }
 JobKind = Literal[
-    "discover_events", "discover_projects", "search_github", "crawl_source", "extract_source"
+    "discover_events",
+    "discover_projects",
+    "search_github",
+    "crawl_source",
+    "extract_source",
+    "refresh_sources",
 ]
 
 
@@ -128,15 +141,29 @@ def _discover(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict
     return summary, follow_ups
 
 
+def _refresh(db: Session, job: ResearchJob) -> tuple[dict, list]:
+    params = RefreshParams.model_validate(job.params)
+    due = ingestion.due_for_refresh(db, params.stale_days, params.max_sources)
+    for source in due:
+        # Marked now so a page that keeps failing waits its turn like the others.
+        source.last_checked_at = datetime.now(UTC)
+    follow = [("crawl_source", {"source_id": str(s.id), "follow": True}) for s in due]
+    return {"queued": len(due)}, follow
+
+
 def _execute(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict, list]:
     if job.kind == "crawl_source":
         source_id = uuid.UUID(job.params["source_id"])
         summary = ingestion.crawl_source(db, providers.crawler(), source_id)
-        follow = [("extract_source", {"source_id": str(source_id)})] if job.params["follow"] else []
+        follow = []
+        if job.params["follow"] and summary["changed"]:  # an unchanged page costs no model call
+            follow = [("extract_source", {"source_id": str(source_id)})]
         return summary, follow
     if job.kind == "extract_source":
         source_id = uuid.UUID(job.params["source_id"])
         return ingestion.extract_source(db, providers.extractor(), source_id, job.id), []
+    if job.kind == "refresh_sources":
+        return _refresh(db, job)
     return _discover(db, job, providers)
 
 
@@ -150,8 +177,13 @@ def run(
     providers = providers or Providers(get_settings())
     with maker.begin() as db:
         job = db.get(ResearchJob, job_id, with_for_update=True)
-        if job is None or job.status in (JobStatus.SUCCEEDED, JobStatus.RUNNING):
-            return job.status if job else JobStatus.FAILED
+        if job is None:
+            return JobStatus.FAILED
+        running = job.status == JobStatus.RUNNING
+        if job.status == JobStatus.SUCCEEDED or (
+            running and datetime.now(UTC) - job.started_at < ABANDONED_AFTER
+        ):
+            return job.status
         job.status = JobStatus.RUNNING
         job.attempts += 1
         job.started_at = datetime.now(UTC)

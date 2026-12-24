@@ -14,6 +14,14 @@ class Settings(BaseSettings):
     github_token: str = ""
     firecrawl_api_key: str = ""
     extraction_model: str = "claude-opus-5-6"
+    # Scheduled jobs spend provider credits. Days are cron syntax: "mon" or "mon,thu".
+    schedule_enabled: bool = True
+    discovery_days: str = "mon"
+    github_days: str = "tue"
+    refresh_days: str = "thu"
+    stale_after_days: int = 7
+    max_follow: int = 10
+    max_refresh: int = 20
 
     @field_validator("database_url")
     @classmethod
