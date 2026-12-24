@@ -1,0 +1,59 @@
+# Render Blueprint. About $20 a month at the prices on render.com/pricing, checked 2026-12-24.
+# Keys marked sync: false are typed into the Render dashboard and never stored in Git.
+databases:
+  - name: nhi-db
+    plan: 0.1c-256mb # the free plan is deleted after its trial period, so it isn't used
+    region: frankfurt
+    postgresMajorVersion: "16"
+    ipAllowList: [] # reachable only from the services below
+
+services:
+  - type: keyvalue
+    name: nhi-queue
+    plan: free
+    region: frankfurt
+    maxmemoryPolicy: noeviction # a job queue must not drop entries
+    ipAllowList: []
+
+  - type: web
+    name: nhi-api
+    runtime: docker
+    plan: 0.5c-512mb
+    region: frankfurt
+    dockerfilePath: ./docker/Dockerfile
+    dockerContext: .
+    preDeployCommand: alembic upgrade head
+    initialDeployHook: python -m app.pilot.loader # loads candidates; publishes nothing
+    healthCheckPath: /health/ready
+    envVars:
+      - key: NHI_DATABASE_URL
+        fromDatabase: {name: nhi-db, property: connectionString}
+      - key: NHI_REDIS_URL
+        fromService: {type: keyvalue, name: nhi-queue, property: connectionString}
+      - key: NHI_API_KEYS # name:role:key,name:role:key
+        sync: false
+
+  # One worker that also runs the scheduler. Never scale it past one instance.
+  - type: worker
+    name: nhi-worker
+    runtime: docker
+    plan: 0.5c-512mb
+    region: frankfurt
+    dockerfilePath: ./docker/Dockerfile
+    dockerContext: .
+    dockerCommand: celery -A app.workers.celery_app worker --beat --concurrency=2 --loglevel=info --schedule=/tmp/celerybeat-schedule
+    envVars:
+      - key: NHI_DATABASE_URL
+        fromDatabase: {name: nhi-db, property: connectionString}
+      - key: NHI_REDIS_URL
+        fromService: {type: keyvalue, name: nhi-queue, property: connectionString}
+      - key: NHI_SCHEDULE_ENABLED
+        value: "false" # set to "true" once python -m app.smoke passes and you know the cost
+      - key: NHI_TAVILY_API_KEY
+        sync: false
+      - key: NHI_FIRECRAWL_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: NHI_GITHUB_TOKEN
+        sync: false
