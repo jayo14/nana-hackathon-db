@@ -76,7 +76,14 @@ def _load_entry(loader: _Event, edition, entry: dict) -> None:
     if name := entry.get("team"):
         team = loader.once("team", name, entry, name=name)
     if name := entry.get("project"):
-        project = loader.once("project", name, entry, name=name)
+        project = loader.once(
+            "project",
+            name,
+            entry,
+            name=name,
+            summary=entry.get("summary"),
+            domains=entry.get("domains", []),
+        )
     if not (team or project):
         return
     submission = loader.add(
@@ -88,8 +95,11 @@ def _load_entry(loader: _Event, edition, entry: dict) -> None:
     )
     if submission is None:
         return
-    if url := entry.get("repository"):
-        loader.add("project_artifact", entry, project_id=project.id, kind="repository", url=url)
+    linked = set()  # one page can serve as both the code and the demo
+    for kind in ("repository", "demo"):
+        if project and (url := entry.get(kind)) and url not in linked:
+            linked.add(url)
+            loader.add("project_artifact", entry, project_id=project.id, kind=kind, url=url)
     for item in entry["results"]:
         result = loader.add(
             "result",
@@ -149,13 +159,15 @@ def _load_event(db: Session, event: dict, organisations: dict, counts: Counter) 
         if not loader.cited(item):
             counts["skipped_no_public_source"] += 1
             continue
-        location = loader.add(
-            "location",
-            item,
-            state=item["state"],
-            city=item.get("city"),
-            venue=item.get("venue"),
-        )
+        location = None
+        if item.get("state"):  # online editions have nowhere to be
+            location = loader.add(
+                "location",
+                item,
+                state=item["state"],
+                city=item.get("city"),
+                venue=item.get("venue"),
+            )
         edition = editions[item["label"]] = loader.add(
             "edition",
             item,
@@ -164,9 +176,9 @@ def _load_event(db: Session, event: dict, organisations: dict, counts: Counter) 
             year=item["year"],
             start_date=item.get("start_date"),
             end_date=item.get("end_date"),
-            location_id=location.id,
+            location_id=location and location.id,
             event_format=item.get("format", "unknown"),
-            nigeria_link="held_in_nigeria",
+            nigeria_link=item.get("nigeria_link", "held_in_nigeria"),
             theme=item.get("theme"),
             participant_count=item.get("participant_count"),
             reported_submission_count=item.get("submission_count"),
