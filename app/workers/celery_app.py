@@ -21,6 +21,7 @@ def beat_schedule(settings: Settings) -> dict:
         "event-discovery": job(
             settings.discovery_days, 3, 17, "discover_events", {"max_queries": 20, **follow}
         ),
+        "linkedin-search": job(settings.discovery_days, 3, 47, "search_linkedin", follow),
         "remove-deleted": job("*", 1, 33, "remove_deleted", {}),
         "x-search": job(settings.x_days, 5, 11, "search_x", {}),
         "github-discovery": job(settings.github_days, 4, 23, "search_github", follow),

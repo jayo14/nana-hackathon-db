@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 
 from app.discovery.base import CrawlAdapter, ProviderError, SearchAdapter
 from app.discovery.teapawt import TeapawtScraper
-from app.discovery.urls import RESTRICTED_PLATFORMS, platform_of
+from app.discovery.urls import RESTRICTED_PLATFORMS, canonical_url, platform_of
 from app.discovery.x import PAGE_MIN, XAdapter, collect
 from app.extraction.schemas import Extraction
 from app.models import Candidate, Source
@@ -156,6 +156,85 @@ def _read_timeline(
             left[0] = [following, stop]
     # A look at the top that read nothing is asked again next time anyway.
     return posts, {"newest": newest, "pending": [w for w in left if w[0]]}, pages, failure
+
+
+_TAG = re.compile(r"(?<![\w&])#(\w*(?:hack|zecathon)\w*)", re.IGNORECASE)
+
+
+def mentioned_tags(db: Session, limit: int) -> list[str]:
+    """Hackathon hashtags seen in stored posts, most used first."""
+    stmt = select(Source.content_text, Source.excerpt).where(Source.platform.in_(("x", "linkedin")))
+    counts, spelled = Counter(), {}
+    for content, excerpt in db.execute(stmt):
+        for tag in set(_TAG.findall(content or excerpt or "")):
+            counts[tag.lower()] += 1
+            spelled.setdefault(tag.lower(), tag)
+    # "#hackathon" alone matches the whole world.
+    return [f"#{spelled[t]}" for t, _ in counts.most_common() if t != "hackathon"][:limit]
+
+
+_ACTIVITY = re.compile(r"(?:activity|ugcPost|share)[-:](\d{19})")
+
+
+def _linkedin_date(url: str) -> date | None:
+    """A LinkedIn post's ID begins with the millisecond it was made."""
+    if not (found := _ACTIVITY.search(url)):
+        return None
+    return datetime.fromtimestamp((int(found[1]) >> 22) / 1000, UTC).date()
+
+
+def run_linkedin_search(db: Session, adapter, queries: list[str], limit: int = 20) -> dict:
+    """Find LinkedIn posts through a search provider. linkedin.com itself is never requested.
+
+    What is kept, and read, is the excerpt the provider returns.
+    """
+    per_query, errors, wanted = {}, [], []
+    for query in queries:
+        try:
+            items = adapter.search(query, limit, domains=["linkedin.com"])
+        except ProviderError as exc:
+            errors.append({"query": query, "error": str(exc), "retryable": exc.retryable})
+            continue
+        per_query[query] = 0
+        for item in items:
+            text = f"{item.title or ''}\n{item.snippet or ''}"
+            if platform_of(item.url) != "linkedin" or not _ABOUT.search(text):
+                continue
+            known = db.scalar(
+                select(Source.id).where(Source.canonical_url == canonical_url(item.url))
+            )
+            source = evidence.add_source(
+                db,
+                item.url,
+                authority=SourceAuthority.PERSONAL,
+                title=item.title,
+                published_at=item.published_at or _linkedin_date(item.url),
+                excerpt=(item.snippet or "")[:2000] or None,
+            )
+            if not known:
+                per_query[query] += 1
+                if source.excerpt and _REPORTS.search(text):
+                    wanted.append(str(source.id))
+    if errors and len(errors) == len(queries):
+        raise ProviderError(errors[0]["error"], retryable=errors[0]["retryable"])
+    return {
+        "provider": adapter.name,
+        "requests": len(queries),
+        "new_sources": sum(per_query.values()),
+        "yield_by_query": per_query,
+        "errors": errors,
+        "source_ids_to_extract": wanted,
+    }
+
+
+def _readable(source: Source) -> str | None:
+    """The page's text, or for LinkedIn the search excerpt, which is all there is."""
+    if source.content_text:
+        return source.content_text
+    if source.platform != "linkedin" or not source.excerpt:
+        return None
+    posted = f"Posted on {source.published_at.isoformat()}.\n" if source.published_at else ""
+    return f"{posted}{source.title or ''}\n{source.excerpt}"
 
 
 def run_timelines(
@@ -330,9 +409,10 @@ def store_candidates(db: Session, source: Source, extraction: Extraction, job_id
 
 def extract_source(db: Session, extractor, source_id, job_id=None) -> dict:
     source = db.scalar(select(Source).where(Source.id == source_id))
-    if source is None or not source.content_text:
+    text = _readable(source) if source else None
+    if not text:
         raise ProviderError("That source has no retrieved text to extract from")
-    extraction, dropped = extractor.extract(source.content_text, source.canonical_url)
+    extraction, dropped = extractor.extract(text, source.canonical_url)
     return {
         "source_id": str(source.id),
         "ungrounded_dropped": dropped,

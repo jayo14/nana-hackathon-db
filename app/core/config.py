@@ -24,6 +24,7 @@ class Settings(BaseSettings):
     teapawt_pause_seconds: float = 5.0
     teapawt_pages_per_run: int = 80
     max_mentioned_accounts: int = 30
+    max_tags: int = 8  # hackathon hashtags from stored posts that are searched for
     watch_accounts: list[str] = [
         "CavistaHoldings",
         "cavistatech",

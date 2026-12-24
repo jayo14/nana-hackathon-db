@@ -81,8 +81,30 @@ def generate(
     return ordered[:limit]
 
 
-def x_queries(series: list[str] | None = None) -> list[str]:
-    """Searches in X's query language, under the fallback's 512 character limit."""
+def series_tags(series: list[str] | None = None) -> list[str]:
+    """The hashtag each recurring hackathon would be posted under."""
+    names = list(dict.fromkeys([*SERIES, *(series or [])]))
+    return ["#" + "".join(c for c in name if c.isalnum()) for name in names]
+
+
+def linkedin_queries(
+    tags: list[str], yields: dict[str, int] | None = None, limit: int = 20
+) -> list[str]:
+    """Tags and places to search LinkedIn posts for, the longest unrun first."""
+    year = date.today().year
+    queries = [f"{tag} winners" for tag in tags]
+    queries += [f"Lagos hackathon winners {y}" for y in range(year, year - 3, -1)]
+    queries += [f"{area} hackathon we won" for area in ["Lagos", *LAGOS_AREAS[:3]]]
+    queries += [f"{places[0]} hackathon winners {year}" for places in PRIORITY_PLACES.values()]
+    age = {query: i for i, query in enumerate(yields or {}, start=1)}
+    return sorted(dict.fromkeys(queries), key=lambda q: age.get(q, 0))[:limit]
+
+
+def x_queries(series: list[str] | None = None, tags: list[str] | None = None) -> list[str]:
+    """Searches in X's query language, under its 1,024 character limit.
+
+    Each tag is its own query, so what has been read for it stays known as the tags change.
+    """
     won = '(winner OR winners OR won OR "1st place" OR "first place" OR finalists)'
     names = list(dict.fromkeys([*SERIES, *(series or [])]))
     aliases = [a for name in names for a in [name, *SERIES.get(name, [])]]
@@ -97,7 +119,7 @@ def x_queries(series: list[str] | None = None) -> list[str]:
             group = []
         group.append(f'"{alias}"')
     queries.append(f"({' OR '.join(group)}) {won} -is:retweet")
-    return queries
+    return queries + [f"{tag} -is:retweet" for tag in tags or []]
 
 
 def event_queries(name: str) -> list[str]:

@@ -71,6 +71,7 @@ PARAMS: dict[str, type[_Params]] = {
     "discover_projects": EventDiscoveryParams,
     "search_github": DiscoveryParams,
     "search_x": XParams,
+    "search_linkedin": DiscoveryParams,
     "remove_deleted": _Params,
     "crawl_source": SourceParams,
     "extract_source": SourceParams,
@@ -81,6 +82,7 @@ JobKind = Literal[
     "discover_projects",
     "search_github",
     "search_x",
+    "search_linkedin",
     "remove_deleted",
     "crawl_source",
     "extract_source",
@@ -253,7 +255,10 @@ def _search_x(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict
         summary = ingestion.run_x_search(
             db,
             providers.x(),
-            params.queries or query_generator.x_queries(_series(db)),
+            params.queries
+            or query_generator.x_queries(
+                _series(db), ingestion.mentioned_tags(db, settings.max_tags)
+            ),
             cursors=past_cursors(db),
             budget=params.max_posts or settings.x_max_posts_per_run,
             since=settings.x_since,
@@ -278,6 +283,22 @@ def _search_x(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict
         )
         summary["x_error"] = str(exc)
     found = summary.pop("source_ids_to_extract")
+    follow = [("extract_source", {"source_id": s}) for s in found] if params.follow else []
+    return summary, follow
+
+
+def _search_linkedin(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict, list]:
+    params = DiscoveryParams.model_validate(job.params)
+    queries = params.queries
+    if not queries:
+        tags = ingestion.mentioned_tags(db, providers.settings.max_tags)
+        tags += query_generator.series_tags(_series(db))
+        unique = list({t.lower(): t for t in tags}.values())
+        queries = query_generator.linkedin_queries(unique, past_yields(db), params.max_queries)
+    summary = ingestion.run_linkedin_search(
+        db, providers.web_search(), queries[: params.max_queries]
+    )
+    found = summary.pop("source_ids_to_extract")[: params.max_follow]
     follow = [("extract_source", {"source_id": s}) for s in found] if params.follow else []
     return summary, follow
 
@@ -333,6 +354,8 @@ def _execute(db: Session, job: ResearchJob, providers: Providers) -> tuple[dict,
         return summary, []
     if job.kind == "search_x":
         return _search_x(db, job, providers)
+    if job.kind == "search_linkedin":
+        return _search_linkedin(db, job, providers)
     if job.kind == "remove_deleted":
         return _remove_deleted(db, job, providers)
     if job.kind == "refresh_sources":
