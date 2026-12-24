@@ -22,9 +22,11 @@ restart; a job lost that way stays `queued` and can be re-run with
      30 or more characters from a password manager. Give Nana only the reader key.
    - `NHI_TAVILY_API_KEY`, `NHI_FIRECRAWL_API_KEY`, `ANTHROPIC_API_KEY`: from each provider.
    - `NHI_GITHUB_TOKEN`: a token with read access to public repositories only.
+   - `NHI_X_BEARER_TOKEN`: from [console.x.com](https://console.x.com), with pay-per-use credits.
 
 Migrations run before each deploy. The first deploy also loads the reference events in
-`data/pilot` as unpublished candidates. The API is healthy when `/health/ready` answers.
+`data/pilot` as unpublished candidates, and publishes the researched winners in `data/research`.
+The API is healthy when `/health/ready` answers.
 
 ## 2. Publish the reference events
 
@@ -46,23 +48,39 @@ python -m app.smoke
 
 Every line should say `ok`.
 
-## 4. Measure, then switch the schedule on
+## 4. What runs by itself
 
-Start one small job from `/docs` with the admin key, `POST /api/v1/research/jobs`:
+Collection is on from the first deploy and starts spending as soon as the provider keys are set.
+Set a spending limit with each provider first. To hold it back, set `NHI_SCHEDULE_ENABLED` to
+`"false"` in `render.yaml`.
+
+| Days (Africa/Lagos) | Job |
+|---|---|
+| Monday, Thursday | Web search: Lagos first, then each recurring series, then other places |
+| Tuesday, Friday | X posts through the official API |
+| Wednesday | GitHub repositories |
+| Saturday | Re-check pages older than `NHI_STALE_AFTER_DAYS` (7) |
+
+Whatever is extracted is published at once, marked `unverified`, with its source. An entry whose
+year or place no source states waits until one does. People are not published. To review before
+publishing instead, set `NHI_AUTO_PUBLISH=false`.
+
+### Cost of the X search
+
+X bills each post returned, USD 0.005 at the time of writing
+([X API pricing](https://docs.x.com/x-api/getting-started/pricing)). `NHI_X_MAX_POSTS_PER_RUN`
+(200) caps a run at about USD 1. Each post that reports a result is also one model call. Older
+posts are read a little further back on each run, down to `NHI_X_SINCE` (2020-01-01). To backfill
+faster once, start a bigger job yourself:
 
 ```json
-{"kind": "discover_events", "params": {"max_queries": 2, "follow": true, "max_follow": 3}}
+{"kind": "search_x", "params": {"max_posts": 2000}}
 ```
 
-Read what it cost on each provider's usage page. When you're happy with it, set
-`NHI_SCHEDULE_ENABLED` to `"true"` in `render.yaml` and commit.
+### Adding a recurring hackathon
 
-The schedule (Africa/Lagos) is weekly: events on Monday, GitHub on Tuesday, a refresh of stale
-pages on Thursday. For every few days, set `NHI_DISCOVERY_DAYS` to `"mon,thu"` and likewise for
-the others. `NHI_MAX_FOLLOW` (10), `NHI_MAX_REFRESH` (20), `NHI_STALE_AFTER_DAYS` (7) and
-`NHI_JOBS_PER_MINUTE` (10) bound each run. Set spending limits with each provider as well.
-
-A page that has not changed is not sent to the model again.
+Names in `app/discovery/series.py` are searched for every year and grouped as one series.
+Hackathons the system finds are added to the searches too.
 
 ## Zura Hack: Beta Edition
 
