@@ -51,6 +51,8 @@ services:
         value: "true" # collects twice a week and spends provider credits; see docs/deployment.md
       - key: NHI_X_BEARER_TOKEN
         sync: false
+      - key: NHI_TEAPAWT_API_KEY # optional fallback when X's API fails
+        sync: false
       - key: NHI_X_MAX_POSTS_PER_RUN
         value: "200"
       - key: NHI_TAVILY_API_KEY

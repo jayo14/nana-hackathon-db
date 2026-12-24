@@ -65,6 +65,20 @@ Whatever is extracted is published at once, marked `unverified`, with its source
 year or place no source states waits until one does. People are not published. To review before
 publishing instead, set `NHI_AUTO_PUBLISH=false`.
 
+### When X's API fails
+
+Set `NHI_TEAPAWT_API_KEY` to a key from a paid
+[teapawt.org Search Pass](https://teapawt.org/api). A query X refuses (no credits, rate limit,
+outage) is then asked there instead. teapawt is a third party that reads X by unofficial means,
+so its results can stop without notice and using it is at your own risk under X's terms.
+
+### Posts deleted on X
+
+Every night the worker asks X's batch compliance service which stored posts were deleted, hidden,
+suspended or edited. X can take hours, so the answer is collected the following night. The post's
+text is erased and anything only it supported is deleted. If X cannot be asked and teapawt is
+configured, up to `NHI_REMOVAL_CHECKS_PER_RUN` (100) posts are checked there, oldest first.
+
 ### Cost of the X search
 
 X bills each post returned, USD 0.005 at the time of writing

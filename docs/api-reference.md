@@ -36,7 +36,7 @@ Nested: `/hackathons/{id}/editions`, `/editions/{id}/submissions`, `/editions/{i
 | `GET /candidates`, `POST /candidates/{id}/decision` | Extracted items |
 | `POST /research/jobs`, `GET /research/jobs`, `POST /research/jobs/{id}/retry` | Jobs |
 
-Job kinds: `discover_events`, `discover_projects` (needs `event_name`), `search_github`, `search_x`,
+Job kinds: `discover_events`, `discover_projects` (needs `event_name`), `search_github`, `search_x`, `remove_deleted`,
 `crawl_source`, `extract_source`, `refresh_sources`. `follow: true` chains discovery to crawl and extraction.
 
 ## Intelligence
