@@ -65,19 +65,25 @@ Whatever is extracted is published at once, marked `unverified`, with its source
 year or place no source states waits until one does. People are not published. To review before
 publishing instead, set `NHI_AUTO_PUBLISH=false`.
 
-### When X's API fails
+### When X's API can't be used
 
-Set `NHI_TEAPAWT_API_KEY` to a key from a paid
-[teapawt.org Search Pass](https://teapawt.org/api). A query X refuses (no credits, rate limit,
-outage) is then asked there instead. teapawt is a third party that reads X by unofficial means,
-so its results can stop without notice and using it is at your own risk under X's terms.
+With no X token, or when X refuses every query (no credits, rate limit, outage), the worker reads
+organisers' timelines on [teapawt.org](https://teapawt.org), a third-party front end to X. No key
+is needed. It reads the accounts in `NHI_WATCH_ACCOUNTS`, plus up to 30 that hackathon posts
+mention at least twice, and keeps only posts about hackathons. Each run reads up to
+`NHI_TEAPAWT_PAGES_PER_RUN` (80) pages, five seconds apart, and continues further back next time,
+as far as `NHI_X_SINCE`.
+
+It does not search: teapawt's robots file disallows that and a human check guards it, so a
+hackathon that no watched account posts about is missed. teapawt reads X by unofficial means, so
+it can stop without notice, and using it is at your own risk under X's terms. Set
+`NHI_TEAPAWT_URL` to nothing to turn it off.
 
 ### Posts deleted on X
 
 Every night the worker asks X's batch compliance service which stored posts were deleted, hidden,
 suspended or edited. X can take hours, so the answer is collected the following night. The post's
-text is erased and anything only it supported is deleted. If X cannot be asked and teapawt is
-configured, up to `NHI_REMOVAL_CHECKS_PER_RUN` (100) posts are checked there, oldest first.
+text is erased and anything only it supported is deleted. If X cannot be asked, up to `NHI_REMOVAL_CHECKS_PER_RUN` (100) posts are checked on teapawt, longest unchecked first.
 
 ### Cost of the X search
 
