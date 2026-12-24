@@ -88,3 +88,23 @@ def test_nothing_is_filled_in_until_a_source_says_it(db):
         events=[event("The Mystery Hackathon", 2026)],
     )
     assert "result" not in promote(db)["published"]  # a different name is a different event
+
+
+def test_hackathons_are_listed_by_edition_with_winners_first(api, db):
+    sighting(
+        db,
+        "https://news.example.com/list",
+        events=[event("Cavista Hackathon", 2026)],
+        results=[
+            win("Cavista Hackathon", "Second Team", rank=2),
+            win("Cavista Hackathon", "First Team"),
+        ],
+    )
+    promote(db)
+    db.commit()
+    (item,) = api.get("/intelligence/hackathons", state="lagos", name="cavista")["items"]
+    assert [e["team"] for e in item["entries"]] == [None, None]
+    assert [e["project"]["name"] for e in item["entries"]] == ["First Team", "Second Team"]
+    assert item["entries"][0]["results"][0]["prizes"][0]["currency"] == "NGN"
+    assert item["entries"][0]["sources"]
+    assert api.get("/intelligence/hackathons", state="FCT")["meta"]["total"] == 0

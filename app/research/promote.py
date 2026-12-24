@@ -134,6 +134,8 @@ class _Run:
     def edition(self, candidate: Candidate, event_name: str) -> Edition:
         db = self.db
         series, number, year = self.read(candidate, event_name)
+        if not year and len(self.years.get(series.casefold(), ())) == 1:
+            (year,) = self.years[series.casefold()]
         hackathon = _named(db, Hackathon, series)
         edition = None
         if hackathon:
@@ -147,8 +149,6 @@ class _Run:
         if edition:
             _publish(db, "edition", edition)
             return edition
-        if not year and len(self.years.get(series.casefold(), ())) == 1:
-            (year,) = self.years[series.casefold()]
         if not year:
             raise _Skip("year_unknown")
         key = (series.casefold(), number)

@@ -6,9 +6,9 @@ from sqlalchemy.orm import Session
 from app.api.v1.records import view
 from app.core.database import get_db
 from app.core.security import Principal, require
-from app.models.enums import Role
+from app.models.enums import EventFormat, Role
 from app.schemas.search import SearchRequest
-from app.services import intelligence, search
+from app.services import intelligence, listing, search
 
 router = APIRouter(prefix="/intelligence", tags=["intelligence"])
 
@@ -20,6 +20,29 @@ def intelligence_search(
     _: Principal = Depends(require(Role.READER)),
 ) -> dict:
     return search.search(db, payload)
+
+
+@router.get("/hackathons")
+def hackathons(
+    name: str | None = None,
+    state: str | None = Query(None, description="For example Lagos"),
+    year: int | None = None,
+    event_format: EventFormat | None = Query(None, alias="format"),
+    limit: int = Query(20, ge=1, le=100),
+    offset: int = Query(0, ge=0),
+    db: Session = Depends(get_db, scope="function"),
+    _: Principal = Depends(require(Role.READER)),
+) -> dict:
+    """Editions newest first, each with its entries, winners, prizes and stated reasons."""
+    return listing.hackathons(
+        db,
+        name=name,
+        state=state,
+        year=year,
+        event_format=event_format,
+        limit=limit,
+        offset=offset,
+    )
 
 
 @router.get("/recurring-winners")
