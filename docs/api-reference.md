@@ -36,13 +36,14 @@ Nested: `/hackathons/{id}/editions`, `/editions/{id}/submissions`, `/editions/{i
 | `GET /candidates`, `POST /candidates/{id}/decision` | Extracted items |
 | `POST /research/jobs`, `GET /research/jobs`, `POST /research/jobs/{id}/retry` | Jobs |
 
-Job kinds: `discover_events`, `discover_projects` (needs `event_name`), `search_github`,
-`crawl_source`, `extract_source`. `follow: true` chains discovery to crawl and extraction.
+Job kinds: `discover_events`, `discover_projects` (needs `event_name`), `search_github`, `search_x`, `search_linkedin`, `remove_deleted`,
+`crawl_source`, `extract_source`, `refresh_sources`. `follow: true` chains discovery to crawl and extraction.
 
 ## Intelligence
 
 | Endpoint | Purpose |
 |---|---|
+| `GET /intelligence/hackathons` | Editions with entries, winners, prizes and reasons. Filters: `name`, `state`, `year`, `format`, `limit`, `offset` |
 | `POST /intelligence/search` | Keyword search over projects, with citations and gaps |
 | `GET /intelligence/recurring-winners?from=&to=&minimum_wins=` | Repeat winners |
 | `GET /intelligence/competition-history/{hackathon_id}` | Edition-by-edition record |

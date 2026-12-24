@@ -34,6 +34,10 @@ def keep_grounded(extraction: Extraction, page_text: str) -> tuple[Extraction, i
         kept[field] = [
             i for i in items if _squash(i.evidence_excerpt) and _squash(i.evidence_excerpt) in page
         ]
+        for item in kept[field]:  # an unquoted reason would be the model's own opinion
+            reason = getattr(item, "win_reason", None)
+            if reason and _squash(reason) not in page:
+                item.win_reason = None
         dropped += len(items) - len(kept[field])
     return Extraction(**kept), dropped
 

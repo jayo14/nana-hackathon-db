@@ -135,6 +135,7 @@ class ResultCreate(Create):
     placement_type: PlacementType
     rank: int | None = Field(None, ge=1)
     category: str | None = None
+    win_reason: str | None = None
 
 
 class PrizeCreate(Create):

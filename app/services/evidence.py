@@ -113,6 +113,7 @@ def add_source(
     published_at: date | None = None,
     excerpt: str | None = None,
     content_text: str | None = None,
+    licensed: bool = False,  # the text came from the platform's own API
 ) -> Source:
     """Register a source, or record that a known one was observed again."""
     try:
@@ -130,12 +131,12 @@ def add_source(
         # A snippet-only source gains weight once the page itself has been seen.
         if source.authority == SourceAuthority.SEARCH_RESULT:
             source.authority = authority
-        if content_text and not is_restricted(canonical):
+        if content_text and (licensed or not is_restricted(canonical)):
             source.content_text = content_text
             source.content_hash = hashlib.sha256(content_text.encode()).hexdigest()
             source.retrieval_status = "fetched"
         return source
-    if is_restricted(canonical):
+    if is_restricted(canonical) and not licensed:
         content_text = None
     source = Source(
         url=url,

@@ -3,7 +3,10 @@
 An API-first research database of hackathons connected to Nigeria: events, editions, hosts,
 judges, teams, projects, results and prizes, each backed by sources.
 
-**Status: v0.1.** The platform is built. It holds no hackathon data yet.
+It collects on a schedule, Lagos first, and publishes what it finds marked `unverified`.
+
+**Status: v0.3.** Ready to deploy. It ships with a 10-event reference set
+([pilot report](docs/pilot-report.md)); the provider pipeline has not yet run with real keys.
 
 ## Run with Docker
 
@@ -35,6 +38,7 @@ uv run celery -A app.workers.celery_app beat                     # scheduled dis
 | `NHI_TAVILY_API_KEY` | Web discovery |
 | `NHI_FIRECRAWL_API_KEY` | Page retrieval |
 | `ANTHROPIC_API_KEY` | Extraction |
+| `NHI_X_BEARER_TOKEN` | X posts, through the official API |
 | `NHI_GITHUB_TOKEN` | Optional; raises GitHub rate limits |
 
 Scheduled jobs spend provider credits once those keys are set. Run `beat` only when you want that.
@@ -51,6 +55,8 @@ uv run ruff check .
 
 ## Documentation
 
+- [Deploying to Render](docs/deployment.md)
+- [Using it from Nana](docs/nana-integration.md)
 - [Architecture and blueprint](docs/architecture.md)
 - [Database schema](docs/database-schema.md)
 - [API reference](docs/api-reference.md)
