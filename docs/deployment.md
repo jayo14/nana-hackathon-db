@@ -65,6 +65,16 @@ Whatever is extracted is published at once, marked `unverified`, with its source
 year or place no source states waits until one does. People are not published. To review before
 publishing instead, set `NHI_AUTO_PUBLISH=false`.
 
+### LinkedIn and hashtags
+
+`search_linkedin` runs on the discovery days. It asks Tavily for LinkedIn posts only (needs
+`NHI_TAVILY_API_KEY`, up to 20 searches a run) and reads the excerpt Tavily returns. linkedin.com
+is never requested, because its terms forbid scraping, so a long post may be cut short.
+
+Hashtags containing "hack" or "zecathon" that appear in stored posts (up to `NHI_MAX_TAGS`, 8) are
+searched for on X and LinkedIn, along with one per recurring series. teapawt's hashtag pages are
+not read: its robots file disallows them.
+
 ### When X's API can't be used
 
 With no X token, or when X refuses every query (no credits, rate limit, outage), the worker reads
