@@ -1,3 +1,4 @@
+from datetime import date
 from functools import lru_cache
 
 from pydantic import field_validator
@@ -13,6 +14,10 @@ class Settings(BaseSettings):
     tavily_api_key: str = ""
     github_token: str = ""
     firecrawl_api_key: str = ""
+    # X bills each post returned (USD 0.005 at the time of writing), so each run is capped.
+    x_bearer_token: str = ""
+    x_max_posts_per_run: int = 200
+    x_since: date = date(2020, 1, 1)  # how far back the archive is read
     extraction_model: str = "claude-opus-5-6"
     # Publish extracted records at once, marked unverified. Off: they wait for a reviewer.
     auto_publish: bool = True
@@ -20,9 +25,10 @@ class Settings(BaseSettings):
     schedule_enabled: bool = True
     # Paces calls to providers and websites so a large batch doesn't get us limited or banned.
     jobs_per_minute: int = 10
-    discovery_days: str = "mon"
-    github_days: str = "tue"
-    refresh_days: str = "thu"
+    discovery_days: str = "mon,thu"
+    x_days: str = "tue,fri"
+    github_days: str = "wed"
+    refresh_days: str = "sat"
     stale_after_days: int = 7
     max_follow: int = 10
     max_refresh: int = 20

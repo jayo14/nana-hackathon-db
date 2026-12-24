@@ -48,7 +48,11 @@ services:
       - key: NHI_REDIS_URL
         fromService: {type: keyvalue, name: nhi-queue, property: connectionString}
       - key: NHI_SCHEDULE_ENABLED
-        value: "false" # set to "true" once python -m app.smoke passes and you know the cost
+        value: "true" # collects twice a week and spends provider credits; see docs/deployment.md
+      - key: NHI_X_BEARER_TOKEN
+        sync: false
+      - key: NHI_X_MAX_POSTS_PER_RUN
+        value: "200"
       - key: NHI_TAVILY_API_KEY
         sync: false
       - key: NHI_FIRECRAWL_API_KEY

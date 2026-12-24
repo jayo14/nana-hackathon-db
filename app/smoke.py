@@ -32,6 +32,9 @@ def main() -> None:
         "redis": lambda: redis.from_url(settings.redis_url).ping() and "reachable",
         "github": lambda: f"{len(providers.github().search('hackathon Nigeria', 1))} result(s)",
         "tavily": lambda: f"{len(providers.web_search().search('Nigeria hackathon', 1))} result(s)",
+        "x": lambda: (
+            f"{len(providers.x().page({'query': 'hackathon Lagos', 'max_results': 10})[0])} posts"
+        ),
         "firecrawl": lambda: f"{len(providers.crawler().fetch('https://example.com').text)} chars",
         "anthropic": extraction,
     }
