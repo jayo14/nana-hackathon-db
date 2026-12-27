@@ -1,0 +1,153 @@
+{
+ "id": "fcmb-hackathon-challenge",
+ "hackathon": {
+  "name": "FCMB Hackathon Challenge",
+  "aliases": [
+   "FCMB x I4G Hackathon",
+   "FCMB and Ingressive For Good Hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2023
+ },
+ "sources": {
+  "leadership23": {
+   "url": "https://leadership.ng/hi-tech-wins-fcmbs-60-team-hackathon-challenge",
+   "authority": "independent",
+   "title": "Leadership: Hi-Tech wins FCMB's 60-team hackathon challenge",
+   "checked": "2026-12-27"
+  },
+  "guardian23": {
+   "url": "https://guardian.ng/?p=2296978",
+   "authority": "independent",
+   "title": "The Guardian: Hi-Tech wins FCMB's hackathon challenge",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "First City Monument Bank (FCMB)",
+   "role": "host",
+   "src": "guardian23",
+   "quote": "Hi-Tech wins FCMB's hackathon challenge"
+  },
+  {
+   "name": "Ingressive For Good (I4G)",
+   "role": "partner",
+   "src": "leadership23",
+   "quote": "A partnership with Ingressive For Good (I4G), the hackathon launched a new cohort of techies."
+  }
+ ],
+ "editions": [
+  {
+   "label": "2023",
+   "year": 2023,
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Open banking on FCMB APIs",
+   "src": "guardian23",
+   "quote": "60 competing teams participating in a 72-hour hackathon",
+   "entries": [
+    {
+     "src": "leadership23",
+     "quote": "the top prize of N3 million for the creation of the digital financial solution, Padi4Life.",
+     "team": "Team Hi-Tech",
+     "project": "Padi4Life",
+     "summary": "Digital financial solution",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "leadership23",
+        "guardian23"
+       ],
+       "quote": "the top prize of N3 million for the creation of the digital financial solution, Padi4Life.",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "leadership23",
+         "guardian23"
+        ],
+        "quote": "the top prize of N3 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "leadership23",
+     "quote": "secured the N1 million first runner-up prize for their KoloPadi solution.",
+     "team": "Team KoloPadi",
+     "project": "KoloPadi",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "leadership23",
+        "guardian23"
+       ],
+       "quote": "Team KoloPadi secured the N1 million first runner-up prize",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "leadership23",
+         "guardian23"
+        ],
+        "quote": "the N1 million first runner-up prize"
+       }
+      }
+     ]
+    },
+    {
+     "src": "leadership23",
+     "quote": "The second runner-up prize of N500,000 went to […] of Team Xperia for its Money Minder solution.",
+     "team": "Team Xperia",
+     "project": "Money Minder",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "leadership23",
+        "guardian23"
+       ],
+       "quote": "The second runner-up prize of N500,000 went to […] of Team Xperia",
+       "prize": {
+        "kind": "cash",
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "leadership23",
+         "guardian23"
+        ],
+        "quote": "The second runner-up prize of N500,000"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "exact dates and venue (articles from 15 to 21 November 2023)",
+  "later editions with I4G",
+  "whether prototypes were built: articles describe solutions only"
+ ]
+}

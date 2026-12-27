@@ -1,0 +1,327 @@
+{
+ "id": "fcmb-agritech-hackathon",
+ "hackathon": {
+  "name": "FCMB AgriTech Hackathon",
+  "aliases": [
+   "FCMB Agritech Hackathon and venture-building programme"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2024
+ },
+ "sources": {
+  "thisday24": {
+   "url": "https://www.thisdaylive.com/2024/10/31/agritech-startups-win-venture-building-spots-in-hackathon/",
+   "authority": "independent",
+   "title": "ThisDay: Agritech startups win venture building spots in hackathon",
+   "checked": "2026-12-27"
+  },
+  "cable24": {
+   "url": "https://www.thecable.ng/fcmb-agritech-hackathon-ai-powered-solution-takes-top-prize",
+   "authority": "independent",
+   "title": "TheCable: FCMB agritech hackathon, AI-powered solution takes top prize",
+   "checked": "2026-12-27"
+  },
+  "trust24": {
+   "url": "https://dailytrust.com/agritech-startups-win-fcmbs-n7m-hackathon/",
+   "authority": "independent",
+   "title": "Daily Trust: Agritech startups win FCMB's N7m hackathon",
+   "checked": "2026-12-27"
+  },
+  "guardian24": {
+   "url": "https://guardian.ng/?p=2501365",
+   "authority": "independent",
+   "title": "The Guardian: FCMB rewards hackathon winners",
+   "checked": "2026-12-27"
+  },
+  "leadership24": {
+   "url": "https://leadership.ng/fcmb-rewards-agritech-startups-with-n23m",
+   "authority": "independent",
+   "title": "Leadership: FCMB rewards agritech startups with N23m",
+   "checked": "2026-12-27"
+  },
+  "sun24": {
+   "url": "https://thesun.ng/fcmb-hackathon-innovators-rewarded-for-tackling-livestock-mortality-boosting-financial-access/",
+   "authority": "independent",
+   "title": "The Sun: FCMB hackathon, innovators rewarded for tackling livestock mortality",
+   "checked": "2026-12-27"
+  },
+  "thisday25": {
+   "url": "https://www.thisdaylive.com/2025/12/01/fcmb-champions-agritech-innovation-with-fmo-heaveventures",
+   "authority": "independent",
+   "title": "ThisDay: FCMB champions agritech innovation with FMO, HeaveVentures",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "First City Monument Bank (FCMB)",
+   "role": "host",
+   "src": "leadership24",
+   "quote": "the 2024 agritech hackathon and venture-building programme"
+  },
+  {
+   "name": "Heave Ventures",
+   "role": "implementer",
+   "src": "thisday24",
+   "quote": "powered by Heave Ventures and supported by the Dutch Entrepreneurial Development Bank (FMO)"
+  },
+  {
+   "name": "Dutch Entrepreneurial Development Bank (FMO)",
+   "role": "partner",
+   "src": "thisday24",
+   "quote": "powered by Heave Ventures and supported by the Dutch Entrepreneurial Development Bank (FMO)"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2024",
+   "year": 2024,
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "submission_count": 450,
+   "src": "leadership24",
+   "quote": "Over 450 teams competed in the 48-hour hackathon and a four-week venture-building exercise.",
+   "entries": [
+    {
+     "src": "cable24",
+     "quote": "FarmSlate, a startup connecting smallholder farmers with financiers, has won",
+     "project": "FarmSlate",
+     "summary": "Connects smallholder farmers with financiers",
+     "domains": [
+      "Agritech",
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "thisday24",
+        "cable24",
+        "trust24"
+       ],
+       "quote": "FarmSlate, a startup connecting smallholder farmers with financiers, has won",
+       "category": "Hackathon round",
+       "prize": {
+        "kind": "cash",
+        "amount": 3500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "thisday24",
+         "cable24",
+         "trust24"
+        ],
+        "quote": "The startup received N3.5 million"
+       }
+      },
+      {
+       "type": "category",
+       "rank": 2,
+       "src": [
+        "guardian24",
+        "leadership24"
+       ],
+       "quote": "FarmSlate secured the second prize of N4 million",
+       "category": "Venture-building demo day",
+       "prize": {
+        "kind": "cash",
+        "amount": 4000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "guardian24",
+         "leadership24"
+        ],
+        "quote": "the second prize of N4 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "thisday24",
+     "quote": "AgroGuardians, which designed a tool to help farmers identify crop diseases",
+     "project": "AgroGuardians",
+     "summary": "Helps farmers identify crop diseases",
+     "domains": [
+      "Agritech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "thisday24",
+        "cable24",
+        "trust24"
+       ],
+       "quote": "won the second-place prize of N2 million",
+       "category": "Hackathon round",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "thisday24",
+         "cable24",
+         "trust24"
+        ],
+        "quote": "the second-place prize of N2 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "thisday24",
+     "quote": "CarbonEx, focused on connecting regenerative farming projects with carbon reduction funding from global firms",
+     "project": "CarbonEx",
+     "summary": "Links regenerative farming projects with carbon funding",
+     "domains": [
+      "Agritech",
+      "Climate"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "thisday24",
+        "cable24",
+        "trust24"
+       ],
+       "quote": "took home N1.5 million as a third-place winner",
+       "category": "Hackathon round",
+       "prize": {
+        "kind": "cash",
+        "amount": 1500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "thisday24",
+         "cable24",
+         "trust24"
+        ],
+        "quote": "took home N1.5 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "guardian24",
+     "quote": "Agrocist emerged as the winner of the venture-building programme and received N6 million.",
+     "project": "Agrocist",
+     "summary": "AI tool that detects livestock diseases",
+     "domains": [
+      "Agritech",
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "category",
+       "rank": 1,
+       "src": [
+        "guardian24",
+        "leadership24",
+        "sun24"
+       ],
+       "quote": "Agrocist emerged as the winner of the venture-building programme and received N6 million.",
+       "category": "Venture-building demo day",
+       "prize": {
+        "kind": "cash",
+        "amount": 6000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "guardian24",
+         "leadership24"
+        ],
+        "quote": "received N6 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "leadership24",
+     "quote": "it emerged as the third-prize winner of N2 million.",
+     "project": "Coconoto",
+     "summary": "Turns coconut waste into value with a shredding machine",
+     "domains": [
+      "Agritech"
+     ],
+     "results": [
+      {
+       "type": "category",
+       "rank": 3,
+       "src": [
+        "guardian24",
+        "leadership24"
+       ],
+       "quote": "emerged as the third-prize winner of N2 million",
+       "category": "Venture-building demo day",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "guardian24",
+         "leadership24"
+        ],
+        "quote": "the third-prize winner of N2 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "leadership24",
+     "quote": "PayGo, a solution that allows firms to digitise their sales operations fully, came fourth and received N1 million.",
+     "project": "PayGo",
+     "summary": "Digitises firms' sales operations",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "category",
+       "rank": 4,
+       "src": [
+        "guardian24",
+        "leadership24"
+       ],
+       "quote": "PayGo, a solution that allows firms to digitise their sales operations fully, came fourth and received N1 million.",
+       "category": "Venture-building demo day",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "guardian24",
+         "leadership24"
+        ],
+        "quote": "came fourth and received N1 million"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2025",
+   "year": 2025,
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "src": "thisday25",
+   "quote": "has successfully concluded the FCMB AgriTech Hackathon 2025",
+   "entries": []
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "2024 format: one winner says they took part remotely; demo day venue not given",
+  "2024 finalists 5th to 10th (N500,000 each) not named",
+  "2025 winners, dates and venue",
+  "teams' members"
+ ]
+}
