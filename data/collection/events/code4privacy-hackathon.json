@@ -1,0 +1,179 @@
+{
+ "id": "code4privacy-hackathon",
+ "hackathon": {
+  "name": "Code4Privacy Hackathon",
+  "aliases": [
+   "NDPC Code4Privacy",
+   "Code4Africa Privacy Hackathon",
+   "NDPC data protection hackathon"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2024
+ },
+ "sources": {
+  "von": {
+   "url": "https://von.gov.ng/?p=337329",
+   "authority": "independent",
+   "title": "Voice of Nigeria: University of Ibadan wins maiden edition of Code4Privacy hackathon",
+   "checked": "2026-12-27"
+  },
+  "rn": {
+   "url": "https://realnewsmagazine.net/ui-students-win-fgs-maiden-hackathon",
+   "authority": "independent",
+   "title": "Realnews: UI students win FG's maiden hackathon",
+   "checked": "2026-12-27"
+  },
+  "nan25": {
+   "url": "https://nannews.ng/ndpc-isaca-push-for-more-data-protection-reward-inventors/",
+   "authority": "independent",
+   "title": "NAN: NDPC, ISACA push for more data protection, reward inventors",
+   "checked": "2026-12-27"
+  },
+  "mou": {
+   "url": "https://www.ndpc.gov.ng/2025/04/15/ndpc-isaca-sign-mou-for-code4privacy-hackathon-2-0",
+   "authority": "official",
+   "title": "NDPC: NDPC, ISACA sign MoU for Code4Privacy Hackathon 2.0",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Nigeria Data Protection Commission",
+   "role": "host",
+   "src": "von",
+   "quote": "organised by the Nigeria Data Protection Commission (NDPC) in collaboration with Nigeria Computer Society"
+  },
+  {
+   "name": "ISACA Abuja Chapter",
+   "role": "partner",
+   "src": "mou",
+   "quote": "2025 National Code4Privacy Hackathon 2.0"
+  }
+ ],
+ "editions": [
+  {
+   "label": "1.0 (2024)",
+   "year": 2024,
+   "state": "FCT",
+   "city": "Abuja",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "von",
+   "quote": "the first-ever hackathon (Code4Privacy) in the Data Protection and Privacy ecosystem",
+   "entries": [
+    {
+     "src": "von",
+     "quote": "‘ChainVote’ which is meant to address the challenges of identity management",
+     "team": "Team Privalon",
+     "project": "ChainVote",
+     "summary": "Identity management for voting; University of Ibadan",
+     "domains": [
+      "Privacy",
+      "Civic"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "von",
+        "rn"
+       ],
+       "quote": "eventually won the hackathon with a prize award of N750,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 750000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "von",
+         "rn"
+        ],
+        "quote": "eventually won the hackathon with a prize award of N750,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "rn",
+     "quote": "Nile University students came second with N500,000 cash award",
+     "team": "Team Cognito",
+     "summary": "Nile University",
+     "domains": [
+      "Privacy"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "von",
+        "rn"
+       ],
+       "quote": "Nile University students came second with N500,000 cash award",
+       "prize": {
+        "kind": "cash",
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "von",
+         "rn"
+        ],
+        "quote": "Nile University students came second with N500,000 cash award"
+       }
+      }
+     ]
+    },
+    {
+     "src": "rn",
+     "quote": "University of Abuja students emerged third with N250,000",
+     "team": "Team Liitee",
+     "summary": "University of Abuja",
+     "domains": [
+      "Privacy"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "von",
+        "rn"
+       ],
+       "quote": "University of Abuja students emerged third with N250,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 250000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "von",
+         "rn"
+        ],
+        "quote": "University of Abuja students emerged third with N250,000"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2.0 (2025)",
+   "year": 2025,
+   "state": "FCT",
+   "city": "Abuja",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "nan25",
+   "quote": "Being the second edition",
+   "entries": []
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "1.0 exact final date (during Data Privacy Week, late Jan to early Feb 2024)",
+  "2.0 winners: named only by NAN (individual entrants, projects Data Guardian ₦750k, Digital Privacy Legacy Manager and AI Summariser ₦250k each); held until a second source",
+  "any 2026 edition"
+ ]
+}
