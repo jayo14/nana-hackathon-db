@@ -6,6 +6,9 @@ that pipeline, and nothing here shows how well extraction works.
 
 ## Reference set
 
+On 2026-12-27 Zenith Zecathon moved out of the pilot set into `data/collection`, which now holds
+all six editions from 2019. The row below is the pilot as it stood on 2026-12-23.
+
 | Event | State | Editions | Entries | Placed | Prizes | Judges | Members | Conflicts |
 |---|---|--:|--:|--:|--:|--:|--:|--:|
 | Zenith Zecathon | Lagos | 1 | 5 | 5 | 5 | 0 | 0 | 1 |

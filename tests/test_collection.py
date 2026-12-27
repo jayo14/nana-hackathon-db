@@ -46,3 +46,15 @@ def test_published_hackaholics_lists_newest_first(api, db, tmp_path):
     db.commit()
     items = api.get("/intelligence/hackathons", name="Hackaholics", limit=20)["items"]
     assert [i["edition"]["label"] for i in items][:2] == ["7.0", "6.0"]
+
+
+def test_zecathon_covers_every_edition_from_2019():
+    event = json.loads((COLLECTION_DIR / "events" / "zenith-zecathon.json").read_text())
+    assert [(e["label"], e["year"]) for e in event["editions"]] == [
+        ("1.0", 2019),
+        ("2.0", 2022),
+        ("3.0", 2023),
+        ("4.0", 2024),
+        ("5.0", 2025),
+        ("6.0", 2026),
+    ]

@@ -20,7 +20,7 @@ def test_published_reference_records_reach_the_reader_api(api, db, tmp_path):
     report = publish(db, "reviewer")
     db.commit()
 
-    assert report["published"]["hackathon"] == 10 and report["published"]["result"] > 30
+    assert report["published"]["hackathon"] == 9 and report["published"]["result"] > 30
     assert report["held_back"]["possible_duplicate"] >= 1
     found = api.post("/intelligence/search", {"query": "Capriko"}, "reader")["items"]
     assert found[0]["project"]["name"] == "Capriko" and found[0]["sources"]

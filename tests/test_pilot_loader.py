@@ -16,7 +16,7 @@ def _public_copy(tmp_path):
 def test_reference_set_loads_as_linked_candidates(db, tmp_path):
     counts = load(db, _public_copy(tmp_path))
 
-    assert counts["hackathon"] == 10
+    assert counts["hackathon"] == 9
     assert counts["submission"] > 80 and counts["result"] > 40
     for model in RECORD_TYPES.values():
         states = set(db.scalars(select(model.review_state)))
@@ -36,4 +36,4 @@ def test_disagreements_become_conflicts(db, tmp_path):
 def test_loading_twice_adds_nothing(db, tmp_path):
     directory = _public_copy(tmp_path)
     load(db, directory)
-    assert load(db, directory) == {"events_already_loaded": 10}
+    assert load(db, directory) == {"events_already_loaded": 9}

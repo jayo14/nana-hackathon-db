@@ -1,6 +1,6 @@
 # NHI pilot reference set v0.1
 
-Ten Nigerian hackathons, researched by hand on 2026-12-23 without using NHI's pipeline, as the
+Nine Nigerian hackathons, researched by hand on 2026-12-23 without using NHI's pipeline, as the
 benchmark to measure that pipeline against. One file per hackathon in `events/`.
 
 - Every entry, result and prize cites a source key and quotes it.
@@ -14,7 +14,8 @@ benchmark to measure that pipeline against. One file per hackathon in `events/`.
   post links, which carry names, are in the same file and marked `url_withheld` here. Public
   repository links can still show an owner's handle.
 
-Selection: Lagos 3 (Zenith Zecathon, Cavista, Amala), FCT 2 (Startup Abuja, Abuja Hackathon),
+Selection: Lagos 2 (Cavista, Amala; Zenith Zecathon was the third and now lives in
+`data/collection` with every edition from 2019), FCT 2 (Startup Abuja, Abuja Hackathon),
 Enugu 1, Rivers 1 (PH Tech Expo), Ogun 1, Kaduna 1, Kano 1.
 
 This is not a complete census of any event. Missing from it does not mean it didn't happen.

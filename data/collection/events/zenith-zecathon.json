@@ -1,0 +1,2130 @@
+{
+ "id": "zenith-zecathon",
+ "hackathon": {
+  "name": "Zenith Bank Zecathon",
+  "aliases": [
+   "Zecathon",
+   "Zenith Tech Fair Hackathon",
+   "Zenathon",
+   "Zenith Bank Tech Fair hackathon"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2019
+ },
+ "sources": {
+  "z1_condia": {
+   "url": "https://thecondia.com/zenith-tech-fair-hackathon-winners/",
+   "authority": "independent",
+   "title": "Condia: Zenith Bank debuts Tech Fair and Hackathon",
+   "checked": "2026-12-27"
+  },
+  "z1_techawk": {
+   "url": "https://www.techawkng.com/2019/12/18/octave-analytics-wins-at-zenith-bank-hackathon/",
+   "authority": "independent",
+   "title": "TechAwk: Octave Analytics wins at Zenith Bank hackathon",
+   "checked": "2026-12-27"
+  },
+  "z2_thisday": {
+   "url": "https://thisdaylive.com/?p=775209",
+   "authority": "independent",
+   "title": "ThisDay: Zenith Tech Fair ends as hackathon finalists are rewarded with N53m",
+   "checked": "2026-12-27"
+  },
+  "z2_investdata": {
+   "url": "https://investdata.com.ng/11-finalists-win-n53m-prize-money-at-zenith-tech-fair-2-0",
+   "authority": "independent",
+   "title": "InvestData: 11 finalists win N53m at Zenith Tech Fair 2.0",
+   "checked": "2026-12-27"
+  },
+  "z3_nairametrics": {
+   "url": "https://nairametrics.com/2023/11/24/zenith-tech-fair-concludes-with-hackathon-winners-receiving-significant-cash-rewards/",
+   "authority": "independent",
+   "title": "Nairametrics: Zenith Tech Fair concludes with hackathon winners",
+   "checked": "2026-12-27"
+  },
+  "z3_dailytrust": {
+   "url": "https://dailytrust.com/sync-suwk-others-win-zenith-banks-hackathon/",
+   "authority": "independent",
+   "title": "Daily Trust: Sync, SUWK, others win Zenith Bank's hackathon",
+   "checked": "2026-12-27"
+  },
+  "z4_thisday": {
+   "url": "https://www.thisdaylive.com/2024/11/22/zenith-tech-fair-4-0-ends-on-a-high-as-hackathon-finalists-get-n77-5-million-cash-reward/",
+   "authority": "independent",
+   "title": "ThisDay: Zenith Tech Fair 4.0 hackathon finalists get N77.5m",
+   "checked": "2026-12-27"
+  },
+  "z4_techeconomy": {
+   "url": "https://techeconomy.ng/zecathon-jumpnpass-emerges-winner-in-n77-5million-challenge/",
+   "authority": "independent",
+   "title": "Techeconomy: JumpnPass emerges winner in N77.5m challenge",
+   "checked": "2026-12-27"
+  },
+  "z5_nairametrics": {
+   "url": "https://nairametrics.com/2025/11/24/zenith-bank-celebrates-tech-excellence-rewards-hackathon-winners-with-n140-million-at-tech-fair-5-0",
+   "authority": "independent",
+   "title": "Nairametrics: Zenith Bank rewards hackathon winners with N140m at Tech Fair 5.0",
+   "checked": "2026-12-27"
+  },
+  "z5_techcabal": {
+   "url": "https://techcabal.com/2026/01/06/zecathon-5-0/",
+   "authority": "independent",
+   "title": "TechCabal: Zecathon 5.0 winners (partner press release)",
+   "checked": "2026-12-27"
+  },
+  "z5_punch": {
+   "url": "https://punchng.com/zenith-bank-tech-fair-awards-n140m-to-hackathon-winners/",
+   "authority": "independent",
+   "title": "Punch: Zenith Bank tech fair awards N140m to hackathon winners"
+  },
+  "z5_thisday": {
+   "url": "https://www.thisdaylive.com/2025/11/24/zenith-bank-celebrates-tech-excellence-rewards-hackathon-winners-with-n140-million-at-tech-fair-5-0/",
+   "authority": "independent",
+   "title": "ThisDay: Tech Fair 5.0 winners"
+  },
+  "z5_uptown": {
+   "url": "https://uptownpress.com.ng/5th-tech-fair-zenith-bank-awards-%E2%82%A6140m-to-young-entrepreneurs-innovators/",
+   "authority": "independent",
+   "title": "Uptown Press: 5th Tech Fair awards N140m"
+  },
+  "z6_thisday": {
+   "url": "https://www.thisdaylive.com/2026/11/19/zenith-bank-unveils-n190m-zecathon-6-0-winners/",
+   "authority": "independent",
+   "title": "ThisDay: Zenith Bank unveils N190m Zecathon 6.0 winners",
+   "checked": "2026-12-27"
+  },
+  "z6_businesspost": {
+   "url": "https://businesspost.ng/technology/cutstruct-technology-team-solo-caleb-british-intl-school-others-win-n190m-at-zenith-tech-fair/",
+   "authority": "independent",
+   "title": "Business Post: Cutstruct, Team Solo, Caleb British Intl School, others win N190m",
+   "checked": "2026-12-27"
+  },
+  "z6_nairametrics": {
+   "url": "https://nairametrics.com/2026/11/07/zenith-bank-awards-₦190-million-to-african-innovators-at-sixth-tech-fair/",
+   "authority": "independent",
+   "title": "Nairametrics: Zenith Bank awards N190m at sixth Tech Fair",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Zenith Bank",
+   "role": "host",
+   "src": "z5_punch",
+   "quote": "the fifth edition of the Zenith Tech Fair organised by Zenith Bank"
+  },
+  {
+   "name": "Beyond Limits Global",
+   "role": "implementer",
+   "src": "z5_techcabal",
+   "quote": "Head, Tech & Entrepreneurship Programs at Beyond Limits Global"
+  },
+  {
+   "name": "Seedstars",
+   "role": "partner",
+   "src": "z3_nairametrics",
+   "quote": "a mentorship programme with Seedstars"
+  }
+ ],
+ "editions": [
+  {
+   "label": "1.0",
+   "year": 2019,
+   "start_date": "2019-11-27",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Landmark Event Centre",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Future Forward",
+   "src": "z1_condia",
+   "quote": "Zenith Tech Fair, which held on November 27, 2019, at the Landmark Event Centre in Lagos",
+   "entries": [
+    {
+     "src": "z1_techawk",
+     "quote": "Octave Analytics, a data analytics startup, has won the grand prize of N10 million",
+     "team": "Octave Analytics",
+     "project": "Octave Analytics",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z1_techawk",
+        "z1_condia"
+       ],
+       "quote": "Octave Analytics, a data analytics startup, has won the grand prize of N10 million",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_techawk",
+         "z1_condia"
+        ],
+        "quote": "Octave Analytics, a data analytics startup, has won the grand prize of N10 million"
+       }
+      }
+     ],
+     "summary": "Data analytics startup"
+    },
+    {
+     "src": "z1_techawk",
+     "quote": "Neohaul Technologies and agritech marketplace, reQuid Technologies received ₦6 million and ₦5 million, respectively",
+     "team": "Neohaul Technologies",
+     "project": "Neohaul Technologies",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z1_techawk",
+        "z1_condia"
+       ],
+       "quote": "Neohaul Technologies and agritech marketplace, reQuid Technologies received ₦6 million and ₦5 million, respectively",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 6000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_techawk",
+         "z1_condia"
+        ],
+        "quote": "Neohaul Technologies and agritech marketplace, reQuid Technologies received ₦6 million and ₦5 million, respectively"
+       }
+      }
+     ],
+     "summary": "Logistics"
+    },
+    {
+     "src": "z1_techawk",
+     "quote": "Neohaul Technologies and agritech marketplace, reQuid Technologies received ₦6 million and ₦5 million, respectively",
+     "team": "reQuid Technologies",
+     "project": "reQuid Technologies",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z1_techawk",
+        "z1_condia"
+       ],
+       "quote": "Neohaul Technologies and agritech marketplace, reQuid Technologies received ₦6 million and ₦5 million, respectively",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_techawk",
+         "z1_condia"
+        ],
+        "quote": "Neohaul Technologies and agritech marketplace, reQuid Technologies received ₦6 million and ₦5 million, respectively"
+       }
+      }
+     ],
+     "summary": "Agritech marketplace",
+     "domains": [
+      "Agritech"
+     ]
+    },
+    {
+     "src": "z1_condia",
+     "quote": "In the future of banking dock, there are Xcard and reQuid Technologies.",
+     "team": "Xcard",
+     "project": "Xcard",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z1_condia",
+        "z1_techawk"
+       ],
+       "quote": "The remaining seven finalists were given ₦1 million each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_condia",
+         "z1_techawk"
+        ],
+        "quote": "The remaining seven finalists were given ₦1 million each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z1_condia",
+     "quote": "The future of retail category has Alerzo, Excrow Inc., Payonhold, Neohaul Technologies and Nairapacket.",
+     "team": "Alerzo",
+     "project": "Alerzo",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z1_condia",
+        "z1_techawk"
+       ],
+       "quote": "The remaining seven finalists were given ₦1 million each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_condia",
+         "z1_techawk"
+        ],
+        "quote": "The remaining seven finalists were given ₦1 million each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z1_condia",
+     "quote": "The future of retail category has Alerzo, Excrow Inc., Payonhold, Neohaul Technologies and Nairapacket.",
+     "team": "Excrow Inc.",
+     "project": "Excrow Inc.",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z1_condia",
+        "z1_techawk"
+       ],
+       "quote": "The remaining seven finalists were given ₦1 million each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_condia",
+         "z1_techawk"
+        ],
+        "quote": "The remaining seven finalists were given ₦1 million each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z1_condia",
+     "quote": "The future of retail category has Alerzo, Excrow Inc., Payonhold, Neohaul Technologies and Nairapacket.",
+     "team": "Payonhold",
+     "project": "Payonhold",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z1_condia",
+        "z1_techawk"
+       ],
+       "quote": "The remaining seven finalists were given ₦1 million each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_condia",
+         "z1_techawk"
+        ],
+        "quote": "The remaining seven finalists were given ₦1 million each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z1_condia",
+     "quote": "The future of retail category has Alerzo, Excrow Inc., Payonhold, Neohaul Technologies and Nairapacket.",
+     "team": "Nairapacket",
+     "project": "Nairapacket",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z1_condia",
+        "z1_techawk"
+       ],
+       "quote": "The remaining seven finalists were given ₦1 million each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_condia",
+         "z1_techawk"
+        ],
+        "quote": "The remaining seven finalists were given ₦1 million each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z1_condia",
+     "quote": "Termii, Octave Analytics and Qview.ai can be categorised as customer relationship solutions.",
+     "team": "Termii",
+     "project": "Termii",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z1_condia",
+        "z1_techawk"
+       ],
+       "quote": "The remaining seven finalists were given ₦1 million each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_condia",
+         "z1_techawk"
+        ],
+        "quote": "The remaining seven finalists were given ₦1 million each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z1_condia",
+     "quote": "Termii, Octave Analytics and Qview.ai can be categorised as customer relationship solutions.",
+     "team": "Qview.ai",
+     "project": "Qview.ai",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z1_condia",
+        "z1_techawk"
+       ],
+       "quote": "The remaining seven finalists were given ₦1 million each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z1_condia",
+         "z1_techawk"
+        ],
+        "quote": "The remaining seven finalists were given ₦1 million each."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2.0",
+   "year": 2022,
+   "start_date": "2022-11-23",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Eko Hotels & Suites, Victoria Island",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Future Forward 2.0",
+   "participant_count": 500,
+   "src": "z2_investdata",
+   "quote": "held on Wednesday, November 23, 2022, in Lagos",
+   "entries": [
+    {
+     "src": "z2_thisday",
+     "quote": "Ecotutu, a cleantech company making cooling affordable and accessible for businesses",
+     "team": "Ecotutu",
+     "project": "Ecotutu",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z2_thisday",
+        "z2_investdata"
+       ],
+       "quote": "emerging as the overall winner and taking home the grand prize of N20 million.",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_thisday",
+         "z2_investdata"
+        ],
+        "quote": "emerging as the overall winner and taking home the grand prize of N20 million."
+       }
+      }
+     ],
+     "summary": "Affordable cooling for businesses",
+     "domains": [
+      "Cleantech"
+     ]
+    },
+    {
+     "src": "z2_thisday",
+     "quote": "The first runner-up, Foris Labs, an app-based platform that allows students to conduct science experiments",
+     "team": "Foris Labs",
+     "project": "Foris Labs",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z2_thisday",
+        "z2_investdata"
+       ],
+       "quote": "The first runner-up, Foris Labs",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 15000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_thisday",
+         "z2_investdata"
+        ],
+        "quote": "won N15 million and a mentorship programme with Seedstars"
+       }
+      }
+     ],
+     "summary": "App for students to run science experiments",
+     "domains": [
+      "Edtech"
+     ]
+    },
+    {
+     "src": "z2_thisday",
+     "quote": "the second runner-up, Finva, a start-up which helps creditors offer credits at low risk, won N10 million",
+     "team": "Finva",
+     "project": "Finva",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z2_thisday",
+        "z2_investdata"
+       ],
+       "quote": "the second runner-up, Finva, a start-up which helps creditors offer credits at low risk, won N10 million",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_thisday",
+         "z2_investdata"
+        ],
+        "quote": "the second runner-up, Finva, a start-up which helps creditors offer credits at low risk, won N10 million"
+       }
+      }
+     ],
+     "summary": "Low-risk credit for creditors",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "z2_investdata",
+     "quote": "Other finalists who took home N1m each, include Sanwo, Itinu-Ev, Eduvacity,",
+     "team": "Sanwo",
+     "project": "Sanwo",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z2_investdata",
+        "z2_thisday"
+       ],
+       "quote": "Other finalists who took home N1m each, include Sanwo, Itinu-Ev, Eduvacity,",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_investdata",
+         "z2_thisday"
+        ],
+        "quote": "Other finalists who took home N1m each, include Sanwo, Itinu-Ev, Eduvacity,"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z2_investdata",
+     "quote": "Other finalists who took home N1m each, include Sanwo, Itinu-Ev, Eduvacity,",
+     "team": "Itinu-Ev",
+     "project": "Itinu-Ev",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z2_investdata",
+        "z2_thisday"
+       ],
+       "quote": "Other finalists who took home N1m each, include Sanwo, Itinu-Ev, Eduvacity,",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_investdata",
+         "z2_thisday"
+        ],
+        "quote": "Other finalists who took home N1m each, include Sanwo, Itinu-Ev, Eduvacity,"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z2_investdata",
+     "quote": "Other finalists who took home N1m each, include Sanwo, Itinu-Ev, Eduvacity,",
+     "team": "Eduvacity",
+     "project": "Eduvacity",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z2_investdata",
+        "z2_thisday"
+       ],
+       "quote": "Other finalists who took home N1m each, include Sanwo, Itinu-Ev, Eduvacity,",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_investdata",
+         "z2_thisday"
+        ],
+        "quote": "Other finalists who took home N1m each, include Sanwo, Itinu-Ev, Eduvacity,"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z2_investdata",
+     "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+     "team": "Green Bii",
+     "project": "Green Bii",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z2_investdata",
+        "z2_thisday"
+       ],
+       "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_investdata",
+         "z2_thisday"
+        ],
+        "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z2_investdata",
+     "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+     "team": "Zion Robotics",
+     "project": "Zion Robotics",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z2_investdata",
+        "z2_thisday"
+       ],
+       "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_investdata",
+         "z2_thisday"
+        ],
+        "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z2_investdata",
+     "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+     "team": "Sono Care",
+     "project": "Sono Care",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z2_investdata",
+        "z2_thisday"
+       ],
+       "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_investdata",
+         "z2_thisday"
+        ],
+        "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z2_investdata",
+     "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+     "team": "Base",
+     "project": "Base",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z2_investdata",
+        "z2_thisday"
+       ],
+       "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_investdata",
+         "z2_thisday"
+        ],
+        "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z2_investdata",
+     "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+     "team": "I grow Africa",
+     "project": "I grow Africa",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z2_investdata",
+        "z2_thisday"
+       ],
+       "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z2_investdata",
+         "z2_thisday"
+        ],
+        "quote": "Green Bii, Zion Robotics, Sono Care, Base, and I grow Africa"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "3.0",
+   "year": 2023,
+   "start_date": "2023-11-23",
+   "end_date": "2023-11-24",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Eko Convention Centre, Eko Hotels & Suites, Victoria Island",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Future Forward 3.0",
+   "participant_count": 500,
+   "src": "z3_nairametrics",
+   "quote": "was held on November 23-24, 2023, at the Eko Convention Centre, Eko Hotels & Suites, Victoria Island, Lagos.",
+   "entries": [
+    {
+     "src": "z3_dailytrust",
+     "quote": "Sync, a team collaboration and workflow management platform that provides synergy",
+     "team": "Sync",
+     "project": "Sync",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "emerged as the overall winner, taking home the grand prize of N20 million.",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "emerged as the overall winner, taking home the grand prize of N20 million."
+       }
+      }
+     ],
+     "summary": "Team collaboration and workflow management"
+    },
+    {
+     "src": "z3_dailytrust",
+     "quote": "Skill Up With Kahdsole (SUWK), a social-tech startup",
+     "team": "Skill Up With Kahdsole (SUWK)",
+     "project": "Skill Up With Kahdsole (SUWK)",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "The first runner-up, Skill Up With Kahdsole (SUWK),",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 15000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "The first runner-up, Skill Up With Kahdsole (SUWK),"
+       }
+      }
+     ],
+     "summary": "Social-tech startup"
+    },
+    {
+     "src": "z3_dailytrust",
+     "quote": "tribapay, a payment-processing gateway",
+     "team": "Tribapay",
+     "project": "Tribapay",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "the second runner-up, Tribapay,",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "the second runner-up, Tribapay,"
+       }
+      }
+     ],
+     "summary": "Payment-processing gateway",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "z3_nairametrics",
+     "quote": "Other finalists who took home N2 million each include Edupoint, Joovlin, Frootify,",
+     "team": "Edupoint",
+     "project": "Edupoint",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "Other finalists who took home N2 million each include Edupoint, Joovlin, Frootify,",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "Other finalists who took home N2 million each include Edupoint, Joovlin, Frootify,"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z3_nairametrics",
+     "quote": "Other finalists who took home N2 million each include Edupoint, Joovlin, Frootify,",
+     "team": "Joovlin",
+     "project": "Joovlin",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "Other finalists who took home N2 million each include Edupoint, Joovlin, Frootify,",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "Other finalists who took home N2 million each include Edupoint, Joovlin, Frootify,"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z3_nairametrics",
+     "quote": "Other finalists who took home N2 million each include Edupoint, Joovlin, Frootify,",
+     "team": "Frootify",
+     "project": "Frootify",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "Other finalists who took home N2 million each include Edupoint, Joovlin, Frootify,",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "Other finalists who took home N2 million each include Edupoint, Joovlin, Frootify,"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z3_nairametrics",
+     "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon.",
+     "team": "Izesan Limited",
+     "project": "Izesan Limited",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z3_nairametrics",
+     "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon.",
+     "team": "Natal Cares",
+     "project": "Natal Cares",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z3_nairametrics",
+     "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon.",
+     "team": "Plychain.io",
+     "project": "Plychain.io",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z3_nairametrics",
+     "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon.",
+     "team": "Niteon",
+     "project": "Niteon",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z3_nairametrics",
+        "z3_dailytrust"
+       ],
+       "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z3_nairametrics",
+         "z3_dailytrust"
+        ],
+        "quote": "Izesan Limited, Natal Cares, Plychain.io, and Niteon."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4.0",
+   "year": 2024,
+   "start_date": "2024-11-21",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Eko Convention Centre, Eko Hotels & Suites, Victoria Island",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Future Forward 4.0: Embedded Finance, Cybersecurity & Growth Imperatives – The Impact of AI",
+   "participant_count": 1700,
+   "src": "z4_thisday",
+   "quote": "at the Eko Convention Centre, Eko Hotels & Suites, Victoria Island, Lagos",
+   "entries": [
+    {
+     "src": "z4_thisday",
+     "quote": "a self-checkout technology solution reshaping the retail landscape in Africa",
+     "team": "JumpnPass",
+     "project": "JumpnPass",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z4_thisday",
+        "z4_techeconomy"
+       ],
+       "quote": "JumpnPass, emerged as the overall winner to take home the grand prize of N25m",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 25000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_thisday",
+         "z4_techeconomy"
+        ],
+        "quote": "JumpnPass, emerged as the overall winner to take home the grand prize of N25m"
+       }
+      }
+     ],
+     "summary": "Self-checkout for retail",
+     "domains": [
+      "Retail"
+     ]
+    },
+    {
+     "src": "z4_techeconomy",
+     "quote": "The first runner-up was, CreditChek",
+     "team": "CreditChek",
+     "project": "CreditChek",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z4_techeconomy",
+        "z4_thisday"
+       ],
+       "quote": "The first runner-up was, CreditChek",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_techeconomy",
+         "z4_thisday"
+        ],
+        "quote": "N20m and a mentorship programme"
+       }
+      }
+     ],
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "z4_techeconomy",
+     "quote": "the second runner-up, Salad Africa,",
+     "team": "Salad Africa",
+     "project": "Salad Africa",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "z4_techeconomy",
+        "z4_thisday"
+       ],
+       "quote": "the second runner-up, Salad Africa,",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 15000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_techeconomy",
+         "z4_thisday"
+        ],
+        "quote": "N15m as well as a mentorship program."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z4_techeconomy",
+     "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+     "team": "Regxta",
+     "project": "Regxta",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z4_techeconomy",
+        "z4_thisday"
+       ],
+       "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_techeconomy",
+         "z4_thisday"
+        ],
+        "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z4_techeconomy",
+     "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+     "team": "CashAfrica",
+     "project": "CashAfrica",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z4_techeconomy",
+        "z4_thisday"
+       ],
+       "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_techeconomy",
+         "z4_thisday"
+        ],
+        "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z4_techeconomy",
+     "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+     "team": "Middleman",
+     "project": "Middleman",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z4_techeconomy",
+        "z4_thisday"
+       ],
+       "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_techeconomy",
+         "z4_thisday"
+        ],
+        "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z4_techeconomy",
+     "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+     "team": "Messenger",
+     "project": "Messenger",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z4_techeconomy",
+        "z4_thisday"
+       ],
+       "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_techeconomy",
+         "z4_thisday"
+        ],
+        "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z4_techeconomy",
+     "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+     "team": "Pocketfood",
+     "project": "Pocketfood",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z4_techeconomy",
+        "z4_thisday"
+       ],
+       "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_techeconomy",
+         "z4_thisday"
+        ],
+        "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z4_techeconomy",
+     "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+     "team": "Famasi Africa",
+     "project": "Famasi Africa",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z4_techeconomy",
+        "z4_thisday"
+       ],
+       "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_techeconomy",
+         "z4_thisday"
+        ],
+        "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z4_techeconomy",
+     "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+     "team": "Kitovu",
+     "project": "Kitovu",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z4_techeconomy",
+        "z4_thisday"
+       ],
+       "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z4_techeconomy",
+         "z4_thisday"
+        ],
+        "quote": "Other finalists including Regxta, CashAfrica, Middleman, Messenger, Pocketfood, Famasi Africa, and Kitovu won N2.5m each."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "5.0",
+   "year": 2025,
+   "start_date": "2025-11-20",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Eko Convention Centre, Eko Hotels & Suites, Victoria Island",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Future Forward 5.0: Tech for Success – Innovate, Adapt, Accelerate",
+   "participant_count": 2000,
+   "src": "z5_nairametrics",
+   "quote": "which held on Thursday, November 20, 2025, at the Eko Convention Centre, Eko Hotels & Suites, Victoria Island, Lagos.",
+   "entries": [
+    {
+     "src": "z5_techcabal",
+     "quote": "The winning team, TrustLoop, which was solving for seamless digital KYC and Liveness Verification,",
+     "team": "TrustLoop",
+     "project": "TrustLoop",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z5_nairametrics",
+        "z5_techcabal",
+        "z5_punch"
+       ],
+       "quote": "The winner of the Hackathon, Trust Loop, clinched first place for its innovative solution",
+       "rank": 1,
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 30000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "earned the top prize of N30 million"
+       }
+      }
+     ],
+     "summary": "Digital KYC and liveness verification",
+     "domains": [
+      "Fintech",
+      "Identity"
+     ]
+    },
+    {
+     "src": "z5_techcabal",
+     "quote": "Cubbes, an education technology venture from Nigeria, emerged as the overall winner",
+     "team": "Cubbes Technologies Limited",
+     "project": "Cubbes Technologies Limited",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z5_techcabal",
+        "z5_nairametrics"
+       ],
+       "quote": "the winner of the Startup Pitch Competition, Cubbes Technologies Limited, secured the top spot",
+       "rank": 1,
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 30000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "securing N30 million for its mission to transform learning experiences across the continent"
+       }
+      }
+     ],
+     "domains": [
+      "Edtech"
+     ]
+    },
+    {
+     "src": "z5_techcabal",
+     "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+     "team": "Konfam",
+     "project": "Konfam",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z5_techcabal",
+        "z5_nairametrics"
+       ],
+       "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z5_techcabal",
+     "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+     "team": "The Very Hacked Men",
+     "project": "The Very Hacked Men",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z5_techcabal",
+        "z5_nairametrics"
+       ],
+       "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z5_techcabal",
+     "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+     "team": "Zenith IntelliScore",
+     "project": "Zenith IntelliScore",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z5_techcabal",
+        "z5_nairametrics"
+       ],
+       "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z5_techcabal",
+     "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+     "team": "ZeraX",
+     "project": "ZeraX",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z5_techcabal",
+        "z5_nairametrics"
+       ],
+       "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million",
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "the other finalists – Konfam, The Very Hacked Men, Zenith IntelliScore, and ZeraX – each received N10 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z5_techcabal",
+     "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million",
+     "team": "Venille",
+     "project": "Venille",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z5_techcabal",
+        "z5_nairametrics"
+       ],
+       "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million",
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z5_techcabal",
+     "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million",
+     "team": "Sowota",
+     "project": "Sowota",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z5_techcabal",
+        "z5_nairametrics"
+       ],
+       "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million",
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z5_techcabal",
+     "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million",
+     "team": "InvoPay",
+     "project": "InvoPay",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z5_techcabal",
+        "z5_nairametrics"
+       ],
+       "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million",
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z5_techcabal",
+     "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million",
+     "team": "Flow",
+     "project": "Flow",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z5_techcabal",
+        "z5_nairametrics"
+       ],
+       "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million",
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z5_techcabal",
+         "z5_nairametrics"
+        ],
+        "quote": "The runners-up – Venille, Sowota, Invopay, and Flow – each received N10 million"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "6.0",
+   "year": 2026,
+   "start_date": "2026-11-05",
+   "format": "virtual",
+   "nigeria_link": "nigerian_hosted_online",
+   "theme": "Future Forward 6.0",
+   "submission_count": 3000,
+   "src": "z6_nairametrics",
+   "quote": "Held virtually for the first time on Thursday, November 5, 2026.",
+   "entries": [
+    {
+     "src": "z6_thisday",
+     "quote": "Team Solo captured the N35 million first-place prize for designing a highly inclusive banking app",
+     "team": "Team Solo",
+     "project": "Team Solo",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_thisday",
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "Team Solo emerged as the winner of the Hackathon category and went home with N35 million.",
+       "rank": 1,
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 35000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_thisday",
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "Team Solo emerged as the winner of the Hackathon category and went home with N35 million."
+       }
+      }
+     ],
+     "summary": "Inclusive banking app",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "z6_thisday",
+     "quote": "10x Brains won N20 million for a fraud-prevention verification layer",
+     "team": "10x Brains",
+     "project": "10x Brains",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_thisday",
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "The first runner-up was 10x Brains and got N20 million",
+       "rank": 2,
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_thisday",
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "The first runner-up was 10x Brains and got N20 million"
+       }
+      }
+     ],
+     "summary": "Fraud-prevention verification layer",
+     "domains": [
+      "Fintech",
+      "Security"
+     ]
+    },
+    {
+     "src": "z6_thisday",
+     "quote": "Rumour Hunters secured N15 million for an AI-driven transaction diagnostic platform",
+     "team": "Rumour Hunters",
+     "project": "Rumour Hunters",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_thisday",
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "Rumour Hunters was the second runner-up and was given N15 million",
+       "rank": 3,
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 15000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_thisday",
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "Rumour Hunters was the second runner-up and was given N15 million"
+       }
+      }
+     ],
+     "summary": "AI-driven transaction diagnostic platform",
+     "domains": [
+      "Fintech",
+      "AI"
+     ]
+    },
+    {
+     "src": "z6_businesspost",
+     "quote": "Òmìnira and Team Avera emerged as the third and fourth runners-up, respectively, and received N10 million each.",
+     "team": "Òmìnira",
+     "project": "Òmìnira",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "Òmìnira and Team Avera emerged fourth and fifth, receiving ₦10 million each",
+       "rank": 4,
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "Òmìnira and Team Avera emerged fourth and fifth, receiving ₦10 million each"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z6_businesspost",
+     "quote": "Òmìnira and Team Avera emerged as the third and fourth runners-up, respectively, and received N10 million each.",
+     "team": "Team Avera",
+     "project": "Team Avera",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "Òmìnira and Team Avera emerged fourth and fifth, receiving ₦10 million each",
+       "rank": 5,
+       "category": "Innovation Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "Òmìnira and Team Avera emerged fourth and fifth, receiving ₦10 million each"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z6_thisday",
+     "quote": "Cutstruct Technology Limited emerged as the overall winner, taking home the grand prize of N35 million",
+     "team": "Cutstruct Technology Limited",
+     "project": "Cutstruct Technology Limited",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_thisday",
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "Cutstruct Technology Limited clinched first place with N35 million",
+       "rank": 1,
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 35000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_thisday",
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "Cutstruct Technology Limited clinched first place with N35 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z6_thisday",
+     "quote": "Sproutly secured second place with N20 million for its financial infrastructure solution for schools",
+     "team": "Sproutly",
+     "project": "Sproutly",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_thisday",
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "Sproutly secured second place with N20 million for its financial infrastructure solution for schools",
+       "rank": 2,
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_thisday",
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "Sproutly secured second place with N20 million for its financial infrastructure solution for schools"
+       }
+      }
+     ],
+     "summary": "Financial infrastructure for schools",
+     "domains": [
+      "Fintech",
+      "Edtech"
+     ]
+    },
+    {
+     "src": "z6_thisday",
+     "quote": "PharmaRun took third place with N15 million for its last-mile medication access network",
+     "team": "PharmaRun",
+     "project": "PharmaRun",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_thisday",
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "PharmaRun secured third place with N15 million",
+       "rank": 3,
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 15000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_thisday",
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "PharmaRun secured third place with N15 million"
+       }
+      }
+     ],
+     "summary": "Last-mile medication access network",
+     "domains": [
+      "Healthtech"
+     ]
+    },
+    {
+     "src": "z6_businesspost",
+     "quote": "AUI BRAND and ProDevs completed the top five, receiving N10 million each.",
+     "team": "AUI BRAND",
+     "project": "AUI BRAND",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z6_businesspost",
+        "z6_nairametrics",
+        "z6_thisday"
+       ],
+       "quote": "AUI BRAND and ProDevs completed the top five, receiving N10 million each.",
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_businesspost",
+         "z6_nairametrics",
+         "z6_thisday"
+        ],
+        "quote": "AUI BRAND and ProDevs completed the top five, receiving N10 million each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z6_businesspost",
+     "quote": "AUI BRAND and ProDevs completed the top five, receiving N10 million each.",
+     "team": "ProDevs",
+     "project": "ProDevs",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "z6_businesspost",
+        "z6_nairametrics",
+        "z6_thisday"
+       ],
+       "quote": "AUI BRAND and ProDevs completed the top five, receiving N10 million each.",
+       "category": "Startup Pitch Competition",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_businesspost",
+         "z6_nairametrics",
+         "z6_thisday"
+        ],
+        "quote": "AUI BRAND and ProDevs completed the top five, receiving N10 million each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "z6_thisday",
+     "quote": "Caleb British International School, Lagos, claimed the N5 million top prize for ReLearn",
+     "team": "Caleb British International School",
+     "project": "ReLearn",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_thisday",
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "Caleb British International School, Lagos, claimed the N5 million top prize for ReLearn",
+       "rank": 1,
+       "category": "Future Innovators Challenge",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_thisday",
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "Caleb British International School, Lagos, claimed the N5 million top prize for ReLearn"
+       }
+      }
+     ]
+    },
+    {
+     "src": "z6_thisday",
+     "quote": "Queen of the Rosary College, Onitsha (N3 million), recognized for SabiCare, a gamified first-aid learning platform",
+     "team": "Queen of the Rosary College, Onitsha",
+     "project": "SabiCare",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_thisday",
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "Queen of the Rosary College, Onitsha (N3 million), recognized for SabiCare, a gamified first-aid learning platform",
+       "rank": 2,
+       "category": "Future Innovators Challenge",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_thisday",
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "Queen of the Rosary College, Onitsha (N3 million), recognized for SabiCare, a gamified first-aid learning platform"
+       }
+      }
+     ],
+     "summary": "Gamified first-aid learning platform"
+    },
+    {
+     "src": "z6_thisday",
+     "quote": "Regina Pacis International Secondary School, Onitsha (N2 million), awarded for FireHearts",
+     "team": "Regina Pacis International Secondary School, Onitsha",
+     "project": "FireHearts",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "z6_thisday",
+        "z6_businesspost",
+        "z6_nairametrics"
+       ],
+       "quote": "Regina Pacis International Secondary School, Onitsha (N2 million), awarded for FireHearts",
+       "rank": 3,
+       "category": "Future Innovators Challenge",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "z6_thisday",
+         "z6_businesspost",
+         "z6_nairametrics"
+        ],
+        "quote": "Regina Pacis International Secondary School, Onitsha (N2 million), awarded for FireHearts"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "5.0",
+   "field": "winner_name",
+   "note": "One outlet names the hackathon champion 'Team Trustu'; the others say TrustLoop.",
+   "claims": [
+    {
+     "value": "Team Trustu",
+     "src": "z5_uptown",
+     "quote": "Team Trustu emerged as overall hackathon champion, securing a ₦30 million grant"
+    },
+    {
+     "value": "TrustLoop",
+     "src": "z5_techcabal",
+     "quote": "The winning team, TrustLoop, which was solving for seamless digital KYC and Liveness Verification,"
+    }
+   ]
+  },
+  {
+   "edition": "6.0",
+   "field": "finalist_type",
+   "note": "ThisDay calls Òmìnira and Team Avera finalists; Business Post and Nairametrics place them 4th and 5th. Stored as 4th and 5th.",
+   "claims": [
+    {
+     "value": "finalist",
+     "src": "z6_thisday",
+     "quote": "finalists (Òmìnira and Team Avera) were awarded N10 million each"
+    },
+    {
+     "value": "4th and 5th",
+     "src": "z6_nairametrics",
+     "quote": "Òmìnira and Team Avera emerged fourth and fifth, receiving ₦10 million each"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "no edition was held in 2020 or 2021; the 2022 fair is called the second edition",
+  "ranks of finalists below 3rd, except the 6.0 hackathon's 4th and 5th",
+  "6.0 Startup Pitch: AUI BRAND and ProDevs 'completed the top five' with no order given",
+  "1.0 calls the contest Zenathon; the 2019 finalist groupings (banking, retail, customer relationship) were not prize tracks",
+  "judges and team members",
+  "6.0 venue: held virtually for the first time"
+ ]
+}
