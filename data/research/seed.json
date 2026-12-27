@@ -67,25 +67,6 @@
      "currency": "NGN"
     }
    ]
-  },
-  {
-   "series": "DSN Hackathon",
-   "number": "3.0",
-   "year": 2026,
-   "source": "https://unilag.edu.ng/?p=75653",
-   "authority": "independent",
-   "results": [
-    {
-     "name": "SABI",
-     "type": "overall",
-     "rank": 2
-    },
-    {
-     "name": "PulseAgent",
-     "type": "overall",
-     "rank": 3
-    }
-   ]
   }
  ]
 }

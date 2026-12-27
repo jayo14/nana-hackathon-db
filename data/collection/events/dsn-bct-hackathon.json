@@ -1,0 +1,150 @@
+{
+ "id": "dsn-bct-hackathon",
+ "hackathon": {
+  "name": "DSN x Bluechip Data & AI Summit Hackathon",
+  "aliases": [
+   "DSN Hackathon",
+   "DSN x BCT Hackathon",
+   "DSN x BCT LLM Agent Challenge",
+   "Bluechip Data & AI Summit Hackathon"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2024
+ },
+ "sources": {
+  "tribune": {
+   "url": "https://tribuneonlineng.com/unilag-students-dominate-national-ai-hackathon/",
+   "authority": "independent",
+   "title": "Tribune: UNILAG students dominate national AI hackathon",
+   "checked": "2026-12-27"
+  },
+  "legit": {
+   "url": "https://www.legit.ng/education/1717541-unilag-celebrates-students-shine-national-ai-hackathon/",
+   "authority": "independent",
+   "title": "Legit.ng: UNILAG Students Secure 2 Podium Finishes At National AI Hackathon",
+   "checked": "2026-12-27"
+  },
+  "unilag": {
+   "url": "https://unilag.edu.ng/?p=75653",
+   "authority": "independent",
+   "title": "UNILAG: UNILAG Students Dominate National AI Hackathon, Clinch 1st & 2nd Runner-Up at DSN x BCT Summit",
+   "checked": "2026-12-27"
+  },
+  "sun": {
+   "url": "https://thesun.ng/bluechip-technologies-hosts-africas-largest-data-and-ai-summit/",
+   "authority": "independent",
+   "title": "The Sun: Bluechip Technologies hosts Africa's largest data and AI summit",
+   "checked": "2026-12-27"
+  },
+  "nm": {
+   "url": "https://nairametrics.com/2026/03/13/bluechip-data-ai-summit-returns-for-the-3rd-edition-on-june-10-2026/",
+   "authority": "independent",
+   "title": "Nairametrics: Bluechip Data & AI Summit Returns for the 3rd Edition on June 10 2026",
+   "checked": "2026-12-27"
+  },
+  "dsn24": {
+   "url": "https://aicommunity.substack.com/p/get-your-hands-dirty-the-dsn-x-bluechip",
+   "authority": "independent",
+   "title": "AI community newsletter: Bluechip Data & AI 2024 Summit Hackathon: Predicting Loan Creditworthiness",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Bluechip Technologies",
+   "role": "host",
+   "src": "sun",
+   "quote": "organized in partnership with Data Science Nigeria, with a total prize pool of ₦4 million"
+  },
+  {
+   "name": "Data Science Nigeria",
+   "role": "co_host",
+   "src": "sun",
+   "quote": "organized in partnership with Data Science Nigeria, with a total prize pool of ₦4 million"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2024",
+   "year": 2024,
+   "start_date": "2024-10-28",
+   "end_date": "2024-11-29",
+   "state": "Lagos",
+   "format": "virtual",
+   "nigeria_link": "nigerian_hosted_online",
+   "theme": "Predicting loan creditworthiness",
+   "src": "dsn24",
+   "quote": "Start Date: Monday, 28th October 2024",
+   "entries": []
+  },
+  {
+   "label": "3.0 (2026)",
+   "year": 2026,
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Eko Hotel and Suites, Victoria Island",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "LLM agents",
+   "participant_count": 1220,
+   "src": "tribune",
+   "quote": "Data Science Nigeria (DSN) and Bluechip Technologies (BCT) Data & AI Summit Hackathon 3.0",
+   "entries": [
+    {
+     "src": "tribune",
+     "quote": "Team Orbit emerged as the first runner-up with its solution, SABI (Streaming Agent for Behavioral Intelligence).",
+     "team": "Team Orbit",
+     "project": "SABI",
+     "summary": "Streaming Agent for Behavioral Intelligence: AI recommendations from viewing history; University of Lagos",
+     "domains": [
+      "AI",
+      "Media"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "tribune",
+        "legit",
+        "unilag"
+       ],
+       "quote": "emerged as 1st Runner‑Up with their solution, SABI (Streaming Agent for Behavioural Intelligence)."
+      }
+     ]
+    },
+    {
+     "src": "tribune",
+     "quote": "Another UNILAG team, Team Inference, secured the second runner-up position with PulseAgent",
+     "team": "Team Inference",
+     "project": "PulseAgent",
+     "summary": "LLM-powered dual-agent system with a Nigerian contextualisation layer; University of Lagos",
+     "domains": [
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "tribune",
+        "legit",
+        "unilag"
+       ],
+       "quote": "emerged 2nd Runner‑Up with its solution, PulseAgent."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "3.0 winner (1st place): reports name only the two runners-up",
+  "3.0 prize per place (total pool ₦4 million, per The Sun)",
+  "3.0 finale date (summit was set for 10 June 2026, per Nairametrics); 595 teams took part",
+  "2024 winners (a 2024 hackathon winner was presented with prizes, per a Nairametrics caption); 2024 prizes up to ₦3,000,000",
+  "2025 (2.0) edition",
+  "the earlier DSN/Bluechip Inter-Campus Machine Learning Competition (2018, 2019) may be a predecessor, not linked here"
+ ]
+}
