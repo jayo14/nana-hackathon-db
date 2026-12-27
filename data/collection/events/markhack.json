@@ -23,6 +23,12 @@
    "authority": "independent",
    "title": "Brand Communicator: MarkHack 4.0 celebrates martech startups, introduces the Nigeria MarTech Awards",
    "checked": "2026-12-27"
+  },
+  "markhack_x": {
+   "url": "https://x.com/themarkhack",
+   "authority": "official",
+   "title": "MarkHack (@themarkhack) on X, post text as shown in search results; page not opened",
+   "checked": "2026-12-27"
   }
  },
  "organisers": [
@@ -70,9 +76,10 @@
        "rank": 1,
        "src": [
         "leadership",
-        "brandcom"
+        "brandcom",
+        "markhack_x"
        ],
-       "quote": "Team Blue Sands Stem Lab won the overall prize for the first position with a 2-million-naira cash prize",
+       "quote": "Introducing the Champions of MarkHack 4.0 – Team Blue Sands STEM Labs!",
        "prize": {
         "kind": "cash",
         "amount": 2000000,
@@ -100,9 +107,10 @@
        "rank": 2,
        "src": [
         "leadership",
-        "brandcom"
+        "brandcom",
+        "markhack_x"
        ],
-       "quote": "Team Next Vibe got the 1st runner up position with 1.5million naira prize",
+       "quote": "Congratulations to Team Nextvibe – 1st Runner-Up at the MarkHack 4.0 Grand Finale!",
        "prize": {
         "kind": "cash",
         "amount": 1500000,
@@ -250,6 +258,11 @@
      "value": "Blue Brands Stem Lab",
      "src": "leadership",
      "quote": "Blue Brands Stem Lab emerged as the overall winner, taking home N2 million cash prize."
+    },
+    {
+     "value": "Blue Sands STEM Labs",
+     "src": "markhack_x",
+     "quote": "Introducing the Champions of MarkHack 4.0 – Team Blue Sands STEM Labs!"
     }
    ]
   }
