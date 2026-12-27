@@ -1,0 +1,332 @@
+{
+ "id": "ncc-hackathon",
+ "hackathon": {
+  "name": "NCC Hackathon",
+  "aliases": [
+   "NCC Hackathon Live Show",
+   "NCC Talent Hunt Research Through Hackathon",
+   "NCC IoT Code Camp and Hackathon"
+  ],
+  "recurrence": "irregular",
+  "first_known_year": 2021
+ },
+ "sources": {
+  "ncc_winners": {
+   "url": "https://ncc.gov.ng/list-competition-winners",
+   "authority": "official",
+   "title": "NCC: List of Competition Winners",
+   "checked": "2026-12-27"
+  },
+  "t23_techeconomy": {
+   "url": "https://techeconomy.ng/ncc-awards-n30m-prize-to-its-hackathon-winners/",
+   "authority": "independent",
+   "title": "Techeconomy: NCC awards N30m prize to its hackathon winners",
+   "checked": "2026-12-27"
+  },
+  "t26_thisday": {
+   "url": "https://www.thisdaylive.com/2026/09/01/young-innovators-showcase-tech-solutions-in-nccs-hackathon-win-n6-million/",
+   "authority": "independent",
+   "title": "ThisDay: Young innovators win N6 million in NCC's hackathon",
+   "checked": "2026-12-27"
+  },
+  "t26_inclusive": {
+   "url": "https://inclusivenews.com.ng/ncc-hackathon-innovators-win-n6m-as-technology-solutions-tackle-disability-barriers/",
+   "authority": "independent",
+   "title": "Inclusive News: NCC hackathon innovators win N6m",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Nigerian Communications Commission",
+   "role": "host",
+   "src": "t26_thisday",
+   "quote": "Hackathon organised by the Nigerian Communications Commission (NCC)"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2021 IoT Code Camp",
+   "year": 2021,
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "src": "ncc_winners",
+   "quote": "2021 Winners: NCC IoT Code Camp and Hackathon",
+   "entries": [
+    {
+     "src": "ncc_winners",
+     "quote": "Integrated Early Warning And Real Time Tracking Solution",
+     "project": "Integrated Early Warning And Real Time Tracking Solution",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "ncc_winners"
+       ],
+       "quote": "2021 Winners: NCC IoT Code Camp and Hackathon"
+      }
+     ]
+    },
+    {
+     "src": "ncc_winners",
+     "quote": "An Artificial Intelligence Powered E-Waste Sorting System",
+     "project": "An Artificial Intelligence Powered E-Waste Sorting System",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "ncc_winners"
+       ],
+       "quote": "2021 Winners: NCC IoT Code Camp and Hackathon"
+      }
+     ]
+    },
+    {
+     "src": "ncc_winners",
+     "quote": "An Electronic Waste Dismantling and Sorting Machine",
+     "project": "An Electronic Waste Dismantling and Sorting Machine",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "ncc_winners"
+       ],
+       "quote": "2021 Winners: NCC IoT Code Camp and Hackathon"
+      }
+     ]
+    },
+    {
+     "src": "ncc_winners",
+     "quote": "An Security Device for Tracking and Monitoring",
+     "project": "An Security Device for Tracking and Monitoring",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 4,
+       "src": [
+        "ncc_winners"
+       ],
+       "quote": "2021 Winners: NCC IoT Code Camp and Hackathon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2023 Talent Hunt",
+   "year": 2023,
+   "state": "FCT",
+   "city": "Abuja",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Blockchain data protection, assistive technology, rural renewable energy",
+   "src": "t23_techeconomy",
+   "quote": "2023 Talent Hunt Research through Hackathon",
+   "entries": [
+    {
+     "src": "ncc_winners",
+     "quote": "Solaris Greentech Hub",
+     "team": "Solaris Greentech Hub",
+     "project": "Solaris",
+     "results": [
+      {
+       "type": "category",
+       "rank": 1,
+       "category": "Renewable energy",
+       "src": [
+        "ncc_winners",
+        "t23_techeconomy"
+       ],
+       "quote": "Solaris Greentech, which won the renewable energy thematic area",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t23_techeconomy"
+        ],
+        "quote": "N10million each"
+       }
+      }
+     ]
+    },
+    {
+     "src": "ncc_winners",
+     "quote": "Knownow Africa Limited",
+     "team": "Knownow Africa Limited",
+     "project": "Knownn",
+     "results": [
+      {
+       "type": "category",
+       "rank": 1,
+       "category": "Blockchain",
+       "src": [
+        "ncc_winners",
+        "t23_techeconomy"
+       ],
+       "quote": "Knownow Africa Blockchain won the blockchain thematic area",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t23_techeconomy"
+        ],
+        "quote": "N10million each"
+       }
+      }
+     ]
+    },
+    {
+     "src": "ncc_winners",
+     "quote": "Specx Care Limited",
+     "team": "Specx Care Limited",
+     "project": "Smart Bladder Device",
+     "results": [
+      {
+       "type": "category",
+       "rank": 1,
+       "category": "Assistive technology",
+       "src": [
+        "ncc_winners",
+        "t23_techeconomy"
+       ],
+       "quote": "Specxcare Limited won the assistive tech thematic area",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t23_techeconomy"
+        ],
+        "quote": "N10million each"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2026 Live Show (4th)",
+   "year": 2026,
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Technology Without Barriers",
+   "submission_count": 20,
+   "src": "t26_thisday",
+   "quote": "the fourth edition of the NCC’s Hackathon Live Show 2026",
+   "entries": [
+    {
+     "src": "t26_inclusive",
+     "quote": "SORA",
+     "team": "SORA",
+     "project": "SORA",
+     "summary": "Job matching and skills platform for persons with disabilities",
+     "domains": [
+      "Accessibility"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "t26_thisday",
+        "t26_inclusive"
+       ],
+       "quote": "clinching the N3 million grand prize",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t26_thisday",
+         "t26_inclusive"
+        ],
+        "quote": "clinching the N3 million grand prize"
+       }
+      }
+     ]
+    },
+    {
+     "src": "t26_inclusive",
+     "quote": "Clear Signal",
+     "team": "Clear Signal",
+     "project": "Clear Signal",
+     "summary": "Power outage alerts by voice, text and visual notice for blind and deaf consumers",
+     "domains": [
+      "Accessibility"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "t26_thisday",
+        "t26_inclusive"
+       ],
+       "quote": "Clear Signal and IKOR secured second and third places",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t26_thisday",
+         "t26_inclusive"
+        ],
+        "quote": "Clear Signal and IKOR secured second and third places"
+       }
+      }
+     ]
+    },
+    {
+     "src": "t26_inclusive",
+     "quote": "IKOR",
+     "team": "IKOR",
+     "project": "IKOR",
+     "summary": "AI voice dictation and writing tool",
+     "domains": [
+      "Accessibility"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "t26_thisday",
+        "t26_inclusive"
+       ],
+       "quote": "Clear Signal and IKOR secured second and third places",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t26_thisday",
+         "t26_inclusive"
+        ],
+        "quote": "Clear Signal and IKOR secured second and third places"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "2024 and 2025 editions (the 2026 show is called the fourth; earlier editions not yet found)",
+  "2021 IoT Code Camp dates, venue, prizes; winners are individuals, names kept out",
+  "2023 Talent Hunt runners-up (nine startups got N500,000 each, unnamed)",
+  "2026 Live Show dates and venue",
+  "NCC ICT innovation competitions of 2019, 2020 and 2022 and Nigerian Girls Can Code are on NCC's winners page but not called hackathons, so left out"
+ ]
+}
