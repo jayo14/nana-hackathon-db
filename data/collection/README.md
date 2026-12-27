@@ -12,3 +12,7 @@ Load as unpublished candidates, then review and publish:
 
     python -m app.pilot.loader data/collection
     python -m app.pilot.publish --reviewer NAME --apply
+
+`hackathon.event_type: "ideathon"` marks a contest whose sources describe pitches or presented
+solutions and no build round. These are kept on the owner's call; filter on the tag to leave them
+out of build-hackathon comparisons. The loader ignores the field.

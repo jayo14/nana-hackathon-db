@@ -1,0 +1,89 @@
+{
+ "id": "nitda-digital-nigeria-innovation-challenge",
+ "hackathon": {
+  "name": "Digital Nigeria Innovation Challenge",
+  "aliases": [
+   "NITDA Digital Nigeria Innovation Challenge",
+   "DNIC"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2024,
+  "event_type": "ideathon",
+  "event_type_note": "pitch contest: sources describe pitches or presented solutions, no build round; kept on the owner's call"
+ },
+ "sources": {
+  "von": {
+   "url": "https://von.gov.ng/inframappore-wins-2024-digital-nigeria-innovation-challenge",
+   "authority": "independent",
+   "title": "Voice of Nigeria: Team INFRAMAPPORE wins 2024 Digital Nigeria Innovation Challenge",
+   "checked": "2026-12-27"
+  },
+  "positivenaija": {
+   "url": "https://positivenaija.com/?p=24785",
+   "authority": "independent",
+   "title": "PositiveNaija: Team INFRAMAPPORE wins 2024 Digital Nigeria Innovation Challenge Competition",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "National Information Technology Development Agency (NITDA)",
+   "role": "host",
+   "src": "von",
+   "quote": "Team INFRAMAPPORE Wins 2024 Digital Nigeria Innovation Challenge"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2024",
+   "year": 2024,
+   "state": "FCT",
+   "city": "Abuja",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Showcasing Digital Solutions for Nigeria's Infrastructure Challenges",
+   "src": "von",
+   "quote": "The 2024 Digital Nigeria Innovation Challenge Competition concluded in Abuja, the nation's capital.",
+   "entries": [
+    {
+     "src": "von",
+     "quote": "Team INFRAMAPPORE Wins 2024 Digital Nigeria Innovation Challenge",
+     "team": "INFRAMAPPORE",
+     "domains": [
+      "Infrastructure"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "von",
+        "positivenaija"
+       ],
+       "quote": "Team INFRAMAPPORE has emerged overall winner",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "von",
+         "positivenaija"
+        ],
+        "quote": "Each regional winner was awarded ₦1 million, while Team INFRAMAPPORE claimed the grand prize of ₦5 million."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "names of the five other regional winners (N1 million each)",
+  "what INFRAMAPPORE's solution does",
+  "exact count of entrants (sources say over 1,500)",
+  "date of the final",
+  "later editions"
+ ]
+}

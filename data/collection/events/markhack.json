@@ -1,0 +1,263 @@
+{
+ "id": "markhack",
+ "hackathon": {
+  "name": "MarkHack",
+  "aliases": [
+   "MarkHack 4.0",
+   "Marketing Hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": null,
+  "event_type": "ideathon",
+  "event_type_note": "pitch contest: sources describe pitches or presented solutions, no build round; kept on the owner's call"
+ },
+ "sources": {
+  "leadership": {
+   "url": "https://leadership.ng/blue-sands-stem-lab-others-take-top-prizes-at-markhack-4-0",
+   "authority": "independent",
+   "title": "Leadership: Blue Sands STEM Lab, others take top prizes at MarkHack 4.0",
+   "checked": "2026-12-27"
+  },
+  "brandcom": {
+   "url": "https://brandcom.ng/2025/05/26/markhack-4-0-celebrates-martech-startups-introduces-the-nigeria-martech-awards/",
+   "authority": "independent",
+   "title": "Brand Communicator: MarkHack 4.0 celebrates martech startups, introduces the Nigeria MarTech Awards",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Eko Innovation Centre",
+   "role": "host",
+   "src": "brandcom",
+   "quote": "organized by the Eko Innovation Centre (EIC) in partnership with the GDM Group and Brand Communicator"
+  },
+  {
+   "name": "GDM Group",
+   "role": "partner",
+   "src": "brandcom",
+   "quote": "organized by the Eko Innovation Centre (EIC) in partnership with the GDM Group and Brand Communicator"
+  },
+  {
+   "name": "Brand Communicator",
+   "role": "partner",
+   "src": "brandcom",
+   "quote": "organized by the Eko Innovation Centre (EIC) in partnership with the GDM Group and Brand Communicator"
+  }
+ ],
+ "editions": [
+  {
+   "label": "4.0",
+   "year": 2025,
+   "state": "Lagos",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Experience Ignited: Fueling the Consumer Journey",
+   "participant_count": 150,
+   "src": "brandcom",
+   "quote": "we used to do it individually, 150 startups this year.",
+   "entries": [
+    {
+     "src": "brandcom",
+     "quote": "Team Blue Sands Stem Lab won the overall prize for the first position with a 2-million-naira cash prize",
+     "team": "Blue Sands Stem Lab",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "leadership",
+        "brandcom"
+       ],
+       "quote": "Team Blue Sands Stem Lab won the overall prize for the first position with a 2-million-naira cash prize",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "leadership",
+         "brandcom"
+        ],
+        "quote": "taking home N2 million cash prize."
+       }
+      }
+     ]
+    },
+    {
+     "src": "brandcom",
+     "quote": "Team Next Vibe got the 1st runner up position with 1.5million naira prize",
+     "team": "Next Vibe",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "leadership",
+        "brandcom"
+       ],
+       "quote": "Team Next Vibe got the 1st runner up position with 1.5million naira prize",
+       "prize": {
+        "kind": "cash",
+        "amount": 1500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "leadership",
+         "brandcom"
+        ],
+        "quote": "Next Vibe secured first runner-up slot with N1.5 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "brandcom",
+     "quote": "Team Jarvis was 2nd runner up and went home with one million naira",
+     "team": "Jarvis",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "leadership",
+        "brandcom"
+       ],
+       "quote": "Team Jarvis was 2nd runner up and went home with one million naira",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "leadership",
+         "brandcom"
+        ],
+        "quote": "Jarvis claimed second runner-up, receiving N1 million."
+       }
+      }
+     ]
+    },
+    {
+     "src": "brandcom",
+     "quote": "Seven top teams delivered impressive pitch presentations, including Team Storipod, Team Next Vibe,",
+     "team": "Storipod",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "brandcom"
+       ],
+       "quote": "Seven top teams delivered impressive pitch presentations, including Team Storipod, Team Next Vibe,"
+      }
+     ]
+    },
+    {
+     "src": "brandcom",
+     "quote": "Team Jarvis, Team Allies, Team 360Kart, Team First Response AI, and Team JUMPQ.",
+     "team": "Allies",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "brandcom"
+       ],
+       "quote": "Team Jarvis, Team Allies, Team 360Kart, Team First Response AI, and Team JUMPQ."
+      }
+     ]
+    },
+    {
+     "src": "brandcom",
+     "quote": "Team Jarvis, Team Allies, Team 360Kart, Team First Response AI, and Team JUMPQ.",
+     "team": "360Kart",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "brandcom"
+       ],
+       "quote": "Team Jarvis, Team Allies, Team 360Kart, Team First Response AI, and Team JUMPQ."
+      }
+     ]
+    },
+    {
+     "src": "brandcom",
+     "quote": "Team Jarvis, Team Allies, Team 360Kart, Team First Response AI, and Team JUMPQ.",
+     "team": "First Response AI",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "brandcom"
+       ],
+       "quote": "Team Jarvis, Team Allies, Team 360Kart, Team First Response AI, and Team JUMPQ."
+      }
+     ]
+    },
+    {
+     "src": "brandcom",
+     "quote": "Team Jarvis, Team Allies, Team 360Kart, Team First Response AI, and Team JUMPQ.",
+     "team": "JUMPQ",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "brandcom"
+       ],
+       "quote": "Team Jarvis, Team Allies, Team 360Kart, Team First Response AI, and Team JUMPQ."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "4.0",
+   "field": "winner_name",
+   "note": "Leadership spells the winner Blue Brands Stem Lab once; Brand Communicator and Leadership's own headline say Blue Sands.",
+   "claims": [
+    {
+     "value": "Blue Sands Stem Lab",
+     "src": "brandcom",
+     "quote": "Team Blue Sands Stem Lab won the overall prize for the first position"
+    },
+    {
+     "value": "Blue Brands Stem Lab",
+     "src": "leadership",
+     "quote": "Blue Brands Stem Lab emerged as the overall winner, taking home N2 million cash prize."
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "editions 1.0 to 3.0 and their years",
+  "event date and venue",
+  "what each team built or pitched",
+  "value of the laptops given to the other finalists"
+ ]
+}

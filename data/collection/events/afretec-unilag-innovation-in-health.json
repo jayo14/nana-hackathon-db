@@ -1,0 +1,340 @@
+{
+ "id": "afretec-unilag-innovation-in-health",
+ "hackathon": {
+  "name": "AFRETEC-UNILAG Innovation-in-Health Challenge",
+  "aliases": [
+   "Innovation-in-Health Challenge"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2025,
+  "event_type": "ideathon",
+  "event_type_note": "pitch contest: sources describe pitches or presented solutions, no build round; kept on the owner's call"
+ },
+ "sources": {
+  "unilag": {
+   "url": "https://unilag.edu.ng/team-pharmacode-clinches-first-place-at-the-afretec-unilag-innovation-in-health-challenge-2025",
+   "authority": "official",
+   "title": "UNILAG: Team Pharmacode clinches first place at the AFRETEC-UNILAG Innovation-in-Health Challenge 2025",
+   "checked": "2026-12-27"
+  },
+  "unilag_finale": {
+   "url": "https://unilag.edu.ng/?p=57152",
+   "authority": "official",
+   "title": "UNILAG: Grand Finale of Innovation-in-Health Challenge Holds June 25",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "University of Lagos",
+   "role": "host",
+   "src": "unilag",
+   "quote": "Team Pharmacode Clinches First Place at the AFRETEC-UNILAG Innovation-in-Health Challenge 2025"
+  },
+  {
+   "name": "AFRETEC",
+   "role": "sponsor",
+   "src": "unilag",
+   "quote": "Team Pharmacode Clinches First Place at the AFRETEC-UNILAG Innovation-in-Health Challenge 2025"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "start_date": "2025-06-25",
+   "end_date": "2025-06-25",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "The Old Great Hall, College of Medicine (CMUL), Idi-Araba",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "submission_count": 102,
+   "src": "unilag",
+   "quote": "attracted one hundred and two (102) applications",
+   "entries": [
+    {
+     "src": "unilag",
+     "quote": "Nutritec Ai is an at-home saliva-based MammaGlobin test strip and web app",
+     "team": "Pharmacode",
+     "project": "Nutritec Ai",
+     "summary": "At-home saliva test strip and web app for breast cancer risk",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "unilag"
+       ],
+       "quote": "Team Pharmacode Clinches First Place at the AFRETEC-UNILAG Innovation-in-Health Challenge 2025",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "unilag"
+        ],
+        "quote": "smiling home with a whooping sum of two million naira (N2,000,000)"
+       }
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "a wearable Micro-Needle Patch powered by AI for early disease detection and monitoring in Africa",
+     "team": "MedPatch",
+     "summary": "AI wearable micro-needle patch for early disease detection",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "unilag"
+       ],
+       "quote": "Team MedPatch (Thomas Adewunmi University, Kwara) emerged second, carting home 1.5 million naira (N1, 500,000)",
+       "prize": {
+        "kind": "cash",
+        "amount": 1500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "unilag"
+        ],
+        "quote": "Team MedPatch (Thomas Adewunmi University, Kwara) emerged second, carting home 1.5 million naira (N1, 500,000)"
+       }
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "its AI-powered Smart Triage and real-time referral web application, “EmergiBridge”",
+     "team": "EmergiBridge",
+     "project": "EmergiBridge",
+     "summary": "AI triage and hospital referral web app",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "unilag"
+       ],
+       "quote": "Team EmergiBridge (UNILAG) took third (3rd) place, taking home one million naira (N1, 000, 000)",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "unilag"
+        ],
+        "quote": "Team EmergiBridge (UNILAG) took third (3rd) place, taking home one million naira (N1, 000, 000)"
+       }
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Other participating teams presented impressive projects, including: AidCare (UNILAG), AutoDetect (LAUTECH), AutoMed (LAUTECH)",
+     "team": "AidCare",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "Other participating teams presented impressive projects, including: AidCare (UNILAG), AutoDetect (LAUTECH), AutoMed (LAUTECH)"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Other participating teams presented impressive projects, including: AidCare (UNILAG), AutoDetect (LAUTECH), AutoMed (LAUTECH)",
+     "team": "AutoDetect",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "Other participating teams presented impressive projects, including: AidCare (UNILAG), AutoDetect (LAUTECH), AutoMed (LAUTECH)"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Other participating teams presented impressive projects, including: AidCare (UNILAG), AutoDetect (LAUTECH), AutoMed (LAUTECH)",
+     "team": "AutoMed",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "Other participating teams presented impressive projects, including: AidCare (UNILAG), AutoDetect (LAUTECH), AutoMed (LAUTECH)"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)",
+     "team": "Imago AI",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)",
+     "team": "Mindful Discipline",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)",
+     "team": "PayG",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)",
+     "team": "Pulse+",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)",
+     "team": "RuralPhysio",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)",
+     "team": "ScriptSafe",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "Imago AI (UNIBEN), Mindful Discipline (UNIJOS), PayG (McPherson University), Pulse+ (University of Ibadan), RuralPhysio (UNIMED), ScriptSafe (UNILAG)"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "SmartCare (FUPRE) and VivaMoms (UNILAG).",
+     "team": "SmartCare",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "SmartCare (FUPRE) and VivaMoms (UNILAG)."
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "SmartCare (FUPRE) and VivaMoms (UNILAG).",
+     "team": "VivaMoms",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "unilag"
+       ],
+       "quote": "SmartCare (FUPRE) and VivaMoms (UNILAG)."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "whether teams built working prototypes or only presented",
+  "later editions"
+ ]
+}

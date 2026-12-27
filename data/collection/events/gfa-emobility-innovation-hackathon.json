@@ -1,0 +1,142 @@
+{
+ "id": "gfa-emobility-innovation-hackathon",
+ "hackathon": {
+  "name": "e-Mobility Innovation Hackathon",
+  "aliases": [
+   "GFA x Microsoft e-Mobility Innovation Hackathon",
+   "Electric Mobility Innovation Hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2024,
+  "event_type": "ideathon",
+  "event_type_note": "pitch contest: sources describe pitches or presented solutions, no build round; kept on the owner's call"
+ },
+ "sources": {
+  "nairametrics": {
+   "url": "https://nairametrics.com/2024/06/04/sterling-bank-drives-e-mobility-innovation-with-gfa-technologies-microsoft-industry-leaders/",
+   "authority": "independent",
+   "title": "Nairametrics: Sterling Bank drives e-mobility innovation with GFA Technologies, Microsoft, industry leaders",
+   "checked": "2026-12-27"
+  },
+  "businessday": {
+   "url": "https://businessday.ng/?p=852703",
+   "authority": "independent",
+   "title": "BusinessDay: e-Mobility Innovation Hackathon winners",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "GFA Technologies (GetFundedAfrica)",
+   "role": "host",
+   "src": "nairametrics",
+   "quote": "Organized by GFA Technologies (GetFundedAfrica) in collaboration with Microsoft"
+  },
+  {
+   "name": "Microsoft",
+   "role": "co_host",
+   "src": "nairametrics",
+   "quote": "Organized by GFA Technologies (GetFundedAfrica) in collaboration with Microsoft"
+  },
+  {
+   "name": "Sterling Bank",
+   "role": "sponsor",
+   "src": "nairametrics",
+   "quote": "generously supported by Sterling Bank and Oando Clean Energy Ltd"
+  },
+  {
+   "name": "Oando Clean Energy",
+   "role": "sponsor",
+   "src": "nairametrics",
+   "quote": "generously supported by Sterling Bank and Oando Clean Energy Ltd"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2024",
+   "year": 2024,
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Accelerating Nigerian Talent, Building out Nigeria's e-Mobility Ecosystem",
+   "src": "nairametrics",
+   "quote": "Oando Clean Energy to host the final pitch of the e-Mobility Innovation Hackathon.",
+   "entries": [
+    {
+     "src": "nairametrics",
+     "quote": "awarded Trekk Scooters the top prize of N3 million, with Helgg securing second place",
+     "team": "Trekk Scooters",
+     "domains": [
+      "Mobility"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "nairametrics",
+        "businessday"
+       ],
+       "quote": "awarded Trekk Scooters the top prize of N3 million, with Helgg securing second place",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "nairametrics",
+         "businessday"
+        ],
+        "quote": "awarded Trekk Scooters the top prize of N3 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "nairametrics",
+     "quote": "awarded Trekk Scooters the top prize of N3 million, with Helgg securing second place",
+     "team": "Helgg",
+     "domains": [
+      "Mobility"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "nairametrics",
+        "businessday"
+       ],
+       "quote": "with Helgg securing second place"
+      }
+     ]
+    },
+    {
+     "src": "nairametrics",
+     "quote": "Celloop coming in third.",
+     "team": "Celloop",
+     "domains": [
+      "Mobility"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "nairametrics",
+        "businessday"
+       ],
+       "quote": "Celloop coming in third."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "date and city of the final pitch",
+  "what each startup built",
+  "prizes for second and third",
+  "later editions"
+ ]
+}
