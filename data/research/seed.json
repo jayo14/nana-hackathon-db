@@ -69,37 +69,6 @@
    ]
   },
   {
-   "series": "3MTT Hackathon",
-   "year": 2025,
-   "state": "Lagos",
-   "city": "Lagos",
-   "source": "https://techcabal.com/2025/12/10/nevo-wins-3mtt-south-west-innovation-hackathon",
-   "authority": "independent",
-   "results": [
-    {
-     "name": "NEVO",
-     "type": "overall",
-     "rank": 1,
-     "amount": 500000,
-     "currency": "NGN"
-    },
-    {
-     "name": "Microbiz",
-     "type": "overall",
-     "rank": 2,
-     "amount": 300000,
-     "currency": "NGN"
-    },
-    {
-     "name": "Fincoach",
-     "type": "overall",
-     "rank": 3,
-     "amount": 200000,
-     "currency": "NGN"
-    }
-   ]
-  },
-  {
    "series": "DSN Hackathon",
    "number": "3.0",
    "year": 2026,

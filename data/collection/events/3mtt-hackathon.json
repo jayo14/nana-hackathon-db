@@ -1,0 +1,216 @@
+{
+ "id": "3mtt-hackathon",
+ "hackathon": {
+  "name": "3MTT Hackathon",
+  "aliases": [
+   "3MTT Regional Hackathon",
+   "3MTT South-West Innovation Hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2025
+ },
+ "sources": {
+  "t_techcabal": {
+   "url": "https://techcabal.com/2025/12/10/nevo-wins-3mtt-south-west-innovation-hackathon/",
+   "authority": "independent",
+   "title": "TechCabal: AI learning platform wins 3MTT South-West innovation hackathon",
+   "checked": "2026-12-27"
+  },
+  "t_businesspost": {
+   "url": "https://businesspost.ng/technology/lagos-team-nevo-wins-3mtt-southwest-regional-hackathon/",
+   "authority": "independent",
+   "title": "Business Post: Lagos team Nevo wins 3MTT South-West regional hackathon",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Federal Ministry of Communications, Innovation and Digital Economy",
+   "role": "host",
+   "src": "t_techcabal",
+   "quote": "an initiative of the Federal Ministry of Communication, Innovation and Digital Economy"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025 South-West",
+   "year": 2025,
+   "start_date": "2025-12-09",
+   "end_date": "2025-12-09",
+   "state": "Lagos",
+   "city": "Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "t_businesspost",
+   "quote": "on Tuesday, December 9, 2025",
+   "entries": [
+    {
+     "src": "t_techcabal",
+     "quote": "The Lagos team behind NEVO, an AI-powered personalised learning platform for neurodivergent children",
+     "team": "Team Nevo",
+     "project": "NEVO",
+     "summary": "AI personalised learning for neurodivergent children",
+     "domains": [
+      "Edtech",
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "t_techcabal",
+        "t_businesspost"
+       ],
+       "quote": "Winning the hackaton was Team Nevo",
+       "prize": {
+        "kind": "cash",
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t_techcabal",
+         "t_businesspost"
+        ],
+        "quote": "got the top nod, with N500,000 in prize money."
+       }
+      }
+     ]
+    },
+    {
+     "src": "t_techcabal",
+     "quote": "The Microbiz team from Oyo State emerged first runner-up",
+     "team": "Team Oyo",
+     "project": "Microbiz",
+     "summary": "AI business tool",
+     "domains": [
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "t_techcabal",
+        "t_businesspost"
+       ],
+       "quote": "Team Oyo represented by Microbiz, an AI business tool solution, came in second place winning N300,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 300000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t_techcabal",
+         "t_businesspost"
+        ],
+        "quote": "came in second place winning N300,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "t_businesspost",
+     "quote": "Team Ondo’s Fincoach, a tool that guides individuals and businesses",
+     "team": "Team Ondo",
+     "project": "Fincoach",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "t_techcabal",
+        "t_businesspost"
+       ],
+       "quote": "came third with N200,000 in prize money.",
+       "prize": {
+        "kind": "cash",
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t_techcabal",
+         "t_businesspost"
+        ],
+        "quote": "came third with N200,000 in prize money."
+       }
+      }
+     ]
+    },
+    {
+     "src": "t_techcabal",
+     "quote": "state-level contests across Lagos, Ogun, Oyo, Ondo, Osun and Ekiti",
+     "team": "Team Ekiti",
+     "project": "MindBuddy",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "t_techcabal"
+       ],
+       "quote": "state-level contests across Lagos, Ogun, Oyo, Ondo, Osun and Ekiti"
+      }
+     ]
+    },
+    {
+     "src": "t_techcabal",
+     "quote": "state-level contests across Lagos, Ogun, Oyo, Ondo, Osun and Ekiti",
+     "team": "Team Ogun",
+     "project": "Ecocycle",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "t_techcabal"
+       ],
+       "quote": "state-level contests across Lagos, Ogun, Oyo, Ondo, Osun and Ekiti"
+      }
+     ]
+    },
+    {
+     "src": "t_techcabal",
+     "quote": "state-level contests across Lagos, Ogun, Oyo, Ondo, Osun and Ekiti",
+     "team": "Team Osun",
+     "project": "InventoryPro",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "t_techcabal"
+       ],
+       "quote": "state-level contests across Lagos, Ogun, Oyo, Ondo, Osun and Ekiti"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2025 South-West",
+   "field": "Osun project",
+   "note": "Business Post names the Osun team The Frontiers; TechCabal names its project InventoryPro",
+   "claims": [
+    {
+     "value": "InventoryPro",
+     "src": "t_techcabal",
+     "quote": "InventoryPro (Osun State)"
+    },
+    {
+     "value": "The Frontiers",
+     "src": "t_businesspost",
+     "quote": "Others include The Frontiers (Team Osun)"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "venue in Lagos",
+  "other regional finals of the third cohort (North-Central, South-South and so on)",
+  "whether earlier cohorts held regional hackathons",
+  "judges and team members"
+ ]
+}
