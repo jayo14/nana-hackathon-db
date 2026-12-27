@@ -1,0 +1,269 @@
+{
+ "id": "afex-code-cash-crop",
+ "hackathon": {
+  "name": "AFEX Code Cash Crop",
+  "aliases": [
+   "Code Cash Crop",
+   "AFEX Ag-Hackathon"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2018
+ },
+ "sources": {
+  "c3_businessday": {
+   "url": "https://businessday.ng/agriculture/article/maaji-noma-emerges-afexs-2022-ag-hackathon-winner/",
+   "authority": "independent",
+   "title": "BusinessDay: Maaji Noma emerges AFEX's 2022 ag-hackathon winner",
+   "checked": "2026-12-27"
+  },
+  "c3_techpoint": {
+   "url": "https://techpoint.africa/coverage/code-cash-crop-3-0-highlights-the-importance-of-technology-and-finance-in-agriculture/",
+   "authority": "independent",
+   "title": "Techpoint: Code Cash Crop 3.0 highlights technology and finance in agriculture",
+   "checked": "2026-12-27"
+  },
+  "c4_techeconomy": {
+   "url": "https://techeconomy.ng/farm-central-intelligence-wins-afex-code-cash-crop-4-0-ag-hackathon/",
+   "authority": "independent",
+   "title": "Techeconomy: Farm Central Intelligence wins AFEX Code Cash Crop 4.0",
+   "checked": "2026-12-27"
+  },
+  "c4_condia": {
+   "url": "https://thecondia.com/farm-central-intelligence-emerges-winner-afex-code-cash-crop-4-0-ag-hackathon/",
+   "authority": "independent",
+   "title": "Condia: Farm Central Intelligence emerges winner at Code Cash Crop 4.0",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "AFEX",
+   "role": "host",
+   "src": "c3_techpoint",
+   "quote": "the third edition of the Code Cash Crop event, organized by AFEX"
+  }
+ ],
+ "editions": [
+  {
+   "label": "3.0",
+   "year": 2022,
+   "start_date": "2022-07-30",
+   "end_date": "2022-07-30",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Lagos Oriental Hotel",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "c3_techpoint",
+   "quote": "Saturday, July 30, 2022",
+   "entries": [
+    {
+     "src": "c3_businessday",
+     "quote": "Maaji Noma has emerged as the winner of the AFEX ag-hackathon",
+     "team": "Maaji Noma",
+     "project": "Maaji Noma",
+     "summary": "Financial services for farmers in rural communities",
+     "domains": [
+      "Agritech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "c3_businessday"
+       ],
+       "quote": "Maaji Noma has emerged as the winner of the AFEX ag-hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "c3_businessday",
+         "c3_techpoint"
+        ],
+        "quote": "1st place: […], ₦2.5 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "c3_businessday",
+     "quote": "founder of PalmFarms, who \"won N1.5million\"",
+     "team": "PalmFarms",
+     "project": "PalmFarms",
+     "summary": "Connects farmers of fresh produce with the market",
+     "domains": [
+      "Agritech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "c3_businessday"
+       ],
+       "quote": "founder of PalmFarms, who \"won N1.5million\"",
+       "prize": {
+        "kind": "cash",
+        "amount": 1500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "c3_businessday",
+         "c3_techpoint"
+        ],
+        "quote": "2nd place: […], ₦1.5 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "c3_businessday",
+     "quote": "founder of Credence, who \"won N1 million.\"",
+     "team": "Credence",
+     "project": "Credence",
+     "summary": "Marketplace for SME grain and commodity traders",
+     "domains": [
+      "Agritech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "c3_businessday"
+       ],
+       "quote": "founder of Credence, who \"won N1 million.\"",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "c3_businessday",
+         "c3_techpoint"
+        ],
+        "quote": "3rd place: […], ₦1 million"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4.0",
+   "year": 2023,
+   "state": "Lagos",
+   "city": "Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Scaling Market-led Solutions",
+   "src": "c4_techeconomy",
+   "quote": "The grand finale, which was held in Lagos, Nigeria, over the weekend",
+   "entries": [
+    {
+     "src": "c4_techeconomy",
+     "quote": "seeks to develop an extensive database of agricultural information",
+     "team": "Farm Central Intelligence",
+     "project": "Farm Central Intelligence",
+     "summary": "Agricultural information by app, WhatsApp chatbot or USSD",
+     "domains": [
+      "Agritech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "c4_techeconomy",
+        "c4_condia"
+       ],
+       "quote": "emerged as the overall winner, receiving the $10,000 grand prize",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "c4_techeconomy",
+         "c4_condia"
+        ],
+        "quote": "receiving the $10,000 grand prize"
+       }
+      }
+     ]
+    },
+    {
+     "src": "c4_techeconomy",
+     "quote": "Kenyan MCHE and Silo Africa, who received $5,000 and $3,000, respectively.",
+     "team": "MCHE",
+     "domains": [
+      "Agritech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "c4_techeconomy",
+        "c4_condia"
+       ],
+       "quote": "Kenyan MCHE and Silo Africa, who received $5,000 and $3,000, respectively.",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "c4_techeconomy",
+         "c4_condia"
+        ],
+        "quote": "Kenyan MCHE and Silo Africa, who received $5,000 and $3,000, respectively."
+       }
+      }
+     ]
+    },
+    {
+     "src": "c4_techeconomy",
+     "quote": "Kenyan MCHE and Silo Africa, who received $5,000 and $3,000, respectively.",
+     "team": "Silo Africa",
+     "domains": [
+      "Agritech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "c4_techeconomy",
+        "c4_condia"
+       ],
+       "quote": "Kenyan MCHE and Silo Africa, who received $5,000 and $3,000, respectively.",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "c4_techeconomy",
+         "c4_condia"
+        ],
+        "quote": "Kenyan MCHE and Silo Africa, who received $5,000 and $3,000, respectively."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "1.0 and 2.0 (series began in 2018 per BusinessDay; no results found yet)",
+  "3.0 team names rest on BusinessDay alone; Techpoint names the founders and prizes",
+  "4.0 exact dates (articles of Aug 14 and 16, 2023), venue",
+  "whether a 5.0 ran in 2024 or later",
+  "judges"
+ ]
+}
