@@ -1,0 +1,146 @@
+{
+ "id": "mtn-momo-hackathon",
+ "hackathon": {
+  "name": "MTN MoMo Hackathon",
+  "aliases": [
+   "MoMo Hackathon",
+   "MTN MoMo Hackathon Nigeria"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2023
+ },
+ "sources": {
+  "m_businessday": {
+   "url": "https://businessday.ng/news/article/oluwapelumi-yusuf-emerges-winner-of-the-2023-momo-hackathon/",
+   "authority": "independent",
+   "title": "BusinessDay: winner of the 2023 MoMo Hackathon",
+   "checked": "2026-12-27"
+  },
+  "m_leadership": {
+   "url": "https://leadership.ng/winners-emerge-at-2023-mtn-momo-hackathon",
+   "authority": "independent",
+   "title": "Leadership: Winners emerge at 2023 MTN MoMo Hackathon",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "MTN MoMo",
+   "role": "host",
+   "src": "m_businessday",
+   "quote": "the first edition of the MTN MoMo Hackathon in Nigeria."
+  }
+ ],
+ "editions": [
+  {
+   "label": "2023 Nigeria",
+   "year": 2023,
+   "state": "Lagos",
+   "city": "Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "m_businessday",
+   "quote": "over the weekend in Lagos during the finals of the Nigeria end of the hackathon",
+   "entries": [
+    {
+     "src": "m_businessday",
+     "quote": "winning the grand prize of USD 5,000 for inventing Rova Pay.",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "m_businessday",
+        "m_leadership"
+       ],
+       "quote": "won the grand prize of $5,000 for inventing Rova Pay",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "m_businessday",
+         "m_leadership"
+        ],
+        "quote": "won the grand prize of $5,000 for inventing Rova Pay"
+       }
+      }
+     ],
+     "project": "Rova Pay",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "m_businessday",
+     "quote": "MoMo Cash, developed by […] and […] won second place with a cash prize of USD 3,000.",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "m_businessday",
+        "m_leadership"
+       ],
+       "quote": "to develop MoMo Cash, came in second place with a cash prize of $3,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "m_businessday",
+         "m_leadership"
+        ],
+        "quote": "MoMo Cash, developed by […] and […] won second place with a cash prize of USD 3,000."
+       }
+      }
+     ],
+     "project": "MoMo Cash",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "m_businessday",
+     "quote": "solution, Clique Plus Pay, won third place with a cash prize of USD 2,000.",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "m_businessday",
+        "m_leadership"
+       ],
+       "quote": "Clique Plus Pay, won third place with a cash prize of $2,000.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "m_businessday",
+         "m_leadership"
+        ],
+        "quote": "solution, Clique Plus Pay, won third place with a cash prize of USD 2,000."
+       }
+      }
+     ],
+     "project": "Clique Plus Pay",
+     "domains": [
+      "Fintech"
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "exact finale date (articles of Nov 3 and Dec 7, 2023)",
+  "the other 9 of the Nigerian top 12, who went on to the Pan-African final",
+  "Pan-African final results",
+  "whether a Nigerian edition ran after 2023 (MoMo PSB ran a separate hackathon)",
+  "winners are individuals; their names are kept out of this public file"
+ ]
+}
