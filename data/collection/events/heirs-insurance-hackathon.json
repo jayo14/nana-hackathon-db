@@ -1,0 +1,158 @@
+{
+ "id": "heirs-insurance-hackathon",
+ "hackathon": {
+  "name": "Heirs Insurance Hackathon",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026,
+  "event_type": "ideathon",
+  "event_type_note": "pitch contest: sources describe pitches or written proposals, no build round; kept on the owner's call"
+ },
+ "sources": {
+  "techeconomy": {
+   "url": "https://techeconomy.ng/unizik-students-clinch-5-million-top-prize-at-heirs-insurance-hackathon-competition",
+   "authority": "independent",
+   "title": "Techeconomy: UNIZIK Students Clinch ₦5 Million Top Prize at Heirs Insurance Hackathon Competition",
+   "checked": "2026-12-27"
+  },
+  "newtelegraph": {
+   "url": "https://newtelegraphng.com/?p=1261547",
+   "authority": "independent",
+   "title": "New Telegraph: UNIZIK Students Clinch N5m Top Prize At Heirs Insurance Hackaton Competition",
+   "checked": "2026-12-27"
+  },
+  "legit": {
+   "url": "https://www.legit.ng/education/1712048-lasu-engineering-students-shine-heirs-insurance-hackathon/",
+   "authority": "independent",
+   "title": "Legit.ng: LASU Students Shine at Competitive Heirs Insurance Hackathon",
+   "checked": "2026-12-27"
+  },
+  "opportunitydesk": {
+   "url": "https://opportunitydesk.org/2026/01/21/heirs-insurance-hackathon-2026/",
+   "authority": "independent",
+   "title": "Opportunity Desk: Heirs Insurance Hackathon 2026 call",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Heirs Insurance Group",
+   "role": "host",
+   "src": "techeconomy",
+   "quote": "UNIZIK Students Clinch ₦5 Million Top Prize at Heirs Insurance Hackathon Competition"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "start_date": null,
+   "end_date": null,
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Heirs Towers",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "The Future of Insurance: Streamlining Insurance with AI",
+   "participant_count": null,
+   "submission_count": null,
+   "src": "opportunitydesk",
+   "quote": "Download the proposal template to present your ideas",
+   "entries": [
+    {
+     "src": "techeconomy",
+     "quote": "Team Omnivoice from Nnamdi Azikiwe University emerged as the overall winner",
+     "team": "Omnivoice",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "techeconomy",
+        "newtelegraph"
+       ],
+       "quote": "Team Omnivoice from Nnamdi Azikiwe University emerged as the overall winner",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techeconomy"
+        ],
+        "quote": "taking home the grand prize of ₦5 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "techeconomy",
+     "quote": "Team Alafia from Ahmadu Bello University Zaria secured second place with a ₦3 million prize",
+     "team": "Alafia",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "techeconomy",
+        "newtelegraph"
+       ],
+       "quote": "Team Alafia from Ahmadu Bello University Zaria secured second place with a ₦3 million prize",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techeconomy",
+         "newtelegraph"
+        ],
+        "quote": "Team Alafia from Ahmadu Bello University Zaria secured second place with a ₦3 million prize"
+       }
+      }
+     ]
+    },
+    {
+     "src": "legit",
+     "quote": "The students developed StruLink AI, a vehicle damage assessment platform",
+     "team": "Von Mises",
+     "project": "StruLink AI",
+     "summary": "AI vehicle damage assessment to speed up insurance claims",
+     "domains": [
+      "Insurance",
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "techeconomy",
+        "newtelegraph",
+        "legit"
+       ],
+       "quote": "Team Von Mises from Lagos State University came third and received ₦1 million",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techeconomy",
+         "newtelegraph"
+        ],
+        "quote": "Team Von Mises from Lagos State University came third and received ₦1 million"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "finale date",
+  "whether Redtech is a co-host or implementer",
+  "what Omnivoice and Alafia built"
+ ]
+}

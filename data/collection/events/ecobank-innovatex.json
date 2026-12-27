@@ -1,0 +1,412 @@
+{
+ "id": "ecobank-innovatex",
+ "hackathon": {
+  "name": "Ecobank InnovateX",
+  "aliases": [
+   "Ecobank InnovateX Hackathon",
+   "InnovateX Competition"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2025,
+  "event_type": "ideathon",
+  "event_type_note": "pitch contest: sources describe pitches or written proposals, no build round; kept on the owner's call"
+ },
+ "sources": {
+  "businesspost": {
+   "url": "https://businesspost.ng/banking/team-vhorde-wins-2026-ecobank-innovatex-hackathon/",
+   "authority": "independent",
+   "title": "Business Post: Team Vhorde Wins 2026 Ecobank InnovateX Hackathon",
+   "checked": "2026-12-27"
+  },
+  "msme": {
+   "url": "https://msmeafricaonline.com/?p=77766",
+   "authority": "independent",
+   "title": "MSME Africa: Ecobank awards ₦22m to student innovators at InnovateX Hackathon",
+   "checked": "2026-12-27"
+  },
+  "leadership": {
+   "url": "https://leadership.ng/?p=746335",
+   "authority": "independent",
+   "title": "Leadership: Innovation, Digital Transformation Key To Expanding Access To Finance",
+   "checked": "2026-12-27"
+  },
+  "thisday": {
+   "url": "https://www.thisdaylive.com/2025/08/13/ecobank-rewards-six-young-innovators-with-n20m-in-competition",
+   "authority": "independent",
+   "title": "ThisDay: Ecobank Rewards Six Young Innovators with N20m in Competition",
+   "checked": "2026-12-27"
+  },
+  "positivenaija": {
+   "url": "https://www.positivenaija.com/2025-ecobank-innovatex-competition-six-winners-emerge",
+   "authority": "independent",
+   "title": "PositiveNaija: 2025 Ecobank InnovateX Competition: Six Winners Emerge",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Ecobank Nigeria",
+   "role": "host",
+   "src": "businesspost",
+   "quote": "Team Vhorde Wins 2026 Ecobank InnovateX Hackathon"
+  },
+  {
+   "name": "Heave Ventures",
+   "role": "partner",
+   "src": "businesspost",
+   "quote": "powered by Blaze by Ecobank in partnership with Heave Ventures and Verve"
+  },
+  {
+   "name": "Verve",
+   "role": "partner",
+   "src": "businesspost",
+   "quote": "powered by Blaze by Ecobank in partnership with Heave Ventures and Verve"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "start_date": "2025-08-12",
+   "end_date": "2025-08-12",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Ecobank Pan African Centre",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": null,
+   "participant_count": null,
+   "submission_count": null,
+   "src": "thisday",
+   "quote": "clinched the top three spots in the Science, Technology, Engineering, and Mathematics (STEM) category",
+   "entries": [
+    {
+     "src": "thisday",
+     "quote": "[…] of Afrimetrics, Neighborly, and Feedipay clinched the top three spots",
+     "team": "Afrimetrics",
+     "results": [
+      {
+       "type": "category",
+       "rank": 1,
+       "src": [
+        "thisday",
+        "positivenaija"
+       ],
+       "quote": "[…] of Afrimetrics, Neighborly, and Feedipay clinched the top three spots",
+       "category": "STEM",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "thisday",
+         "positivenaija"
+        ],
+        "quote": "winning N3 million, N2 million, and N1 million respectively"
+       }
+      }
+     ]
+    },
+    {
+     "src": "thisday",
+     "quote": "[…] of Afrimetrics, Neighborly, and Feedipay clinched the top three spots",
+     "team": "Neighborly",
+     "results": [
+      {
+       "type": "category",
+       "rank": 2,
+       "src": [
+        "thisday",
+        "positivenaija"
+       ],
+       "quote": "[…] of Afrimetrics, Neighborly, and Feedipay clinched the top three spots",
+       "category": "STEM",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "thisday",
+         "positivenaija"
+        ],
+        "quote": "winning N3 million, N2 million, and N1 million respectively"
+       }
+      }
+     ]
+    },
+    {
+     "src": "thisday",
+     "quote": "[…] of Afrimetrics, Neighborly, and Feedipay clinched the top three spots",
+     "team": "Feedipay",
+     "results": [
+      {
+       "type": "category",
+       "rank": 3,
+       "src": [
+        "thisday",
+        "positivenaija"
+       ],
+       "quote": "[…] of Afrimetrics, Neighborly, and Feedipay clinched the top three spots",
+       "category": "STEM",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "thisday",
+         "positivenaija"
+        ],
+        "quote": "winning N3 million, N2 million, and N1 million respectively"
+       }
+      }
+     ]
+    },
+    {
+     "src": "thisday",
+     "quote": "In the Creative category, ISIO took home N3 million, Leadforge received N2 million, and Zulana was awarded N1 million.",
+     "team": "ISIO",
+     "results": [
+      {
+       "type": "category",
+       "rank": 1,
+       "src": [
+        "thisday",
+        "positivenaija"
+       ],
+       "quote": "In the Creative category, ISIO took home N3 million, Leadforge received N2 million, and Zulana was awarded N1 million.",
+       "category": "Creative",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "thisday",
+         "positivenaija"
+        ],
+        "quote": "In the Creative category, ISIO took home N3 million, Leadforge received N2 million, and Zulana was awarded N1 million."
+       }
+      }
+     ]
+    },
+    {
+     "src": "thisday",
+     "quote": "In the Creative category, ISIO took home N3 million, Leadforge received N2 million, and Zulana was awarded N1 million.",
+     "team": "Leadforge",
+     "results": [
+      {
+       "type": "category",
+       "rank": 2,
+       "src": [
+        "thisday",
+        "positivenaija"
+       ],
+       "quote": "In the Creative category, ISIO took home N3 million, Leadforge received N2 million, and Zulana was awarded N1 million.",
+       "category": "Creative",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "thisday",
+         "positivenaija"
+        ],
+        "quote": "In the Creative category, ISIO took home N3 million, Leadforge received N2 million, and Zulana was awarded N1 million."
+       }
+      }
+     ]
+    },
+    {
+     "src": "thisday",
+     "quote": "In the Creative category, ISIO took home N3 million, Leadforge received N2 million, and Zulana was awarded N1 million.",
+     "team": "Zulana",
+     "results": [
+      {
+       "type": "category",
+       "rank": 3,
+       "src": [
+        "thisday",
+        "positivenaija"
+       ],
+       "quote": "In the Creative category, ISIO took home N3 million, Leadforge received N2 million, and Zulana was awarded N1 million.",
+       "category": "Creative",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "thisday",
+         "positivenaija"
+        ],
+        "quote": "In the Creative category, ISIO took home N3 million, Leadforge received N2 million, and Zulana was awarded N1 million."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2026",
+   "year": 2026,
+   "start_date": "2026-10-30",
+   "end_date": "2026-10-30",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": null,
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Fintech, AI, sustainability, digital services, education and enterprise",
+   "participant_count": 672,
+   "submission_count": 168,
+   "src": "msme",
+   "quote": "168 teams comprising 672 students from 90 universities nationwide",
+   "entries": [
+    {
+     "src": "businesspost",
+     "quote": "Team Vhorde has emerged as the overall winner of the 2026 Ecobank InnovateX Hackathon",
+     "team": "Vhorde",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "businesspost",
+        "msme",
+        "leadership"
+       ],
+       "quote": "Team Vhorde emerged overall winner, receiving N5 million",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "msme",
+         "leadership"
+        ],
+        "quote": "Team Vhorde emerged as the overall winner of the competition, receiving ₦5 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "businesspost",
+     "quote": "E-Nation was the first runner-up and went home with N4 million",
+     "team": "E-Nation",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "businesspost",
+        "msme",
+        "leadership"
+       ],
+       "quote": "E-Nation was the first runner-up and went home with N4 million",
+       "prize": {
+        "kind": "cash",
+        "amount": 4000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "businesspost",
+         "leadership"
+        ],
+        "quote": "while E-Nation came first runner-up with N4 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "businesspost",
+     "quote": "Konvoy was the second runner-up and won N3.5 million.",
+     "team": "Konvoy",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "businesspost",
+        "msme",
+        "leadership"
+       ],
+       "quote": "Konvoy was the second runner-up and won N3.5 million.",
+       "prize": {
+        "kind": "cash",
+        "amount": 3500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "businesspost",
+         "msme"
+        ],
+        "quote": "Konvoy was the second runner-up and won N3.5 million."
+       }
+      }
+     ]
+    },
+    {
+     "src": "msme",
+     "quote": "Kredo and Aselabs finished as the third and fourth runners-up",
+     "team": "Kredo",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 4,
+       "src": [
+        "msme",
+        "leadership"
+       ],
+       "quote": "Kredo emerged third runner-up"
+      }
+     ]
+    },
+    {
+     "src": "msme",
+     "quote": "Kredo and Aselabs finished as the third and fourth runners-up",
+     "team": "Aselabs",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 5,
+       "src": [
+        "msme",
+        "leadership"
+       ],
+       "quote": "Aselabs took the fourth runner-up position"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2026",
+   "field": "Konvoy rank",
+   "note": "Leadership says Konvoy placed second; Business Post and MSME Africa call it second runner-up, behind E-Nation",
+   "claims": [
+    {
+     "value": "second runner-up (3rd)",
+     "src": "businesspost",
+     "quote": "Konvoy was the second runner-up and won N3.5 million."
+    },
+    {
+     "value": "second",
+     "src": "leadership",
+     "quote": "Konvoy placed second with N3.5 million"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "2025 finale date is inferred from International Youth Day (12 Aug)",
+  "what each venture built",
+  "prizes for Kredo and Aselabs"
+ ]
+}

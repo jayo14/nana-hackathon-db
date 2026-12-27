@@ -16,3 +16,4 @@ Load as unpublished candidates, then review and publish:
 `hackathon.event_type: "ideathon"` marks a contest whose sources describe pitches or presented
 solutions and no build round. These are kept on the owner's call; filter on the tag to leave them
 out of build-hackathon comparisons. The loader ignores the field.
+- Ecobank InnovateX and Heirs Insurance Hackathon are pitch or proposal contests, tagged `event_type: "ideathon"` on the owner's call (27 Dec 2026).
