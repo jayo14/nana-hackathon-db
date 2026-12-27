@@ -1,0 +1,357 @@
+{
+ "id": "payaza-hackathon",
+ "hackathon": {
+  "name": "Payaza Fintech Hackathon",
+  "aliases": [
+   "PayAza Hackathon",
+   "Payaza Hackathon"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2022
+ },
+ "sources": {
+  "p1_technext": {
+   "url": "https://technext24.com/news/payaza-4000-participants-fintech-hackathon/",
+   "authority": "independent",
+   "title": "Technext: PayAza awards over $4000 at its first fintech hackathon",
+   "checked": "2026-12-27"
+  },
+  "p1_positivenaija": {
+   "url": "https://www.positivenaija.com/?p=20956",
+   "authority": "independent",
+   "title": "PositiveNaija: Team Ballers wins inaugural PayAza Fintech Hackathon",
+   "checked": "2026-12-27"
+  },
+  "p2_techpoint": {
+   "url": "https://techpoint.africa/coverage/payaza-hackathon-2-0/",
+   "authority": "independent",
+   "title": "Techpoint: Payaza Hackathon 2.0",
+   "checked": "2026-12-27"
+  },
+  "p2_techcabal": {
+   "url": "https://techcabal.com/?p=124354",
+   "authority": "independent",
+   "title": "TechCabal: PayAza 2.0 winners",
+   "checked": "2026-12-27"
+  },
+  "p3_techpoint": {
+   "url": "https://techpoint.africa/coverage/winners-of-of-payza-fintech-hackathon-3-0/",
+   "authority": "independent",
+   "title": "Techpoint: winners of Payaza Fintech Hackathon 3.0",
+   "checked": "2026-12-27"
+  },
+  "p3_techinafrica": {
+   "url": "https://www.techinafrica.com/horizon-ai-wins-payaza-fintech-hackathon-3-0-with-ai-powered-lending-solution-for-msmes/",
+   "authority": "independent",
+   "title": "Tech In Africa: Horizon AI wins Payaza Fintech Hackathon 3.0",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Payaza",
+   "role": "host",
+   "src": "p1_positivenaija",
+   "quote": "the inaugural PayAza Fintech Hackathon"
+  }
+ ],
+ "editions": [
+  {
+   "label": "1.0",
+   "year": 2022,
+   "start_date": "2022-12-21",
+   "end_date": "2022-12-22",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "submission_count": 5,
+   "src": "p1_technext",
+   "quote": "a 2-day event that started on 21 Dec. and concluded on 22 Dec. 2022",
+   "entries": [
+    {
+     "src": "p1_technext",
+     "quote": "Team Ballers; who proposed a payment platform that could allow digital payment without internet service",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "p1_technext",
+        "p1_positivenaija"
+       ],
+       "quote": "Team Ballers has emerged overall winner of the inaugural PayAza Fintech Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "p1_technext",
+         "p1_positivenaija"
+        ],
+        "quote": "claimed first prize to win the grand prize of $2000"
+       }
+      }
+     ],
+     "team": "Team Ballers",
+     "summary": "Digital payments without internet service",
+     "domains": [
+      "Fintech"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2.0",
+   "year": 2023,
+   "start_date": "2023-11-22",
+   "end_date": "2023-11-23",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Wheatbaker Hotel",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "submission_count": 5,
+   "src": "p2_techpoint",
+   "quote": "held successfully over two days starting from November 22 to 23, 2023.",
+   "entries": [
+    {
+     "src": "p2_techpoint",
+     "quote": "Iya Finance received the grand prize of $5000.",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "p2_techpoint",
+        "p2_techcabal"
+       ],
+       "quote": "saw the emergence of Team Iya Finance as the winner.",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "p2_techpoint",
+         "p2_techcabal"
+        ],
+        "quote": "Iya Finance received the grand prize of $5000."
+       }
+      }
+     ],
+     "team": "Iya Finance",
+     "summary": "AI financial assistant for savings and financial literacy",
+     "domains": [
+      "Fintech",
+      "AI"
+     ]
+    },
+    {
+     "src": "p2_techpoint",
+     "quote": "Team Naya presented their privacy-focused AI tailored for financial institutions, aptly named Naya",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "p2_techpoint",
+        "p2_techcabal"
+       ],
+       "quote": "Team Naya secured $3000 as the first runner-up.",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "p2_techpoint",
+         "p2_techcabal"
+        ],
+        "quote": "First runner-up: Team NaYa ($3,000 prize)"
+       }
+      }
+     ],
+     "team": "Naya",
+     "project": "Naya",
+     "summary": "Privacy-focused AI for financial institutions",
+     "domains": [
+      "Fintech",
+      "AI"
+     ]
+    },
+    {
+     "src": "p2_techpoint",
+     "quote": "Team Enigma showcased Afriaid—a web app leveraging generative AI to assist businesses",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "p2_techpoint",
+        "p2_techcabal"
+       ],
+       "quote": "Team Enigma claimed the second runner-up position, receiving $1500.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1500,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "p2_techpoint",
+         "p2_techcabal"
+        ],
+        "quote": "Second runner-up: Team Enigma ($1,500 prize)"
+       }
+      }
+     ],
+     "team": "Enigma",
+     "project": "Afriaid",
+     "summary": "Generative AI web app for businesses",
+     "domains": [
+      "AI"
+     ]
+    },
+    {
+     "src": "p2_techpoint",
+     "quote": "Peerloom’s solution, called Creditcheq, for instance, demonstrated an innovative approach",
+     "team": "Peerloom",
+     "project": "Creditcheq",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "p2_techpoint",
+        "p2_techcabal"
+       ],
+       "quote": "Five outstanding teams—Peerloom, Payverdict, Naya, Iya Finance, and Enigma—emerged from an"
+      }
+     ]
+    },
+    {
+     "src": "p2_techpoint",
+     "quote": "Team Payverdict introduced Ada, a personal marketplace assistant designed to empower vendors",
+     "team": "Payverdict",
+     "project": "Ada",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "p2_techpoint",
+        "p2_techcabal"
+       ],
+       "quote": "Five outstanding teams—Peerloom, Payverdict, Naya, Iya Finance, and Enigma—emerged from an"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "3.0",
+   "year": 2024,
+   "start_date": "2024-11-20",
+   "end_date": "2024-11-21",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "submission_count": 7,
+   "theme": "AI-powered financial inclusion for MSMEs",
+   "src": "p3_techpoint",
+   "quote": "which ran from Wednesday, November 20 to Thursday, November 21, 2024",
+   "entries": [
+    {
+     "src": "p3_techpoint",
+     "quote": "The winning team, Horizon AI, led by […] built a solution that made access to credit easy for small business owners.",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "p3_techpoint",
+        "p3_techinafrica"
+       ],
+       "quote": "The Horizon AI team went home with the grand prize of $5,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "p3_techpoint",
+         "p3_techinafrica"
+        ],
+        "quote": "The Horizon AI team went home with the grand prize of $5,000"
+       }
+      }
+     ],
+     "team": "Horizon AI",
+     "summary": "Easier access to credit for small businesses",
+     "domains": [
+      "Fintech",
+      "AI"
+     ]
+    },
+    {
+     "src": "p3_techinafrica",
+     "quote": "The OGpay team, led by […], presented a smart PoS (AI-powered POS) system",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "p3_techpoint",
+        "p3_techinafrica"
+       ],
+       "quote": "the first runner-up, OGpay won $3,000.",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "p3_techpoint",
+         "p3_techinafrica"
+        ],
+        "quote": "the first runner-up, OGpay won $3,000."
+       }
+      }
+     ],
+     "team": "OGpay",
+     "summary": "AI-powered POS system",
+     "domains": [
+      "Fintech",
+      "AI"
+     ]
+    },
+    {
+     "src": "p3_techpoint",
+     "quote": "The second runner-up, Innospace X, led by […], created a voice-controlled banking application called Echopay.",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "p3_techpoint",
+        "p3_techinafrica"
+       ],
+       "quote": "The second runner-up, Innospace X,"
+      }
+     ],
+     "team": "Innospace X",
+     "project": "Echopay",
+     "summary": "Voice-controlled banking app",
+     "domains": [
+      "Fintech"
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "venue and city of 1.0 and 3.0 (Payaza is Lagos-based; not stated)",
+  "1.0 runners-up names ($1,200 and $600 per Technext)",
+  "3.0 second runner-up prize; implied $1,500 from the $9,500 total, not stated",
+  "3.0 the other four finalists",
+  "whether a 4.0 ran in 2025",
+  "judges and team members"
+ ]
+}
