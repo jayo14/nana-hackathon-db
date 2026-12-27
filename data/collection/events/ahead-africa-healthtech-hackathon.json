@@ -1,0 +1,147 @@
+{
+ "id": "ahead-africa-healthtech-hackathon",
+ "hackathon": {
+  "name": "AHEAD Africa HealthTech Hackathon",
+  "aliases": [
+   "DrugStoc API hackathon",
+   "A.H.E.A.D Africa HealthTech Hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2025
+ },
+ "sources": {
+  "guardian": {
+   "url": "https://guardian.ng/?p=2746196",
+   "authority": "independent",
+   "title": "The Guardian: Healthtech hackathon triggers new regional solutions",
+   "checked": "2026-12-27"
+  },
+  "techeconomy": {
+   "url": "https://techeconomy.ng/drugstoc-the-nest-cchub-crown-apexhealthtech-winner/",
+   "authority": "independent",
+   "title": "Techeconomy: DrugStoc, The Nest, CcHub crown ApexHealthTech winner",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "DrugStoc",
+   "role": "host",
+   "src": "guardian",
+   "quote": "organised by DrugStoc with The Nest Innovation Technology Park as the core implementing partner and CcHub"
+  },
+  {
+   "name": "The Nest Innovation Technology Park",
+   "role": "implementer",
+   "src": "guardian",
+   "quote": "organised by DrugStoc with The Nest Innovation Technology Park as the core implementing partner and CcHub"
+  },
+  {
+   "name": "Co-Creation Hub (CcHub)",
+   "role": "partner",
+   "src": "techeconomy",
+   "quote": "in partnership with The Nest Innovation Technology Park as the core implementing partner and the Co-Creation Hub (CcHub)"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "start_date": "2025-11-21",
+   "end_date": "2025-11-25",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "The Nest, Yaba (demo day); Radisson Blu, Ikeja (awards)",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Building on DrugStoc's API",
+   "src": "techeconomy",
+   "quote": "The week kicked off with technical integration sessions on November 21st",
+   "entries": [
+    {
+     "src": "techeconomy",
+     "quote": "First Place: ApexHealthTech",
+     "team": "ApexHealthTech",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian",
+        "techeconomy"
+       ],
+       "quote": "ApexHealthTech emerged first, followed by FCMF Group",
+       "rank": 1
+      }
+     ]
+    },
+    {
+     "src": "techeconomy",
+     "quote": "Second Place: FCMF Group (First Class Muslim Foundation Group)",
+     "team": "FCMF Group (First Class Muslim Foundation Group)",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian",
+        "techeconomy"
+       ],
+       "quote": "ApexHealthTech emerged first, followed by FCMF Group",
+       "rank": 2
+      }
+     ]
+    },
+    {
+     "src": "techeconomy",
+     "quote": "Third Place: MedsightAI",
+     "team": "MedsightAI",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian",
+        "techeconomy"
+       ],
+       "quote": "while MedsightAI claimed third.",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "src": "techeconomy",
+     "quote": "People's Choice Award: PharmaEco",
+     "team": "PharmaEco",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "category",
+       "category": "People's Choice Award",
+       "src": [
+        "guardian",
+        "techeconomy"
+       ],
+       "quote": "People's Choice Award: PharmaEco"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "prize per place (only a N10 million pool is given)",
+  "projects of the winning teams",
+  "the other six finalists",
+  "later editions"
+ ]
+}
