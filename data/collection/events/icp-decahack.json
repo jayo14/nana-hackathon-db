@@ -1,0 +1,208 @@
+{
+ "id": "icp-decahack",
+ "hackathon": {
+  "name": "ICP Hub Sahara DecaHack Initiative",
+  "aliases": [
+   "DecaHack",
+   "Decahack Initiative"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2024
+ },
+ "sources": {
+  "tp": {
+   "url": "https://techpoint.africa/coverage/certify-wins-icp-hub-sahara-decahack-initiative/",
+   "authority": "independent",
+   "title": "Techpoint: Certify wins ICP Hub Sahara Decahack Initiative",
+   "checked": "2026-12-27"
+  },
+  "td": {
+   "url": "https://www.thisdaylive.com/2024/05/26/oau-unilorin-covenant-university-shine-at-decahack-competition-showcase-blockchain-projects/",
+   "authority": "independent",
+   "title": "ThisDay: OAU, Unilorin, Covenant University shine at DecaHack competition",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "ICP Hub Sahara",
+   "role": "host",
+   "src": "tp",
+   "quote": "the second edition of its campus hackathon, Decahack Initiative"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2nd (2024)",
+   "year": 2024,
+   "start_date": "2024-04-18",
+   "end_date": "2024-04-18",
+   "state": "FCT",
+   "city": "Abuja",
+   "venue": "Nigerian Army Resource Centre, Asokoro",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "tp",
+   "quote": "the second edition of its campus hackathon, Decahack Initiative",
+   "entries": [
+    {
+     "src": "tp",
+     "quote": "a credential verification platform hosted on the blockchain",
+     "team": "Certify",
+     "project": "Certify",
+     "summary": "a credential verification platform hosted on the blockchain; Covenant University",
+     "domains": [
+      "Education",
+      "Blockchain"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected projects",
+       "src": [
+        "tp",
+        "td"
+       ],
+       "quote": "five outstanding projects were selected after careful evaluation by the judges",
+       "prize": {
+        "kind": "grant",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "tp",
+         "td"
+        ],
+        "quote": "Each is eligible for $5000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "tp",
+     "quote": "decentralised application on ICP for selling and co-owning house units as NFTs",
+     "team": "Propspace",
+     "project": "Propspace",
+     "summary": "decentralised application on ICP for selling and co-owning house units as NFTs; Covenant University",
+     "domains": [
+      "Real estate",
+      "Blockchain"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected projects",
+       "src": [
+        "tp",
+        "td"
+       ],
+       "quote": "five outstanding projects were selected after careful evaluation by the judges",
+       "prize": {
+        "kind": "grant",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "tp",
+         "td"
+        ],
+        "quote": "Each is eligible for $5000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "tp",
+     "quote": "a decentralised perpetual trading platform",
+     "team": "Quotex",
+     "project": "Quotex",
+     "summary": "a decentralised perpetual trading platform; Obafemi Awolowo University",
+     "domains": [
+      "Fintech",
+      "Blockchain"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected projects",
+       "src": [
+        "tp",
+        "td"
+       ],
+       "quote": "five outstanding projects were selected after careful evaluation by the judges",
+       "prize": {
+        "kind": "grant",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "tp",
+         "td"
+        ],
+        "quote": "Each is eligible for $5000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "tp",
+     "quote": "DeFi platform offering Telegram bots for managing wallets and executing transactions",
+     "team": "ICTBot",
+     "project": "ICTBot",
+     "summary": "DeFi platform offering Telegram bots for managing wallets and executing transactions; Covenant University",
+     "domains": [
+      "Fintech",
+      "Blockchain"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected projects",
+       "src": [
+        "tp",
+        "td"
+       ],
+       "quote": "five outstanding projects were selected after careful evaluation by the judges",
+       "prize": {
+        "kind": "grant",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "tp",
+         "td"
+        ],
+        "quote": "Each is eligible for $5000"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2nd (2024)",
+   "field": "placings and prize",
+   "note": "Techpoint names Certify winner and says each got $5,000; ThisDay ranks no one and says each is only eligible for $5,000",
+   "claims": [
+    {
+     "value": "Certify winner, Propspace first runner-up",
+     "src": "tp",
+     "quote": "Certify of Covenant University emerges as the winner"
+    },
+    {
+     "value": "five selected, each eligible for $5,000",
+     "src": "td",
+     "quote": "Eligibility might not translate to an award, they still have to prove worthiness in their applications."
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "1st edition (year, venue, winners not found)",
+  "fifth selected project DBlogx (University of Ilorin) is named by Techpoint only",
+  "whether the $5,000 grants were paid",
+  "any edition after 2024"
+ ]
+}
