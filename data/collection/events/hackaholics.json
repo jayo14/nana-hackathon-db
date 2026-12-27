@@ -1,0 +1,1529 @@
+{
+ "id": "hackaholics",
+ "hackathon": {
+  "name": "Hackaholics",
+  "aliases": [
+   "Wema Bank Hackaholics",
+   "Wema Hackaholics",
+   "ALAT Hackaholics",
+   "Hackaholic"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2019
+ },
+ "sources": {
+  "h1_thisday": {
+   "url": "https://www.thisdaylive.com/2019/04/08/winners-emerge-in-wema-banks-hackaholics/",
+   "authority": "independent",
+   "title": "ThisDay: Winners emerge in Wema Bank's Hackaholics",
+   "checked": "2026-12-27"
+  },
+  "h1_techawk": {
+   "url": "https://techawkng.com/2019/04/02/team-eazychange-wins-10k-in-wema-banks-hackaholics",
+   "authority": "independent",
+   "title": "TechAwk: Team EazyChange wins $10k",
+   "checked": "2026-12-27"
+  },
+  "h1_iv": {
+   "url": "https://innovation-village.com/winners-wema-bank-hackathon",
+   "authority": "independent",
+   "title": "Innovation Village: winners of Wema Bank hackathon",
+   "checked": "2026-12-27"
+  },
+  "h2_ncw": {
+   "url": "https://www.nigeriacommunicationsweek.com.ng/wema-bank-unveils-hackaholic-2-0-bootcamp-winners/",
+   "authority": "independent",
+   "title": "Nigeria CommunicationsWeek: Hackaholic 2.0 bootcamp winners",
+   "checked": "2026-12-27"
+  },
+  "h2_techawk": {
+   "url": "https://techawkng.com/2021/05/10/wema-bank-announces-winners-of-hackaholic-2-0",
+   "authority": "independent",
+   "title": "TechAwk: winners of Hackaholic 2.0",
+   "checked": "2026-12-27"
+  },
+  "h3_newsdiary": {
+   "url": "https://newsdiaryonline.com/futa-undergraduates-win-2022-wema-bank-hackaholics-competition",
+   "authority": "independent",
+   "title": "News Diary: FUTA undergraduates win 2022 Hackaholics",
+   "checked": "2026-12-27"
+  },
+  "h3_leadership": {
+   "url": "https://leadership.ng/students-win-millions-of-naira-at-hackaholics-3-0/",
+   "authority": "independent",
+   "title": "Leadership: students win millions at Hackaholics 3.0",
+   "checked": "2026-12-27"
+  },
+  "h4_tribune": {
+   "url": "https://tribuneonlineng.com/healthtech-ireti-wins-n15m-at-wema-banks-hackaholics-4-0",
+   "authority": "independent",
+   "title": "Tribune: Ireti wins N15m at Hackaholics 4.0",
+   "checked": "2026-12-27"
+  },
+  "h4_guardian": {
+   "url": "https://guardian.ng/?p=2244701",
+   "authority": "independent",
+   "title": "Guardian: Wema Bank rewards winners of Hackaholics 4.0",
+   "checked": "2026-12-27"
+  },
+  "h4_thisday": {
+   "url": "https://thisdaylive.com/index.php/2023/10/11/health-tech-startup-emerges-winner-of-alats-hackaholics-4-0",
+   "authority": "independent",
+   "title": "ThisDay: health tech startup wins Hackaholics 4.0",
+   "checked": "2026-12-27"
+  },
+  "h5_nan": {
+   "url": "https://nannews.ng/hackaholics-5-0-wema-bank-awards-n145m-to-7-innovators",
+   "authority": "independent",
+   "title": "NAN: Hackaholics 5.0, N145m to 7 innovators",
+   "checked": "2026-12-27"
+  },
+  "h5_thisday": {
+   "url": "https://www.thisdaylive.com/2024/12/02/wema-bank-awards-n145m-to-outstanding-innovators/",
+   "authority": "independent",
+   "title": "ThisDay: Wema Bank awards N145m",
+   "checked": "2026-12-27"
+  },
+  "h6_tribune": {
+   "url": "https://tribuneonlineng.com/chao-voc-ai-clinch-top-honours-at-hackaholics-6-0/",
+   "authority": "independent",
+   "title": "Tribune: Chao, VOC AI clinch top honours at Hackaholics 6.0",
+   "checked": "2026-12-27"
+  },
+  "h6_guardian": {
+   "url": "https://guardian.ng/?p=2750071",
+   "authority": "independent",
+   "title": "Guardian: N120m at Hackaholics 6.0",
+   "checked": "2026-12-27"
+  },
+  "h7_thisday": {
+   "url": "https://www.thisdaylive.com/2026/11/12/wema-bank-awards-n300m-to-11-innovators-at-hackaholics-7-0/",
+   "authority": "independent",
+   "title": "ThisDay: N300m to 11 innovators at Hackaholics 7.0",
+   "checked": "2026-12-27"
+  },
+  "h7_businessday": {
+   "url": "https://businessday.ng/companies/article/11-startups-get-n300m-at-wema-bank-hackaholics/",
+   "authority": "independent",
+   "title": "BusinessDay: 11 startups get N300m",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Wema Bank",
+   "role": "host",
+   "src": "h1_thisday",
+   "quote": "Wema Bank Plc has announced winners in its maiden hackathon, Hackaholics."
+  }
+ ],
+ "editions": [
+  {
+   "label": "1.0",
+   "year": 2019,
+   "venue": "Codeville (Wema Bank innovation lab)",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "submission_count": 20,
+   "src": "h1_iv",
+   "quote": "hosted at Codeville, which is the Bank’s innovation lab",
+   "entries": [
+    {
+     "src": "h1_thisday",
+     "quote": "Team EazyChange won with a solution that provides simpler payment for transportation.",
+     "project": "EazyChange",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h1_thisday",
+        "h1_techawk",
+        "h1_iv"
+       ],
+       "quote": "Team EazyChange won with a solution that provides simpler payment for transportation.",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 10000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "h1_thisday",
+         "h1_techawk"
+        ],
+        "quote": "the winning team received the $10,000 prize"
+       }
+      }
+     ],
+     "team": "Team EazyChange",
+     "summary": "Simpler payment for transport fares",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "h1_techawk",
+     "quote": "Team 2i was the first runners-up for a backend solution designed to solve problems in Know Your Customer (KYC)",
+     "project": "2i",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h1_techawk",
+        "h1_thisday",
+        "h1_iv"
+       ],
+       "quote": "Team 2i was the first runners-up",
+       "rank": 2
+      }
+     ],
+     "team": "Team 2i",
+     "summary": "Backend solution for KYC problems",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "h1_techawk",
+     "quote": "the second runner-up for creating a solution that tackles alternative credit scoring",
+     "project": "Lendse",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h1_techawk",
+        "h1_thisday",
+        "h1_iv"
+       ],
+       "quote": "the second runner-up for creating a solution that tackles alternative credit scoring",
+       "rank": 3
+      }
+     ],
+     "team": "Team Lendse",
+     "summary": "Alternative credit scoring",
+     "domains": [
+      "Fintech"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2.0",
+   "year": 2020,
+   "start_date": "2020-10-30",
+   "end_date": "2020-10-31",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Wema Bank head office, Marina (winners unveiled 5 May 2021)",
+   "format": "hybrid",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Connecting Worlds",
+   "src": "h2_techawk",
+   "quote": "a two-day virtual pitch which ran from October 30 – 31, 2020",
+   "entries": [
+    {
+     "src": "h2_techawk",
+     "quote": "a Fintech brand that created a marketplace for secure payments to foreign parties and quick banking",
+     "project": "Plumpter",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h2_techawk",
+        "h2_ncw"
+       ],
+       "quote": "a Fintech brand that created a marketplace for secure payments to foreign parties and quick banking",
+       "rank": 1,
+       "category": "Fintech",
+       "prize": {
+        "kind": "cash",
+        "amount": 2187500,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h2_techawk",
+         "h2_ncw"
+        ],
+        "quote": "The Bank presented four startups comprising two people each with ₦2,187,500.00 startup fund."
+       }
+      }
+     ],
+     "summary": "Marketplace for secure payments to foreign parties",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "h2_techawk",
+     "quote": "a digital startup pioneering the aggregation of lottery operators",
+     "project": "My Lotto Hub",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h2_techawk",
+        "h2_ncw"
+       ],
+       "quote": "a digital startup pioneering the aggregation of lottery operators",
+       "rank": 1,
+       "category": "Gaming",
+       "prize": {
+        "kind": "cash",
+        "amount": 2187500,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h2_techawk",
+         "h2_ncw"
+        ],
+        "quote": "The Bank presented four startups comprising two people each with ₦2,187,500.00 startup fund."
+       }
+      }
+     ],
+     "summary": "Aggregates lottery operators on one platform",
+     "domains": [
+      "Gaming"
+     ]
+    },
+    {
+     "src": "h2_techawk",
+     "quote": "focuses on using the e-commerce model to simplify the demand and supply of Agricultural inputs in Nigeria",
+     "project": "FarmSquare",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h2_techawk",
+        "h2_ncw"
+       ],
+       "quote": "focuses on using the e-commerce model to simplify the demand and supply of Agricultural inputs in Nigeria",
+       "rank": 1,
+       "category": "Agritech",
+       "prize": {
+        "kind": "cash",
+        "amount": 2187500,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h2_techawk",
+         "h2_ncw"
+        ],
+        "quote": "The Bank presented four startups comprising two people each with ₦2,187,500.00 startup fund."
+       }
+      }
+     ],
+     "summary": "E-commerce for agricultural inputs",
+     "domains": [
+      "Agritech"
+     ]
+    },
+    {
+     "src": "h2_techawk",
+     "quote": "optimizes the healthcare value chain to reduce the high mortality rate for pregnant women and children",
+     "project": "Natal Cares",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h2_techawk",
+        "h2_ncw"
+       ],
+       "quote": "optimizes the healthcare value chain to reduce the high mortality rate for pregnant women and children",
+       "rank": 1,
+       "category": "Healthtech",
+       "prize": {
+        "kind": "cash",
+        "amount": 2187500,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h2_techawk",
+         "h2_ncw"
+        ],
+        "quote": "The Bank presented four startups comprising two people each with ₦2,187,500.00 startup fund."
+       }
+      }
+     ],
+     "summary": "Maternal and child health value chain",
+     "domains": [
+      "Healthtech"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "3.0",
+   "year": 2022,
+   "start_date": "2022-02-15",
+   "end_date": "2022-05-02",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Wema Bank Training School, Ilupeju (finale); preliminaries at FUTA, Akure",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Digital Solutions for Societal Impact",
+   "src": "h3_newsdiary",
+   "quote": "The grand finale was held on May 2, 2022, at the Wema Bank Training School, Ilupeju Lagos",
+   "entries": [
+    {
+     "src": "h3_newsdiary",
+     "quote": "Team Roomme’s digitally based business idea aims to solve the housing problems of the society.",
+     "project": "Roomme",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h3_newsdiary",
+        "h3_leadership"
+       ],
+       "quote": "Team Roomme’s digitally based business idea aims to solve the housing problems of the society.",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h3_leadership",
+         "h3_newsdiary"
+        ],
+        "quote": "The innovation earned Roomme a N2.5 million grant and the title of overall winner."
+       }
+      }
+     ],
+     "team": "Team Roomme",
+     "summary": "Matches people with apartments and roommates",
+     "domains": [
+      "Proptech"
+     ]
+    },
+    {
+     "src": "h3_newsdiary",
+     "quote": "Team Kodar Tech from the University of Ilorin won the second position with the sum of 1.5 million Naira",
+     "project": "Kodar Tech",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h3_newsdiary",
+        "h3_leadership"
+       ],
+       "quote": "Team Kodar Tech from the University of Ilorin won the second position",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 1500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h3_newsdiary",
+         "h3_leadership"
+        ],
+        "quote": "won the second position with the sum of 1.5 million Naira"
+       }
+      }
+     ],
+     "team": "Team Kodar Tech"
+    },
+    {
+     "src": "h3_newsdiary",
+     "quote": "team Ajovest from the University of Lagos came third winning the sum of 1 million Naira.",
+     "project": "Ajovest",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h3_newsdiary",
+        "h3_leadership"
+       ],
+       "quote": "team Ajovest from the University of Lagos came third",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h3_newsdiary",
+         "h3_leadership"
+        ],
+        "quote": "came third winning the sum of 1 million Naira."
+       }
+      }
+     ],
+     "team": "Team Ajovest"
+    }
+   ]
+  },
+  {
+   "label": "4.0",
+   "year": 2023,
+   "state": "Lagos",
+   "city": "Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Re-imagine: Disrupting the Ecosystem for Scale",
+   "src": "h4_thisday",
+   "quote": "The event, themed, “Re-imagine: Disrupting the Ecosystem for Scale,”",
+   "entries": [
+    {
+     "src": "h4_tribune",
+     "quote": "the founder of Ireti, a healthtech business, has emerged the winner of Wema Bank’s Hackaholics 4.0",
+     "project": "Ireti",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h4_tribune",
+        "h4_guardian",
+        "h4_thisday"
+       ],
+       "quote": "has emerged the winner of Wema Bank’s Hackaholics 4.0",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 15000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h4_tribune",
+         "h4_thisday"
+        ],
+        "quote": "winning N15 million cash prize."
+       }
+      }
+     ],
+     "team": "Team Ireti",
+     "summary": "Breast cancer care for women in urban and rural communities",
+     "domains": [
+      "Healthtech"
+     ]
+    },
+    {
+     "src": "h4_tribune",
+     "quote": "representing Team Grip was presented with a cash prize of N10 million,",
+     "project": "Grip",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h4_tribune",
+        "h4_guardian"
+       ],
+       "quote": "representing Team Grip was presented with a cash prize of N10 million",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h4_tribune",
+         "h4_guardian"
+        ],
+        "quote": "was presented with a cash prize of N10 million"
+       }
+      }
+     ],
+     "team": "Team Grip",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "h4_tribune",
+     "quote": "while the second runner up, […] for Team Trakka got N7 million.",
+     "project": "Trakka",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h4_tribune",
+        "h4_guardian"
+       ],
+       "quote": "while the second runner up",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 7000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h4_tribune",
+         "h4_guardian"
+        ],
+        "quote": "for Team Trakka got N7 million."
+       }
+      }
+     ],
+     "team": "Team Trakka"
+    },
+    {
+     "src": "h4_tribune",
+     "quote": "of Team Outsidee, having won the women-led initiative, was also presented with N5 million cash award,",
+     "project": "Outsidee",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h4_tribune",
+        "h4_guardian"
+       ],
+       "quote": "of Team Outsidee, having won the women-led initiative",
+       "rank": 1,
+       "category": "Women-led",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h4_tribune",
+         "h4_guardian"
+        ],
+        "quote": "was also presented with N5 million cash award,"
+       }
+      }
+     ],
+     "team": "Team Outsidee"
+    },
+    {
+     "src": "h4_tribune",
+     "quote": "while climate tech award was given to […] of Pup Industries,",
+     "project": "PUP Industries",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h4_tribune",
+        "h4_guardian"
+       ],
+       "quote": "while climate tech award was given to […] of Pup Industries,",
+       "category": "Climate tech"
+      }
+     ],
+     "domains": [
+      "Climate tech"
+     ]
+    },
+    {
+     "src": "h4_tribune",
+     "quote": "edutech award was given to […] of University x,",
+     "project": "University X",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h4_tribune",
+        "h4_guardian"
+       ],
+       "quote": "edutech award was given to […] of University x,",
+       "category": "Edutech"
+      }
+     ],
+     "domains": [
+      "Edutech"
+     ]
+    },
+    {
+     "src": "h4_tribune",
+     "quote": "energy to […] of Raptor;",
+     "project": "Raptor",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h4_tribune",
+        "h4_guardian"
+       ],
+       "quote": "energy to […] of Raptor;",
+       "category": "Energy"
+      }
+     ],
+     "domains": [
+      "Energy"
+     ]
+    },
+    {
+     "src": "h4_tribune",
+     "quote": "energy tech to […] of Team Naija Box,",
+     "project": "Naija Box",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h4_tribune",
+        "h4_guardian"
+       ],
+       "quote": "energy tech to […] of Team Naija Box,",
+       "category": "Energy tech"
+      }
+     ],
+     "team": "Team Naija Box",
+     "domains": [
+      "Energy tech"
+     ]
+    },
+    {
+     "src": "h4_tribune",
+     "quote": "health award to […] of Team MumAlive,",
+     "project": "MumAlive",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h4_tribune",
+        "h4_guardian"
+       ],
+       "quote": "health award to […] of Team MumAlive,",
+       "category": "Health"
+      }
+     ],
+     "team": "Team MumAlive",
+     "domains": [
+      "Health"
+     ]
+    },
+    {
+     "src": "h4_tribune",
+     "quote": "and e-commerce award was presented to […] of Team Chao.",
+     "project": "Chao",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h4_tribune",
+        "h4_guardian"
+       ],
+       "quote": "and e-commerce award was presented to […] of Team Chao.",
+       "category": "E-commerce"
+      }
+     ],
+     "team": "Team Chao",
+     "domains": [
+      "E-commerce"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "5.0",
+   "year": 2024,
+   "state": "Lagos",
+   "city": "Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "h5_thisday",
+   "quote": "the grand finale, which took place recently in Lagos",
+   "entries": [
+    {
+     "src": "h5_nan",
+     "quote": "Feegor, the overall winner, was awarded the top prize of N50 million",
+     "project": "Feegor",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h5_nan",
+        "h5_thisday"
+       ],
+       "quote": "Feegor, the overall winner, was awarded the top prize of N50 million",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 50000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h5_nan",
+         "h5_thisday"
+        ],
+        "quote": "was awarded the top prize of N50 million"
+       }
+      }
+     ],
+     "summary": "B2B wholesale marketplace and SaaS"
+    },
+    {
+     "src": "h5_thisday",
+     "quote": "The first runner-up, Empayment AI, received N35 million",
+     "project": "Empayment AI",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h5_thisday",
+        "h5_nan"
+       ],
+       "quote": "The first runner-up, Empayment AI, received N35 million",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 35000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h5_thisday",
+         "h5_nan"
+        ],
+        "quote": "received N35 million"
+       }
+      }
+     ],
+     "summary": "AI invoice discounting"
+    },
+    {
+     "src": "h5_thisday",
+     "quote": "Bloom Beauty, the second runner-up, was awarded N20 million",
+     "project": "Bloom Beauty",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h5_thisday",
+        "h5_nan"
+       ],
+       "quote": "Bloom Beauty, the second runner-up, was awarded N20 million",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h5_thisday",
+         "h5_nan"
+        ],
+        "quote": "was awarded N20 million"
+       }
+      }
+     ],
+     "summary": "AI-curated beauty"
+    },
+    {
+     "src": "h5_thisday",
+     "quote": "In the women-led category, MyTherapist secured the position of first runner-up, earning N12 million.",
+     "project": "MyTherapist",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h5_thisday",
+        "h5_nan"
+       ],
+       "quote": "In the women-led category, MyTherapist secured the position of first runner-up",
+       "category": "Women-led",
+       "prize": {
+        "kind": "cash",
+        "amount": 12000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h5_thisday",
+         "h5_nan"
+        ],
+        "quote": "earning N12 million."
+       }
+      }
+     ]
+    },
+    {
+     "src": "h5_nan",
+     "quote": "clinched the position of second runner up in the women led category",
+     "project": "Myltura",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h5_nan",
+        "h5_thisday"
+       ],
+       "quote": "clinched the position of second runner up in the women led category",
+       "category": "Women-led",
+       "prize": {
+        "kind": "cash",
+        "amount": 8000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h5_nan",
+         "h5_thisday"
+        ],
+        "quote": "receiving N8 million"
+       }
+      }
+     ],
+     "summary": "Remote healthcare"
+    },
+    {
+     "src": "h5_nan",
+     "quote": "Both Northino and University X earned honourable mentions at the grand finale, each receiving N10 million.",
+     "project": "Northino",
+     "results": [
+      {
+       "type": "honourable_mention",
+       "src": [
+        "h5_nan"
+       ],
+       "quote": "Both Northino and University X earned honourable mentions",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h5_nan"
+        ],
+        "quote": "each receiving N10 million."
+       }
+      }
+     ]
+    },
+    {
+     "src": "h5_nan",
+     "quote": "Both Northino and University X earned honourable mentions at the grand finale, each receiving N10 million.",
+     "project": "University X",
+     "results": [
+      {
+       "type": "honourable_mention",
+       "src": [
+        "h5_nan"
+       ],
+       "quote": "Both Northino and University X earned honourable mentions",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h5_nan"
+        ],
+        "quote": "each receiving N10 million."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "6.0",
+   "year": 2025,
+   "end_date": "2025-12-19",
+   "state": "Lagos",
+   "city": "Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "participant_count": 2000,
+   "src": "h6_tribune",
+   "quote": "The finale, held in Lagos on December 19",
+   "entries": [
+    {
+     "src": "h6_tribune",
+     "quote": "clinched the Ideathon top prize of ₦25 million",
+     "project": "Chao",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h6_tribune",
+        "h6_guardian"
+       ],
+       "quote": "clinched the Ideathon top prize of ₦25 million",
+       "rank": 1,
+       "category": "Ideathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 25000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h6_tribune",
+         "h6_guardian"
+        ],
+        "quote": "clinched the Ideathon top prize of ₦25 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h6_tribune",
+     "quote": "VARSITY SCAPE finished second with a ₦20 million prize",
+     "project": "Varsity Scape",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h6_tribune",
+        "h6_guardian"
+       ],
+       "quote": "VARSITY SCAPE finished second with a ₦20 million prize",
+       "rank": 2,
+       "category": "Ideathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h6_tribune",
+         "h6_guardian"
+        ],
+        "quote": "VARSITY SCAPE finished second with a ₦20 million prize"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h6_tribune",
+     "quote": "FARMSLATE placed third to receive ₦15 million",
+     "project": "Farmslate",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h6_tribune",
+        "h6_guardian"
+       ],
+       "quote": "FARMSLATE placed third to receive ₦15 million",
+       "rank": 3,
+       "category": "Ideathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 15000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h6_tribune",
+         "h6_guardian"
+        ],
+        "quote": "FARMSLATE placed third to receive ₦15 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h6_tribune",
+     "quote": "SANE AI came fourth with ₦5 million",
+     "project": "Sane AI",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h6_tribune",
+        "h6_guardian"
+       ],
+       "quote": "SANE AI came fourth with ₦5 million",
+       "rank": 4,
+       "category": "Ideathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h6_tribune",
+         "h6_guardian"
+        ],
+        "quote": "SANE AI came fourth with ₦5 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h6_guardian",
+     "quote": "VOC AI, a voice of customer software development kit that turns everyday notifications",
+     "project": "VOC AI",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h6_tribune",
+        "h6_guardian"
+       ],
+       "quote": "emerged winner of the Hackathon category, also securing ₦25 million",
+       "rank": 1,
+       "category": "Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 25000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h6_tribune"
+        ],
+        "quote": "emerged winner of the Hackathon category, also securing ₦25 million"
+       }
+      }
+     ],
+     "summary": "Voice-of-customer SDK",
+     "domains": [
+      "AI"
+     ]
+    },
+    {
+     "src": "h6_tribune",
+     "quote": "ILLUMITRUST emerged second with a ₦15 million prize",
+     "project": "Illumitrust",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h6_tribune"
+       ],
+       "quote": "ILLUMITRUST emerged second with a ₦15 million prize",
+       "rank": 2,
+       "category": "Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 15000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h6_tribune"
+        ],
+        "quote": "ILLUMITRUST emerged second with a ₦15 million prize"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h6_tribune",
+     "quote": "FIX FRAUD AI in third place with ₦10 million",
+     "project": "Fix Fraud AI",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h6_tribune"
+       ],
+       "quote": "FIX FRAUD AI in third place with ₦10 million",
+       "rank": 3,
+       "category": "Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h6_tribune"
+        ],
+        "quote": "FIX FRAUD AI in third place with ₦10 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h6_tribune",
+     "quote": "RAPID DEV in fourth place with ₦5 million",
+     "project": "Rapid Dev",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h6_tribune"
+       ],
+       "quote": "RAPID DEV in fourth place with ₦5 million",
+       "rank": 4,
+       "category": "Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h6_tribune"
+        ],
+        "quote": "RAPID DEV in fourth place with ₦5 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h6_tribune",
+     "quote": "FERTITUDE won the Women-Led category, taking home ₦5 million",
+     "project": "Fertitude",
+     "results": [
+      {
+       "type": "category",
+       "src": [
+        "h6_tribune",
+        "h6_guardian"
+       ],
+       "quote": "FERTITUDE won the Women-Led category, taking home ₦5 million",
+       "rank": 1,
+       "category": "Women-led",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h6_tribune"
+        ],
+        "quote": "taking home ₦5 million"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "7.0",
+   "year": 2026,
+   "end_date": "2026-11-06",
+   "state": "Lagos",
+   "city": "Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Festival of the Future",
+   "participant_count": 5329,
+   "src": "h7_businessday",
+   "quote": "The competition attracted 5,329 participants, generating 1,632 ideas across seven centres nationwide,",
+   "entries": [
+    {
+     "src": "h7_businessday",
+     "quote": "emerged overall winner, receiving the N60 million grand prize",
+     "project": "Niteon",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "h7_businessday",
+        "h7_thisday"
+       ],
+       "quote": "emerged overall winner, receiving the N60 million grand prize",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 60000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_businessday",
+         "h7_thisday"
+        ],
+        "quote": "receiving the N60 million grand prize"
+       }
+      }
+     ],
+     "summary": "Connects farmers to processors, financial services and markets",
+     "domains": [
+      "Agritech"
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of Acceede emerged first runner-up, receiving N40 million for his education-focused innovation",
+     "project": "Acceede",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday",
+        "h7_businessday"
+       ],
+       "quote": "of Acceede emerged first runner-up, receiving N40 million for his education-focused innovation",
+       "rank": 2,
+       "category": "Startup/Ideathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 40000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday",
+         "h7_businessday"
+        ],
+        "quote": "receiving N40 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of All-Arbitrates came third with N20 million for his digital platform",
+     "project": "All-Arbitrates",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday"
+       ],
+       "quote": "of All-Arbitrates came third with N20 million for his digital platform",
+       "rank": 3,
+       "category": "Startup/Ideathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday"
+        ],
+        "quote": "came third with N20 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of Craft Planet emerged winner, receiving N40 million for his innovation",
+     "project": "Craft Planet",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday",
+        "h7_businessday"
+       ],
+       "quote": "of Craft Planet emerged winner, receiving N40 million for his innovation",
+       "rank": 1,
+       "category": "Social Impact",
+       "prize": {
+        "kind": "cash",
+        "amount": 40000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday",
+         "h7_businessday"
+        ],
+        "quote": "receiving N40 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of SocialSign came second, receiving N30 million for his sign language technology solution",
+     "project": "SocialSign",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday"
+       ],
+       "quote": "of SocialSign came second, receiving N30 million for his sign language technology solution",
+       "rank": 2,
+       "category": "Social Impact",
+       "prize": {
+        "kind": "cash",
+        "amount": 30000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday"
+        ],
+        "quote": "receiving N30 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of Harthio secured third place with N20 million for his mental wellness solution.",
+     "project": "Harthio",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday"
+       ],
+       "quote": "of Harthio secured third place with N20 million for his mental wellness solution.",
+       "rank": 3,
+       "category": "Social Impact",
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday"
+        ],
+        "quote": "secured third place with N20 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of MamaAlert emerged winner, receiving N20 million for her digital healthcare solution",
+     "project": "MamaAlert",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday",
+        "h7_businessday"
+       ],
+       "quote": "of MamaAlert emerged winner, receiving N20 million for her digital healthcare solution",
+       "rank": 1,
+       "category": "Women-Led",
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday",
+         "h7_businessday"
+        ],
+        "quote": "receiving N20 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of URI secured second place with N10 million for her artificial intelligence-powered marketing solution",
+     "project": "URI",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday"
+       ],
+       "quote": "of URI secured second place with N10 million for her artificial intelligence-powered marketing solution",
+       "rank": 2,
+       "category": "Women-Led",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday"
+        ],
+        "quote": "secured second place with N10 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of Neural Forge emerged winner, receiving N30 million for his AI-powered medical diagnostic solution",
+     "project": "Neural Forge",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday",
+        "h7_businessday"
+       ],
+       "quote": "of Neural Forge emerged winner, receiving N30 million for his AI-powered medical diagnostic solution",
+       "rank": 1,
+       "category": "Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 30000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday",
+         "h7_businessday"
+        ],
+        "quote": "receiving N30 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of Nexa AI came second with N20 million for his AI-powered customer intelligence solution",
+     "project": "Nexa AI",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday"
+       ],
+       "quote": "of Nexa AI came second with N20 million for his AI-powered customer intelligence solution",
+       "rank": 2,
+       "category": "Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday"
+        ],
+        "quote": "came second with N20 million"
+       }
+      }
+     ]
+    },
+    {
+     "src": "h7_thisday",
+     "quote": "of Vhorde secured third place, receiving N10 million for IRIS, an AI-powered smart glasses innovation",
+     "project": "Vhorde",
+     "results": [
+      {
+       "type": "track",
+       "src": [
+        "h7_thisday"
+       ],
+       "quote": "of Vhorde secured third place, receiving N10 million for IRIS, an AI-powered smart glasses innovation",
+       "rank": 3,
+       "category": "Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "h7_thisday"
+        ],
+        "quote": "receiving N10 million"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "3.0",
+   "field": "grand_prize",
+   "note": "News Diary gives both figures for the FUTA team",
+   "claims": [
+    {
+     "value": "5 million Naira",
+     "src": "h3_newsdiary",
+     "quote": "for a grand cash prize of 5 million Naira and other business support (including technical)"
+    },
+    {
+     "value": "N2.5 million",
+     "src": "h3_leadership",
+     "quote": "The innovation earned Roomme a N2.5 million grant and the title of overall winner."
+    }
+   ]
+  },
+  {
+   "edition": "6.0",
+   "field": "hackathon_first_prize",
+   "note": "Tribune and Guardian disagree on the Hackathon first prize",
+   "claims": [
+    {
+     "value": "₦25 million",
+     "src": "h6_tribune",
+     "quote": "emerged winner of the Hackathon category, also securing ₦25 million"
+    },
+    {
+     "value": "N20 million",
+     "src": "h6_guardian",
+     "quote": "the first to fourth-place teams received N20 million, N15 million, N10 million"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "1.0 event dates, city of Codeville, and prizes for 2nd and 3rd",
+  "2.0 whether N2,187,500 was per startup or shared; no Edutech winner named; year shown as the pitch year (winners unveiled May 2021)",
+  "4.0 exact finale date (a Friday before 9 Oct 2023); prizes for the category awards",
+  "5.0 exact finale date; whether the women-led category had a winner above MyTherapist",
+  "6.0 second source for Hackathon places 2 to 4 names",
+  "judges for 1.0, 2.0, 5.0, 6.0, 7.0; finalists who did not place"
+ ]
+}
