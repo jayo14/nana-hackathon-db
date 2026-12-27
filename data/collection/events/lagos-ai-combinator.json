@@ -1,0 +1,126 @@
+{
+ "id": "lagos-ai-combinator",
+ "hackathon": {
+  "name": "Lagos AI Combinator Hackathon",
+  "aliases": [
+   "Ryze Labs Lagos AI Combinator"
+  ],
+  "recurrence": "one_off",
+  "first_known_year": 2024
+ },
+ "sources": {
+  "r_techeconomy": {
+   "url": "https://techeconomy.ng/lagos-ai-combinator-hackathon-awards-over-5k-in-prizes-connecting-developers-to-global-visibility/",
+   "authority": "independent",
+   "title": "Techeconomy: Lagos AI Combinator Hackathon awards over $5K in prizes",
+   "checked": "2026-12-27"
+  },
+  "r_brandspur": {
+   "url": "https://brandspurng.com/2024/12/17/ryze-labs-holds-lagos-ai-combinator-hackathon-to-champion-innovation-through-ai-web3/",
+   "authority": "independent",
+   "title": "Brand Spur: Ryze Labs holds Lagos AI Combinator Hackathon",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Ryze Labs",
+   "role": "host",
+   "src": "r_techeconomy",
+   "quote": "organised by Ryze Labs"
+  },
+  {
+   "name": "Shawmakesmagic",
+   "role": "sponsor",
+   "src": "r_brandspur",
+   "quote": "Sponsored by Shawmakesmagic and supported by Web3 Afrika, LetsDap, and Superteam Nigeria"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2024",
+   "year": 2024,
+   "state": "Lagos",
+   "city": "Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "r_brandspur",
+   "quote": "brought together bright developers for two days.",
+   "entries": [
+    {
+     "src": "r_techeconomy",
+     "quote": "Simplifying high-volume informal trade with AI, SupplyVest connects SMEs with DeFi tools",
+     "team": "SupplyVest",
+     "project": "SupplyVest",
+     "summary": "AI and DeFi tools for SMEs in informal trade",
+     "domains": [
+      "AI",
+      "Web3"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "r_techeconomy",
+        "r_brandspur"
+       ],
+       "quote": "SupplyVest came in first."
+      }
+     ]
+    },
+    {
+     "src": "r_techeconomy",
+     "quote": "Simplifying DeFi token trading, ChattaTrader enables users to trade via voice, text, or screenshots",
+     "team": "ChattaTrader",
+     "project": "ChattaTrader",
+     "summary": "DeFi trading by voice, text or screenshot",
+     "domains": [
+      "AI",
+      "Web3"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "r_techeconomy",
+        "r_brandspur"
+       ],
+       "quote": "ChattaTrader came in second."
+      }
+     ]
+    },
+    {
+     "src": "r_techeconomy",
+     "quote": "Empowering businesses with AI-powered marketing tools, Magent analyses data, predicts trends",
+     "team": "Magent",
+     "project": "Magent",
+     "summary": "AI marketing tools",
+     "domains": [
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "r_techeconomy",
+        "r_brandspur"
+       ],
+       "quote": "Magent came in third"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "exact dates (articles of Dec 16 and 17, 2024)",
+  "venue",
+  "prize per place (over $5,000 in total)",
+  "participant count",
+  "judges and team members"
+ ]
+}
