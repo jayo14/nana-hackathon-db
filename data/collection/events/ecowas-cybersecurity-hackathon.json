@@ -1,0 +1,391 @@
+{
+ "id": "ecowas-cybersecurity-hackathon",
+ "hackathon": {
+  "name": "ECOWAS Regional Cybersecurity Hackathon",
+  "aliases": [
+   "ECOWAS Hackathon",
+   "ECOWAS Cyber Security Hackathon",
+   "NITDA ECOWAS Cybersecurity Hackathon"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2023
+ },
+ "sources": {
+  "e23_ecowas": {
+   "url": "https://ecowas.int/team-deylol-from-mauritania-wins-the-2023-ecowas-hackathon/",
+   "authority": "official",
+   "title": "ECOWAS: Team Deylol from Mauritania wins the 2023 ECOWAS hackathon",
+   "checked": "2026-12-27"
+  },
+  "e24_techeconomy": {
+   "url": "https://techeconomy.ng/nitda-ecowas-announce-winners-of-the-3rd-cyber-security-hackathon-competition",
+   "authority": "independent",
+   "title": "Techeconomy: NITDA, ECOWAS announce winners of the 3rd cyber security hackathon",
+   "checked": "2026-12-27"
+  },
+  "e24_thisday": {
+   "url": "https://www.thisdaylive.com/2024/10/21/three-top-winners-at-ecowas-2024-hackathon-get-24000/",
+   "authority": "independent",
+   "title": "ThisDay: Three top winners at ECOWAS 2024 hackathon get $24,000",
+   "checked": "2026-12-27"
+  },
+  "e26_ecowas": {
+   "url": "https://www.ecowas.int/nigerias-team-error-emerges-champion-at-4th-ecowas-regional-cybersecurity-hackathon-in-accra/",
+   "authority": "official",
+   "title": "ECOWAS: Nigeria's Team Error champion at 4th regional cybersecurity hackathon",
+   "checked": "2026-12-27"
+  },
+  "e26_csa": {
+   "url": "https://www.csa.gov.gh/team-nigeria-wins-$10,000-grand-prize-as-4th-ecowas-regional-cybersecurity-hackathon-2026-ends-in-accra.php",
+   "authority": "official",
+   "title": "Ghana Cyber Security Authority: Team Nigeria wins $10,000 grand prize",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "ECOWAS Commission",
+   "role": "host",
+   "src": "e26_ecowas",
+   "quote": "the ECOWAS Commission chose Ghana as host"
+  },
+  {
+   "name": "NITDA",
+   "role": "co-host",
+   "src": "e24_techeconomy",
+   "quote": "NITDA, ECOWAS announce winners of the 3rd cyber security hackathon"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2nd (2023)",
+   "year": 2023,
+   "format": "physical",
+   "nigeria_link": "international_with_participation",
+   "src": "e23_ecowas",
+   "quote": "the second edition of the ECOWAS Hackathon",
+   "entries": [
+    {
+     "src": "e23_ecowas",
+     "quote": "the Team from the Islamic Republic of Mauritanian (Deylol) coming first, with 6750 points",
+     "team": "Deylol",
+     "summary": "Team from Mauritania",
+     "domains": [
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "e23_ecowas"
+       ],
+       "quote": "the Team from the Islamic Republic of Mauritanian (Deylol) coming first, with 6750 points",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "e23_ecowas"
+        ],
+        "quote": "the Team from the Islamic Republic of Mauritanian (Deylol) coming first, with 6750 points"
+       }
+      }
+     ]
+    },
+    {
+     "src": "e23_ecowas",
+     "quote": "N4tion (Benin): Second place, 6,650 points",
+     "team": "N4tion",
+     "summary": "Team from Benin",
+     "domains": [
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "e23_ecowas"
+       ],
+       "quote": "N4tion (Benin): Second place, 6,650 points",
+       "prize": {
+        "kind": "cash",
+        "amount": 8000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "e23_ecowas"
+        ],
+        "quote": "N4tion (Benin): Second place, 6,650 points"
+       }
+      }
+     ]
+    },
+    {
+     "src": "e23_ecowas",
+     "quote": "the Nigerian team (Error) came third with 6250 points",
+     "team": "Error",
+     "summary": "Team from Nigeria",
+     "domains": [
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "e23_ecowas"
+       ],
+       "quote": "the Nigerian team (Error) came third with 6250 points",
+       "prize": {
+        "kind": "cash",
+        "amount": 6000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "e23_ecowas"
+        ],
+        "quote": "the Nigerian team (Error) came third with 6250 points"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "3rd (2024)",
+   "year": 2024,
+   "state": "FCT",
+   "city": "Abuja",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "e24_thisday",
+   "quote": "The Abuja edition is the third with two previous ones in Benin Republic and Togo",
+   "entries": [
+    {
+     "src": "e24_techeconomy",
+     "quote": "the First Prize went to Shell X Roots from Cote d'Ivoire",
+     "team": "Shell X Roots",
+     "summary": "Team from Côte d'Ivoire",
+     "domains": [
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "e24_techeconomy",
+        "e24_thisday"
+       ],
+       "quote": "the First Prize went to Shell X Roots from Cote d'Ivoire",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "e24_techeconomy",
+         "e24_thisday"
+        ],
+        "quote": "the First Prize went to Shell X Roots from Cote d'Ivoire with a cash prize of $10,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "e24_techeconomy",
+     "quote": "The M3V7R team from Benin Republic came second with a cash prize of $8,000",
+     "team": "M3V7R",
+     "summary": "Team from Benin",
+     "domains": [
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "e24_techeconomy",
+        "e24_thisday"
+       ],
+       "quote": "The M3V7R team from Benin Republic came second with a cash prize of $8,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 8000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "e24_techeconomy",
+         "e24_thisday"
+        ],
+        "quote": "The M3V7R team from Benin Republic came second with a cash prize of $8,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "e24_techeconomy",
+     "quote": "The ERROR team from Nigeria emerged third and got a cash prize of $6000",
+     "team": "Error",
+     "summary": "Team from Nigeria",
+     "domains": [
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "e24_techeconomy",
+        "e24_thisday"
+       ],
+       "quote": "The ERROR team from Nigeria emerged third and got a cash prize of $6000",
+       "prize": {
+        "kind": "cash",
+        "amount": 6000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "e24_techeconomy",
+         "e24_thisday"
+        ],
+        "quote": "The ERROR team from Nigeria emerged third and got a cash prize of $6000"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4th (2026)",
+   "year": 2026,
+   "city": "Accra",
+   "format": "physical",
+   "nigeria_link": "international_with_participation",
+   "src": "e26_ecowas",
+   "quote": "4th ECOWAS Regional Cybersecurity Hackathon",
+   "entries": [
+    {
+     "src": "e26_ecowas",
+     "quote": "securing the $10,000 grand prize",
+     "team": "Error",
+     "summary": "Team from Nigeria",
+     "domains": [
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "e26_ecowas",
+        "e26_csa"
+       ],
+       "quote": "securing the $10,000 grand prize",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "e26_ecowas",
+         "e26_csa"
+        ],
+        "quote": "securing the $10,000 grand prize"
+       }
+      }
+     ]
+    },
+    {
+     "src": "e26_ecowas",
+     "quote": "Benin’s Escadron team emerged as first runner-up.",
+     "team": "Escadron",
+     "summary": "Team from Benin",
+     "domains": [
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "e26_ecowas",
+        "e26_csa"
+       ],
+       "quote": "Benin’s Escadron team emerged as first runner-up.",
+       "prize": {
+        "kind": "cash",
+        "amount": 8000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "e26_ecowas"
+        ],
+        "quote": "secured second place and received US$8,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "e26_ecowas",
+     "quote": "Togo’s RedTeam TG secured second runner-up position.",
+     "team": "RedTeam-TG",
+     "summary": "Team from Togo",
+     "domains": [
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "e26_ecowas",
+        "e26_csa"
+       ],
+       "quote": "Togo’s RedTeam TG secured second runner-up position.",
+       "prize": {
+        "kind": "cash",
+        "amount": 6000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "e26_ecowas"
+        ],
+        "quote": "claimed third place with a prize of US$6,000"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "3rd (2024)",
+   "field": "countries",
+   "note": "Techeconomy gives both 12 and 14 countries; ThisDay says 12",
+   "claims": [
+    {
+     "value": "12",
+     "src": "e24_thisday",
+     "quote": "The competition had 12 countries from the West Africa region who participated."
+    },
+    {
+     "value": "14",
+     "src": "e24_techeconomy",
+     "quote": "drawn from fourteen countries in the West African sub-region"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "1st edition in Benin (year and winners not found)",
+  "2023 edition was hosted by Togo; no city named",
+  "no edition found for 2025",
+  "exact dates of every edition",
+  "Best Female Participant awards (individuals, names kept out)"
+ ]
+}
