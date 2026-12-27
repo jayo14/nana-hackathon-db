@@ -1,0 +1,348 @@
+{
+ "id": "civichive-regional-hackathon",
+ "hackathon": {
+  "name": "Civic Hive Civic Tech Regional Hackathon",
+  "aliases": [
+   "Civic Tech Regional Hackathon",
+   "Civic Hive Civic-Tech Fellowship hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2024
+ },
+ "sources": {
+  "lagos": {
+   "url": "https://civichive.org/six-groundbreaking-civic-tech-initiatives-emerge-at-the-civic-tech-regional-hackathon-in-lagos/",
+   "authority": "official",
+   "title": "Civic Hive: Six groundbreaking civic tech initiatives emerge at the Civic Tech Regional Hackathon in Lagos",
+   "checked": "2026-12-27"
+  },
+  "kano": {
+   "url": "https://civichive.org/tech-for-impact-transforming-northern-nigeria-through-citizen-led-innovations/",
+   "authority": "official",
+   "title": "Civic Hive: Tech for Impact: Transforming Northern Nigeria Through Citizen-led Innovations",
+   "checked": "2026-12-27"
+  },
+  "ph": {
+   "url": "https://civichive.org/local-solutions-local-innovators/",
+   "authority": "official",
+   "title": "Civic Hive: Local solutions, local innovators",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Civic Hive",
+   "role": "host",
+   "src": "lagos",
+   "quote": "We are excited to announce that six brilliant innovators have emerged from the hackathon"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2024 Lagos",
+   "year": 2024,
+   "state": "Lagos",
+   "city": "Lagos",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "src": "ph",
+   "quote": "The earlier regional hackathons took place in Lagos state, Kano state and Central Nigeria (held virtually)",
+   "entries": [
+    {
+     "src": "lagos",
+     "quote": "Learn Politics",
+     "project": "Learn Politics",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "lagos"
+       ],
+       "quote": "Learn Politics"
+      }
+     ],
+     "summary": "Political education platform",
+     "domains": [
+      "Civic"
+     ]
+    },
+    {
+     "src": "lagos",
+     "quote": "Justice Tender",
+     "project": "Justice Tender",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "lagos"
+       ],
+       "quote": "Justice Tender"
+      }
+     ],
+     "summary": "Legal access: advocacy, legal aid, case tracking",
+     "domains": [
+      "Justice"
+     ]
+    },
+    {
+     "src": "lagos",
+     "quote": "FixmyroadNG",
+     "project": "FixmyroadNG",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "lagos"
+       ],
+       "quote": "FixmyroadNG"
+      }
+     ],
+     "summary": "Citizens report bad roads with photos",
+     "domains": [
+      "Civic"
+     ]
+    },
+    {
+     "src": "lagos",
+     "quote": "Foodimetric",
+     "project": "Foodimetric",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "lagos"
+       ],
+       "quote": "Foodimetric"
+      }
+     ],
+     "summary": "Nutrition assessment tools",
+     "domains": [
+      "Health"
+     ]
+    },
+    {
+     "src": "lagos",
+     "quote": "Restorative Justice for Africa",
+     "project": "Restorative Justice for Africa",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "lagos"
+       ],
+       "quote": "Restorative Justice for Africa"
+      }
+     ],
+     "summary": "Data management, legal aid and reintegration support",
+     "domains": [
+      "Justice"
+     ]
+    },
+    {
+     "src": "lagos",
+     "quote": "Lawyers NowNow",
+     "project": "Lawyers NowNow",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "lagos"
+       ],
+       "quote": "Lawyers NowNow"
+      }
+     ],
+     "summary": "App linking victims with pro bono lawyers",
+     "domains": [
+      "Justice"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2024 Kano",
+   "year": 2024,
+   "start_date": "2024-09-09",
+   "end_date": "2024-09-09",
+   "state": "Kano",
+   "city": "Kano",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "src": "kano",
+   "quote": "Building on this, we hosted the 2024 Civic Tech Regional Hackathon on the 9th of September, 2024.",
+   "entries": [
+    {
+     "src": "kano",
+     "quote": "CleanUp Initiative – Kaduna",
+     "project": "CleanUp Initiative",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "kano"
+       ],
+       "quote": "CleanUp Initiative – Kaduna"
+      }
+     ],
+     "summary": "Turns plastic waste into tiles and blocks",
+     "domains": [
+      "Climate"
+     ]
+    },
+    {
+     "src": "kano",
+     "quote": "Disability Dignity – Kano",
+     "project": "Disability Dignity",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "kano"
+       ],
+       "quote": "Disability Dignity – Kano"
+      }
+     ],
+     "summary": "Against stigma toward people with disabilities",
+     "domains": [
+      "Inclusion"
+     ]
+    },
+    {
+     "src": "kano",
+     "quote": "Amplify Youth Initiative – Kaduna",
+     "project": "Amplify Youth Initiative",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "kano"
+       ],
+       "quote": "Amplify Youth Initiative – Kaduna"
+      }
+     ],
+     "summary": "Technology for access to justice",
+     "domains": [
+      "Justice"
+     ]
+    },
+    {
+     "src": "kano",
+     "quote": "MedSavr – Kaduna",
+     "project": "MedSavr",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "kano"
+       ],
+       "quote": "MedSavr – Kaduna"
+      }
+     ],
+     "summary": "Digital healthcare platform",
+     "domains": [
+      "Health"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2024 Port Harcourt",
+   "year": 2024,
+   "state": "Rivers",
+   "city": "Port Harcourt",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "participant_count": 14,
+   "src": "ph",
+   "quote": "14 innovators were selected as successful candidates for the Civic Tech Port Harcourt Regional Hackathon.",
+   "entries": [
+    {
+     "src": "ph",
+     "quote": "The Children4Climate Initiative:",
+     "project": "The Children4Climate Initiative",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "ph"
+       ],
+       "quote": "The Children4Climate Initiative:"
+      }
+     ]
+    },
+    {
+     "src": "ph",
+     "quote": "Eco-cyclers",
+     "project": "Eco-cyclers",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "ph"
+       ],
+       "quote": "Eco-cyclers"
+      }
+     ]
+    },
+    {
+     "src": "ph",
+     "quote": "Logalab.ng",
+     "project": "Logalab.ng",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "ph"
+       ],
+       "quote": "Logalab.ng"
+      }
+     ]
+    },
+    {
+     "src": "ph",
+     "quote": "Project Nanya",
+     "project": "Project Nanya",
+     "results": [
+      {
+       "type": "finalist",
+       "category": "Selected for the Civic-Tech Fellowship",
+       "src": [
+        "ph"
+       ],
+       "quote": "Project Nanya"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2024 Central (virtual)",
+   "year": 2024,
+   "format": "virtual",
+   "nigeria_link": "nigerian_hosted_online",
+   "src": "ph",
+   "quote": "The earlier regional hackathons took place in Lagos state, Kano state and Central Nigeria (held virtually)",
+   "entries": []
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "no ranks or cash prizes: selected teams entered a three-month incubation",
+  "Lagos and Port Harcourt dates",
+  "Central (virtual) selections",
+  "editions before or after 2024",
+  "Lagos post also names an Abuja hackathon; whether that is the Central virtual event"
+ ]
+}
