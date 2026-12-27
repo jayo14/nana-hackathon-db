@@ -58,6 +58,12 @@
    "authority": "independent",
    "title": "Daily Trust: Team Block X wins GTCO's HabariPay Squad Hackathon 3.0",
    "checked": "2026-12-27"
+  },
+  "s3_unilag": {
+   "url": "https://unilag.edu.ng/unilag-team-setld-emerges-2nd-place-at-gtco-squad-hackathon-3-0/",
+   "authority": "independent",
+   "title": "UNILAG: Team Setld emerges 2nd at GTCO Squad Hackathon 3.0",
+   "checked": "2026-12-27"
   }
  },
  "organisers": [
@@ -348,7 +354,8 @@
        "type": "overall",
        "rank": 2,
        "src": [
-        "s3_techeconomy"
+        "s3_techeconomy",
+        "s3_unilag"
        ],
        "quote": "Team Setld claimed second place with ₦3 million.",
        "prize": {
@@ -357,12 +364,15 @@
         "currency": "NGN",
         "state": "awarded",
         "src": [
-         "s3_techeconomy"
+         "s3_techeconomy",
+         "s3_unilag"
         ],
         "quote": "Team Setld claimed second place with ₦3 million."
        }
       }
-     ]
+     ],
+     "project": "Recivo",
+     "summary": "Voice and 3D interviews that let artisans prove their skills"
     },
     {
      "src": "s3_techeconomy",
