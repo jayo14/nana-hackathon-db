@@ -1,0 +1,2205 @@
+{
+ "id": "zura-hack",
+ "hackathon": {
+  "name": "Zura Hack",
+  "aliases": [
+   "Zura Hacks",
+   "#zurahack"
+  ],
+  "first_known_year": 2026
+ },
+ "sources": {
+  "results": {
+   "url": "https://www.zura.com.ng/hackathon/beta-edition",
+   "authority": "official",
+   "title": "Zura Hack Beta Edition results page",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Zura",
+   "role": "host",
+   "src": "results",
+   "quote": "© 2026 Zura"
+  }
+ ],
+ "editions": [
+  {
+   "label": "Beta Edition",
+   "year": 2026,
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-20",
+   "format": "virtual",
+   "nigeria_link": "nigerian_hosted_online",
+   "submission_count": 118,
+   "src": "results",
+   "quote": "7 Dec – 20 Dec 2026",
+   "entries": [
+    {
+     "src": "results",
+     "quote": "A talking debt book for Nigerian shops: log credit by voice, remind in local languages, get paid via Paystack.",
+     "project": "GbeseBook",
+     "summary": "A talking debt book for Nigerian shops: log credit by voice, remind in local languages, get paid via Paystack.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "results"
+       ],
+       "quote": "A talking debt book for Nigerian shops: log credit by voice, remind in local languages, get paid via Paystack.",
+       "prize": {
+        "kind": "cash",
+        "amount": 500,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "results"
+        ],
+        "quote": "$500"
+       }
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "WhatsApp Commerce OS: Pidgin/English order AI, HMAC-SHA512 fake-alert shield, QR receipts & instant bank payout.",
+     "project": "YoSell",
+     "summary": "WhatsApp Commerce OS: Pidgin/English order AI, HMAC-SHA512 fake-alert shield, QR receipts & instant bank payout.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "results"
+       ],
+       "quote": "WhatsApp Commerce OS: Pidgin/English order AI, HMAC-SHA512 fake-alert shield, QR receipts & instant bank payout.",
+       "prize": {
+        "kind": "cash",
+        "amount": 300,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "results"
+        ],
+        "quote": "$300"
+       }
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "InvoicePilot is a blockchain-powered freelance escrow platform that secures payments and builds trust between employers",
+     "project": "Invoice pilot",
+     "summary": "InvoicePilot is a blockchain-powered freelance escrow platform that secures payments and builds trust between employers",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "results"
+       ],
+       "quote": "InvoicePilot is a blockchain-powered freelance escrow platform that secures payments and builds trust between employers",
+       "prize": {
+        "kind": "cash",
+        "amount": 200,
+        "currency": "USD",
+        "state": "announced",
+        "src": [
+         "results"
+        ],
+        "quote": "$200"
+       }
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "SiteLedger catches when you're being billed for building materials that never arrived.",
+     "project": "Siteledger",
+     "summary": "SiteLedger catches when you're being billed for building materials that never arrived.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "SiteLedger catches when you're being billed for building materials that never arrived."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Find your street in NERC's own orders, see if you're owed compensation, and send your DisCo a ready-made complaint.",
+     "project": "WetinNERCSay",
+     "summary": "Find your street in NERC's own orders, see if you're owed compensation, and send your DisCo a ready-made complaint.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Find your street in NERC's own orders, see if you're owed compensation, and send your DisCo a ready-made complaint."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "An AI agent that checks suspicious messages against real sources and shows you the evidence before you click or pay.",
+     "project": "Second Look",
+     "summary": "An AI agent that checks suspicious messages against real sources and shows you the evidence before you click or pay.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "An AI agent that checks suspicious messages against real sources and shows you the evidence before you click or pay."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "The ajo book that can't be quietly edited: AI reads your receipts, both sides confirm, and the record is sealed.",
+     "project": "Iwe",
+     "summary": "The ajo book that can't be quietly edited: AI reads your receipts, both sides confirm, and the record is sealed.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "The ajo book that can't be quietly edited: AI reads your receipts, both sides confirm, and the record is sealed."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Checks every charge on a Nigerian bank statement against the CBN rule of its day and writes the complaint.",
+     "project": "Owo Back",
+     "summary": "Checks every charge on a Nigerian bank statement against the CBN rule of its day and writes the complaint.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Checks every charge on a Nigerian bank statement against the CBN rule of its day and writes the complaint."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "An AI agent that spots medicine shortages and expiries across clinics, and moves stock before anyone runs out",
+     "project": "StockTrack",
+     "summary": "An AI agent that spots medicine shortages and expiries across clinics, and moves stock before anyone runs out",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "An AI agent that spots medicine shortages and expiries across clinics, and moves stock before anyone runs out"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "An AI voice agent that politely calls late-paying customers and recovers money within the vendor's own rules.",
+     "project": "Kolocall",
+     "summary": "An AI voice agent that politely calls late-paying customers and recovers money within the vendor's own rules.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "An AI voice agent that politely calls late-paying customers and recovers money within the vendor's own rules."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "LightProof turns any laptop or phone on charge into a power sensor to check Nigeria's 20-hour Band A promise.",
+     "project": "LightProof",
+     "summary": "LightProof turns any laptop or phone on charge into a power sensor to check Nigeria's 20-hour Band A promise.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "LightProof turns any laptop or phone on charge into a power sensor to check Nigeria's 20-hour Band A promise."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Turning mathematical graphs into sound and 3D-printable tactile models for blind and low-vision learners.",
+     "project": "GraphSense",
+     "summary": "Turning mathematical graphs into sound and 3D-printable tactile models for blind and low-vision learners.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Turning mathematical graphs into sound and 3D-printable tactile models for blind and low-vision learners."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Ajo where nobody holds the pot: members pay the collector directly, both sides tick it, every phone checks the record.",
+     "project": "Gbangba",
+     "summary": "Ajo where nobody holds the pot: members pay the collector directly, both sides tick it, every phone checks the record.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Ajo where nobody holds the pot: members pay the collector directly, both sides tick it, every phone checks the record."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Yege finds the topics that will raise your JAMB score, then lets your whole class race on them from one WhatsApp link.",
+     "project": "Yege",
+     "summary": "Yege finds the topics that will raise your JAMB score, then lets your whole class race on them from one WhatsApp link.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Yege finds the topics that will raise your JAMB score, then lets your whole class race on them from one WhatsApp link."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Pays contractors on verified evidence, not certificates, so Nigeria's public projects get built, not abandoned",
+     "project": "FieldProof",
+     "summary": "Pays contractors on verified evidence, not certificates, so Nigeria's public projects get built, not abandoned",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Pays contractors on verified evidence, not certificates, so Nigeria's public projects get built, not abandoned"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A Pidgin-speaking AI credit book for market traders: say what you sold, confirm the slip, see who owes you.",
+     "project": "OwoBook",
+     "summary": "A Pidgin-speaking AI credit book for market traders: say what you sold, confirm the slip, see who owes you.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A Pidgin-speaking AI credit book for market traders: say what you sold, confirm the slip, see who owes you."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "It reads the 30-digit ID on a Nigerian transfer receipt and writes the complaint when your bank misses its deadline.",
+     "project": "Debited",
+     "summary": "It reads the 30-digit ID on a Nigerian transfer receipt and writes the complaint when your bank misses its deadline.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "It reads the 30-digit ID on a Nigerian transfer receipt and writes the complaint when your bank misses its deadline."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "AI stock-keeper on Telegram that shows Nigerian shop owners the money lost between shelf and till",
+     "project": "StockBook",
+     "summary": "AI stock-keeper on Telegram that shows Nigerian shop owners the money lost between shelf and till",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "AI stock-keeper on Telegram that shows Nigerian shop owners the money lost between shelf and till"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "One voice note in Yorùbá, Hausa, Igbo, Pidgin or English. Ọjà negotiates with every buyer and closes the best deal.",
+     "project": "Oja",
+     "summary": "One voice note in Yorùbá, Hausa, Igbo, Pidgin or English. Ọjà negotiates with every buyer and closes the best deal.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "One voice note in Yorùbá, Hausa, Igbo, Pidgin or English. Ọjà negotiates with every buyer and closes the best deal."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Prova proves who handled exam papers, so questions cannot leak quietly.",
+     "project": "Prova — WhatsApp Chain-of-Custody for Exam Documents",
+     "summary": "Prova proves who handled exam papers, so questions cannot leak quietly.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Prova proves who handled exam papers, so questions cannot leak quietly."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Multilingual AI symptom triage for Nigeria with red-flag safety guards, audio advice, doctor summary cards & clinic map.",
+     "project": "TriageNG",
+     "summary": "Multilingual AI symptom triage for Nigeria with red-flag safety guards, audio advice, doctor summary cards & clinic map.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Multilingual AI symptom triage for Nigeria with red-flag safety guards, audio advice, doctor summary cards & clinic map."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Check your UTME subjects, O'level grades and score against a course's published rules before JAMB registration closes.",
+     "project": "SeatDey",
+     "summary": "Check your UTME subjects, O'level grades and score against a course's published rules before JAMB registration closes.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Check your UTME subjects, O'level grades and score against a course's published rules before JAMB registration closes."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Check your bank statement's fees against CBN's 2026 charge rules and get a ready complaint letter.",
+     "project": "Mychange",
+     "summary": "Check your bank statement's fees against CBN's 2026 charge rules and get a ready complaint letter.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Check your bank statement's fees against CBN's 2026 charge rules and get a ready complaint letter."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Live, Ed25519-signed crypto-to-Naira payment receipts that stop fake bank alerts with zero merchant signup.",
+     "project": "Piike Proof",
+     "summary": "Live, Ed25519-signed crypto-to-Naira payment receipts that stop fake bank alerts with zero merchant signup.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Live, Ed25519-signed crypto-to-Naira payment receipts that stop fake bank alerts with zero merchant signup."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Your solar quote promises 24/7 light. SunAudit simulates your night and shows the exact minute the power dies.",
+     "project": "SunAudit",
+     "summary": "Your solar quote promises 24/7 light. SunAudit simulates your night and shows the exact minute the power dies.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Your solar quote promises 24/7 light. SunAudit simulates your night and shows the exact minute the power dies."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Calculate your Nigerian flight refund or 25% compensation under NCAA Part 19 and get a ready-to-send claim letter.",
+     "project": "TarmacDue",
+     "summary": "Calculate your Nigerian flight refund or 25% compensation under NCAA Part 19 and get a ready-to-send claim letter.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Calculate your Nigerian flight refund or 25% compensation under NCAA Part 19 and get a ready-to-send claim letter."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A trip assistant for disabled people getting around Lagos that says when it does not know.",
+     "project": "Opsis",
+     "summary": "A trip assistant for disabled people getting around Lagos that says when it does not know.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A trip assistant for disabled people getting around Lagos that says when it does not know."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Spoken medicine cards in Igbo, Hausa, Yorùbá, Pidgin & English with dose reminders—no app or account needed.",
+     "project": "PharmHub",
+     "summary": "Spoken medicine cards in Igbo, Hausa, Yorùbá, Pidgin & English with dose reminders—no app or account needed.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Spoken medicine cards in Igbo, Hausa, Yorùbá, Pidgin & English with dose reminders—no app or account needed."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A buying agent for one street of households: everyone names a cap, and the lot can't lock until every cap fits.",
+     "project": "BulkPadi",
+     "summary": "A buying agent for one street of households: everyone names a cap, and the lot can't lock until every cap fits.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A buying agent for one street of households: everyone names a cap, and the lot can't lock until every cap fits."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "One swap link for any gadget seller. Customers get a fixed naira top-up in 8 taps, no DM back and forth.",
+     "project": "SwapDesk",
+     "summary": "One swap link for any gadget seller. Customers get a fixed naira top-up in 8 taps, no DM back and forth.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "One swap link for any gadget seller. Customers get a fixed naira top-up in 8 taps, no DM back and forth."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Match every payment to the right invoice and see why. AI-assisted books for small businesses; you confirm every change.",
+     "project": "Ledgerpilot AI",
+     "summary": "Match every payment to the right invoice and see why. AI-assisted books for small businesses; you confirm every change.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Match every payment to the right invoice and see why. AI-assisted books for small businesses; you confirm every change."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Upload a Nigerian bank statement and see which money the 2026 tax law actually counts as income, and what you owe.",
+     "project": "WetinIOwe",
+     "summary": "Upload a Nigerian bank statement and see which money the 2026 tax law actually counts as income, and what you owe.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Upload a Nigerian bank statement and see which money the 2026 tax law actually counts as income, and what you owe."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Audit Nigerian power bills against NERC caps, track 20h Band A supply, hear 5 languages & export PDF dispute packs.",
+     "project": "BandWatch AI",
+     "summary": "Audit Nigerian power bills against NERC caps, track 20h Band A supply, hear 5 languages & export PDF dispute packs.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Audit Nigerian power bills against NERC caps, track 20h Band A supply, hear 5 languages & export PDF dispute packs."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Asset cover for market traders: ajo that pays when the machine breaks, not when your turn comes.",
+     "project": "Témi",
+     "summary": "Asset cover for market traders: ajo that pays when the machine breaks, not when your turn comes.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Asset cover for market traders: ajo that pays when the machine breaks, not when your turn comes."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Proad is an AI-assisted PCB design agent that turns a plain-English brief into a routed, KiCad-verified board you can in",
+     "project": "Proad",
+     "summary": "Proad is an AI-assisted PCB design agent that turns a plain-English brief into a routed, KiCad-verified board you can in",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Proad is an AI-assisted PCB design agent that turns a plain-English brief into a routed, KiCad-verified board you can in"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "LandLens decodes land documents and flags fraud before you pay.",
+     "project": "Landlens",
+     "summary": "LandLens decodes land documents and flags fraud before you pay.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "LandLens decodes land documents and flags fraud before you pay."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Voice-and-photo crop triage for smallholder farmers in local languages, with human escalation.",
+     "project": "AgroSense",
+     "summary": "Voice-and-photo crop triage for smallholder farmers in local languages, with human escalation.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Voice-and-photo crop triage for smallholder farmers in local languages, with human escalation."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Turn a chat or voice note into a protected Paystack payment: the seller is paid when the buyer confirms.",
+     "project": "SafeAm",
+     "summary": "Turn a chat or voice note into a protected Paystack payment: the seller is paid when the buyer confirms.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Turn a chat or voice note into a protected Paystack payment: the seller is paid when the buyer confirms."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A voice-first AI bookkeeping agent that tells Nigerian traders, every day, whether they actually made money.",
+     "project": "TraderBook",
+     "summary": "A voice-first AI bookkeeping agent that tells Nigerian traders, every day, whether they actually made money.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A voice-first AI bookkeeping agent that tells Nigerian traders, every day, whether they actually made money."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Stockpile is a voice-first smart shop manager and AI financial ledger built for informal Nigerian market traders.",
+     "project": "Stockpile",
+     "summary": "Stockpile is a voice-first smart shop manager and AI financial ledger built for informal Nigerian market traders.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Stockpile is a voice-first smart shop manager and AI financial ledger built for informal Nigerian market traders."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Before you travel, Check if a Chikun LGA clinic has your medicine and how recently that was reported before you travel",
+     "project": "Salif",
+     "summary": "Before you travel, Check if a Chikun LGA clinic has your medicine and how recently that was reported before you travel",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Before you travel, Check if a Chikun LGA clinic has your medicine and how recently that was reported before you travel"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Open Zeello on a used phone or laptop and it tells you if it's genuine before you buy.",
+     "project": "Zeello",
+     "summary": "Open Zeello on a used phone or laptop and it tells you if it's genuine before you buy.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Open Zeello on a used phone or laptop and it tells you if it's genuine before you buy."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Helping Deaf Nigerians and POS agents negotiate fees and communicate withdrawal issues without speech.",
+     "project": "SilentPay",
+     "summary": "Helping Deaf Nigerians and POS agents negotiate fees and communicate withdrawal issues without speech.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Helping Deaf Nigerians and POS agents negotiate fees and communicate withdrawal issues without speech."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Personal AI career agent on Telegram and WhatsApp: it finds real jobs, writes applications and coaches interviews.",
+     "project": "lucie",
+     "summary": "Personal AI career agent on Telegram and WhatsApp: it finds real jobs, writes applications and coaches interviews.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Personal AI career agent on Telegram and WhatsApp: it finds real jobs, writes applications and coaches interviews."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "One decision card for a ship in a security crisis: five options, fuel-checked, costed, released only on two approvals.",
+     "project": "Shipping Disruption Agent",
+     "summary": "One decision card for a ship in a security crisis: five options, fuel-checked, costed, released only on two approvals.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "One decision card for a ship in a security crisis: five options, fuel-checked, costed, released only on two approvals."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Helping Nigerian air passengers understand their rights and take action when flights are delayed or cancelled.",
+     "project": "Gateside",
+     "summary": "Helping Nigerian air passengers understand their rights and take action when flights are delayed or cancelled.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Helping Nigerian air passengers understand their rights and take action when flights are delayed or cancelled."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Proof layer for Nigerian social sellers: turn chats into deal links and match screenshots against real bank alerts.",
+     "project": "Confirmd",
+     "summary": "Proof layer for Nigerian social sellers: turn chats into deal links and match screenshots against real bank alerts.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Proof layer for Nigerian social sellers: turn chats into deal links and match screenshots against real bank alerts."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A voice study buddy that watches lectures with you, tracks what you actually know, and quizzes you till it sticks.",
+     "project": "Milo",
+     "summary": "A voice study buddy that watches lectures with you, tracks what you actually know, and quizzes you till it sticks.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A voice study buddy that watches lectures with you, tracks what you actually know, and quizzes you till it sticks."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Students get paid in stablecoin and cash out to local money without their bank account freezing.",
+     "project": "Hulli",
+     "summary": "Students get paid in stablecoin and cash out to local money without their bank account freezing.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Students get paid in stablecoin and cash out to local money without their bank account freezing."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Milestone payments that settle only when proof is consumed on-chain",
+     "project": "ProofRail",
+     "summary": "Milestone payments that settle only when proof is consumed on-chain",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Milestone payments that settle only when proof is consumed on-chain"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Offline-first medical vault, drug safety checker, 3-stage emergency alarm, and revocable QR clinic pass.",
+     "project": "PulsePass (MedPass & PulseGuard)",
+     "summary": "Offline-first medical vault, drug safety checker, 3-stage emergency alarm, and revocable QR clinic pass.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Offline-first medical vault, drug safety checker, 3-stage emergency alarm, and revocable QR clinic pass."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "AI-powered engineering textbooks brought to life through interactive animations, 3D models, AR and voice tutoring.",
+     "project": "Unfold :) Your Engineering Study Buddy",
+     "summary": "AI-powered engineering textbooks brought to life through interactive animations, 3D models, AR and voice tutoring.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "AI-powered engineering textbooks brought to life through interactive animations, 3D models, AR and voice tutoring."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "An interactive 12-month relocation survival simulator that stress-tests whether your Naira savings can actually survive.",
+     "project": "JapaSim",
+     "summary": "An interactive 12-month relocation survival simulator that stress-tests whether your Naira savings can actually survive.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "An interactive 12-month relocation survival simulator that stress-tests whether your Naira savings can actually survive."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "AI agent that investigates why a Solana token moved, so traders see the evidence before they buy the pump.",
+     "project": "The Crypto Black Box",
+     "summary": "AI agent that investigates why a Solana token moved, so traders see the evidence before they buy the pump.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "AI agent that investigates why a Solana token moved, so traders see the evidence before they buy the pump."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Plain-English Solana fintech for global freelancers: local-fiat Blinks invoices, verified US stocks, and token safety.",
+     "project": "Sapa",
+     "summary": "Plain-English Solana fintech for global freelancers: local-fiat Blinks invoices, verified US stocks, and token safety.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Plain-English Solana fintech for global freelancers: local-fiat Blinks invoices, verified US stocks, and token safety."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Kobira helps small businesses track orders, payments and expenses in everyday language, even offline.",
+     "project": "Kobira",
+     "summary": "Kobira helps small businesses track orders, payments and expenses in everyday language, even offline.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Kobira helps small businesses track orders, payments and expenses in everyday language, even offline."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Snap a product photo, get a ready-to-post WhatsApp Status image + AI caption in 5 Nigerian languages.",
+     "project": "PostPadi",
+     "summary": "Snap a product photo, get a ready-to-post WhatsApp Status image + AI caption in 5 Nigerian languages.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Snap a product photo, get a ready-to-post WhatsApp Status image + AI caption in 5 Nigerian languages."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "One link to invoice clients, take any payment, and hold the money in escrow until the work is delivered.",
+     "project": "InvoiceLink",
+     "summary": "One link to invoice clients, take any payment, and hold the money in escrow until the work is delivered.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "One link to invoice clients, take any payment, and hold the money in escrow until the work is delivered."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Sabisee is an AI-powered visual assistant that turns a smartphone camera into eyes for people who are blind or visually",
+     "project": "SabiSee AI",
+     "summary": "Sabisee is an AI-powered visual assistant that turns a smartphone camera into eyes for people who are blind or visually",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Sabisee is an AI-powered visual assistant that turns a smartphone camera into eyes for people who are blind or visually"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Your Ajo, with receipts. Tamper-evident SHA-256 hash-chained communal savings ledger for trusted African markets.",
+     "project": "kolo",
+     "summary": "Your Ajo, with receipts. Tamper-evident SHA-256 hash-chained communal savings ledger for trusted African markets.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Your Ajo, with receipts. Tamper-evident SHA-256 hash-chained communal savings ledger for trusted African markets."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Nigerian businesses sell through WhatsApp, Instagram, TikTok and SMS, so their chats, stock, payments and records end up",
+     "project": "Marche",
+     "summary": "Nigerian businesses sell through WhatsApp, Instagram, TikTok and SMS, so their chats, stock, payments and records end up",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Nigerian businesses sell through WhatsApp, Instagram, TikTok and SMS, so their chats, stock, payments and records end up"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Inka turns a sentence into an invoice draft and keeps reminders ready, without ever emailing your client.",
+     "project": "Inka",
+     "summary": "Inka turns a sentence into an invoice draft and keeps reminders ready, without ever emailing your client.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Inka turns a sentence into an invoice draft and keeps reminders ready, without ever emailing your client."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Invoices for Instagram & WhatsApp sellers: one-message bills, part payments, reminders and stamped receipts.",
+     "project": "BalanceMe",
+     "summary": "Invoices for Instagram & WhatsApp sellers: one-message bills, part payments, reminders and stamped receipts.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Invoices for Instagram & WhatsApp sellers: one-message bills, part payments, reminders and stamped receipts."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "MARGIN helps small businesses estimate what they can spend today while protecting tomorrow's bills and savings.",
+     "project": "MARGIN",
+     "summary": "MARGIN helps small businesses estimate what they can spend today while protecting tomorrow's bills and savings.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "MARGIN helps small businesses estimate what they can spend today while protecting tomorrow's bills and savings."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Multilingual triage & routine-care grouping for Nigerian PHCs: urgent care first, shorter lines, no app needed.",
+     "project": "Clearline",
+     "summary": "Multilingual triage & routine-care grouping for Nigerian PHCs: urgent care first, shorter lines, no app needed.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Multilingual triage & routine-care grouping for Nigerian PHCs: urgent care first, shorter lines, no app needed."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "On-device scam checker: paste a link, username or message, get a 0–100 risk score with every reason.",
+     "project": "SabiScam",
+     "summary": "On-device scam checker: paste a link, username or message, get a 0–100 risk score with every reason.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "On-device scam checker: paste a link, username or message, get a 0–100 risk score with every reason."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Paste a suspicious mobile-money message; get a 0–100 risk score, explained signals, and the safest next step. Offline, $",
+     "project": "SaringDana — Scam Shield for Mobile Money",
+     "summary": "Paste a suspicious mobile-money message; get a 0–100 risk score, explained signals, and the safest next step. Offline, $",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Paste a suspicious mobile-money message; get a 0–100 risk score, explained signals, and the safest next step. Offline, $"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Rescue kit for the first hour after a WhatsApp hack, bank scam or SIM swap: steps, warnings and an incident report.",
+     "project": "FirstHour",
+     "summary": "Rescue kit for the first hour after a WhatsApp hack, bank scam or SIM swap: steps, warnings and an incident report.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Rescue kit for the first hour after a WhatsApp hack, bank scam or SIM swap: steps, warnings and an incident report."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Your first line of defence when money goes wrong: catch fake alerts, get paid safely, recover wrong transfers and scams.",
+     "project": "FirstHour (no. 69)",
+     "summary": "Your first line of defence when money goes wrong: catch fake alerts, get paid safely, recover wrong transfers and scams.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Your first line of defence when money goes wrong: catch fake alerts, get paid safely, recover wrong transfers and scams."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Paycheck stamps a Celo or Base payment PAID only when the official token reached the address I typed.",
+     "project": "Paycheck",
+     "summary": "Paycheck stamps a Celo or Base payment PAID only when the official token reached the address I typed.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Paycheck stamps a Celo or Base payment PAID only when the official token reached the address I typed."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A treasury AI agent that pays your business bills inside your rules and asks you first when something looks off",
+     "project": "Countersign",
+     "summary": "A treasury AI agent that pays your business bills inside your rules and asks you first when something looks off",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A treasury AI agent that pays your business bills inside your rules and asks you first when something looks off"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "The overnight payments agent that can't be conned.",
+     "project": "NightClerk",
+     "summary": "The overnight payments agent that can't be conned.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "The overnight payments agent that can't be conned."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "MANDATE AI is the trust and control plane for autonomous AI agents. It authenticates agents, evaluates tool requests aga",
+     "project": "MANDATE AI",
+     "summary": "MANDATE AI is the trust and control plane for autonomous AI agents. It authenticates agents, evaluates tool requests aga",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "MANDATE AI is the trust and control plane for autonomous AI agents. It authenticates agents, evaluates tool requests aga"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "An Agentic and MCP based Email Coordinator for Cross-Time-Zone Meetings",
+     "project": "Copyhold",
+     "summary": "An Agentic and MCP based Email Coordinator for Cross-Time-Zone Meetings",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "An Agentic and MCP based Email Coordinator for Cross-Time-Zone Meetings"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "AI voice, audio & USSD harvest intake with instant buyer escrow and a shock-relief pool for smallholder farmers.",
+     "project": "HarvestClear",
+     "summary": "AI voice, audio & USSD harvest intake with instant buyer escrow and a shock-relief pool for smallholder farmers.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "AI voice, audio & USSD harvest intake with instant buyer escrow and a shock-relief pool for smallholder farmers."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Say your sales in Yoruba or Pidgin and your phone keeps the book. Works fully offline.",
+     "project": "OjaBook",
+     "summary": "Say your sales in Yoruba or Pidgin and your phone keeps the book. Works fully offline.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Say your sales in Yoruba or Pidgin and your phone keeps the book. Works fully offline."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Community-powered electricity outage reporting and reliability tracking for Nigerian neighbourhoods.",
+     "project": "GridReceipt",
+     "summary": "Community-powered electricity outage reporting and reliability tracking for Nigerian neighbourhoods.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Community-powered electricity outage reporting and reliability tracking for Nigerian neighbourhoods."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Upload class notes, learn one idea at a time, then get exam answers marked point by point from your own notes.",
+     "project": "FullMarks",
+     "summary": "Upload class notes, learn one idea at a time, then get exam answers marked point by point from your own notes.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Upload class notes, learn one idea at a time, then get exam answers marked point by point from your own notes."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A health passport on your phone that warns you before you pay to repeat a test you already have.",
+     "project": "Carry",
+     "summary": "A health passport on your phone that warns you before you pay to repeat a test you already have.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A health passport on your phone that warns you before you pay to repeat a test you already have."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "FloodSabi shows people across Nigeria their flood and heat risk for the next 7 days, and what to do about it",
+     "project": "FLOOD SABI",
+     "summary": "FloodSabi shows people across Nigeria their flood and heat risk for the next 7 days, and what to do about it",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "FloodSabi shows people across Nigeria their flood and heat risk for the next 7 days, and what to do about it"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "AI-assisted incident response for people affected by SIM swaps and digital identity compromise.",
+     "project": "SIMSwap SOS",
+     "summary": "AI-assisted incident response for people affected by SIM swaps and digital identity compromise.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "AI-assisted incident response for people affected by SIM swaps and digital identity compromise."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Compare payment fees, FX and settlement estimates to see how much your business actually receives.",
+     "project": "PayPath",
+     "summary": "Compare payment fees, FX and settlement estimates to see how much your business actually receives.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Compare payment fees, FX and settlement estimates to see how much your business actually receives."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A Fiber-powered digital storefront that verifies payments before unlocking digital downloads.",
+     "project": "DropPay",
+     "summary": "A Fiber-powered digital storefront that verifies payments before unlocking digital downloads.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A Fiber-powered digital storefront that verifies payments before unlocking digital downloads."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "AsoPay simplifies aso-ebi payments, guest orders, and fabric distribution for events.",
+     "project": "Asopay",
+     "summary": "AsoPay simplifies aso-ebi payments, guest orders, and fabric distribution for events.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "AsoPay simplifies aso-ebi payments, guest orders, and fabric distribution for events."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Free study app for students: AI tutor, JAMB/WAEC/NECO practice, flashcards, study rooms, and offline mode.",
+     "project": "Study Mate",
+     "summary": "Free study app for students: AI tutor, JAMB/WAEC/NECO practice, flashcards, study rooms, and offline mode.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Free study app for students: AI tutor, JAMB/WAEC/NECO practice, flashcards, study rooms, and offline mode."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "The shop book on your phone",
+     "project": "Lejja",
+     "summary": "The shop book on your phone",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "The shop book on your phone"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A shared prepaid meter's money pot: every flat pays its fair share, and when it's full it buys the token itself.",
+     "project": "Light-contri",
+     "summary": "A shared prepaid meter's money pot: every flat pays its fair share, and when it's full it buys the token itself.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A shared prepaid meter's money pot: every flat pays its fair share, and when it's full it buys the token itself."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Blocks prompt injection and masks BVN, NIN, OTP and card numbers before AI agents can leak them",
+     "project": "NoLeak",
+     "summary": "Blocks prompt injection and masks BVN, NIN, OTP and card numbers before AI agents can leak them",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Blocks prompt injection and masks BVN, NIN, OTP and card numbers before AI agents can leak them"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Tells a freelancer whether the deposit covers the money they have to spend before they can start.",
+     "project": "Deposit Check",
+     "summary": "Tells a freelancer whether the deposit covers the money they have to spend before they can start.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Tells a freelancer whether the deposit covers the money they have to spend before they can start."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Ajo with guaranteed turns, backed by vouching.",
+     "project": "Orbita",
+     "summary": "Ajo with guaranteed turns, backed by vouching.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Ajo with guaranteed turns, backed by vouching."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "TallyPay simplifies campus transport payments with accurate fares and secure QR-based boarding verification.",
+     "project": "Tallypay",
+     "summary": "TallyPay simplifies campus transport payments with accurate fares and secure QR-based boarding verification.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "TallyPay simplifies campus transport payments with accurate fares and secure QR-based boarding verification."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "PayEven is an AI financial assistant that helps people manage bills, subscriptions, budgets and crypto in one place.",
+     "project": "PayEven",
+     "summary": "PayEven is an AI financial assistant that helps people manage bills, subscriptions, budgets and crypto in one place.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "PayEven is an AI financial assistant that helps people manage bills, subscriptions, budgets and crypto in one place."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Voice-powered bookkeeping that helps Nigerian market traders track sales, inventory, expenses and customer debts using e",
+     "project": "TradeSabi",
+     "summary": "Voice-powered bookkeeping that helps Nigerian market traders track sales, inventory, expenses and customer debts using e",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Voice-powered bookkeeping that helps Nigerian market traders track sales, inventory, expenses and customer debts using e"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A trusted marketplace connecting customers with skilled artisans across Nigeria.",
+     "project": "Fixure",
+     "summary": "A trusted marketplace connecting customers with skilled artisans across Nigeria.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A trusted marketplace connecting customers with skilled artisans across Nigeria."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A smart platform for faster clinic queues and easier healthcare access.",
+     "project": "CareFlow",
+     "summary": "A smart platform for faster clinic queues and easier healthcare access.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A smart platform for faster clinic queues and easier healthcare access."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "LManage is an AI-powered business management platform that helps small businesses track customer debts, supplier payable",
+     "project": "LManage",
+     "summary": "LManage is an AI-powered business management platform that helps small businesses track customer debts, supplier payable",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "LManage is an AI-powered business management platform that helps small businesses track customer debts, supplier payable"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Smart student wallet with payday spending caps, broke countdown alerts, cost-cutting reviews & PDF reports",
+     "project": "CampusPulse",
+     "summary": "Smart student wallet with payday spending caps, broke countdown alerts, cost-cutting reviews & PDF reports",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Smart student wallet with payday spending caps, broke countdown alerts, cost-cutting reviews & PDF reports"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Academic verification for students and researchers.",
+     "project": "ThesisLens",
+     "summary": "Academic verification for students and researchers.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Academic verification for students and researchers."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Afrisabi is a free, map-first library for discovering African research by country and topic, no sign-up or paywalls.",
+     "project": "Afrisabi",
+     "summary": "Afrisabi is a free, map-first library for discovering African research by country and topic, no sign-up or paywalls.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Afrisabi is a free, map-first library for discovering African research by country and topic, no sign-up or paywalls."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Transparent ajo/esusu tracker with a shared read-only record, offline-first, no money moves.",
+     "project": "Ajo Circle",
+     "summary": "Transparent ajo/esusu tracker with a shared read-only record, offline-first, no money moves.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Transparent ajo/esusu tracker with a shared read-only record, offline-first, no money moves."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Relay: spend money before it lands. Access verifiable income (salary, transfers) that hasn't settled yet.",
+     "project": "relay",
+     "summary": "Relay: spend money before it lands. Access verifiable income (salary, transfers) that hasn't settled yet.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Relay: spend money before it lands. Access verifiable income (salary, transfers) that hasn't settled yet."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Helping small retailers protect their working capital against inflation through intelligent pricing and resto",
+     "project": "CostLens",
+     "summary": "Helping small retailers protect their working capital against inflation through intelligent pricing and resto",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Helping small retailers protect their working capital against inflation through intelligent pricing and resto"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Connecting available resources with communities that need support.",
+     "project": "CommonGround",
+     "summary": "Connecting available resources with communities that need support.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Connecting available resources with communities that need support."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "ProFund connects verified Nigerian student researchers with the funding, data, e.t.c needed to finish promising projects",
+     "project": "ProFund",
+     "summary": "ProFund connects verified Nigerian student researchers with the funding, data, e.t.c needed to finish promising projects",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "ProFund connects verified Nigerian student researchers with the funding, data, e.t.c needed to finish promising projects"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Pryzz is a real-time price oracle that scans live prices and guides you to the cheapest verified store nearby. Never ove",
+     "project": "Pryzz",
+     "summary": "Pryzz is a real-time price oracle that scans live prices and guides you to the cheapest verified store nearby. Never ove",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Pryzz is a real-time price oracle that scans live prices and guides you to the cheapest verified store nearby. Never ove"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Integrated Digital Agricultural Ecosystem",
+     "project": "Agromoni",
+     "summary": "Integrated Digital Agricultural Ecosystem",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Integrated Digital Agricultural Ecosystem"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "PitchReel turns a public GitHub repository and live website into an evidence-led, narrated product demo.",
+     "project": "PitchReel",
+     "summary": "PitchReel turns a public GitHub repository and live website into an evidence-led, narrated product demo.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "PitchReel turns a public GitHub repository and live website into an evidence-led, narrated product demo."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Verifiable lab results, no more fake results.",
+     "project": "Labverify 2.0",
+     "summary": "Verifiable lab results, no more fake results.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Verifiable lab results, no more fake results."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Fintech and payments",
+     "project": "KoboTax (NRS Shield)",
+     "summary": "Fintech and payments",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Fintech and payments"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Penjaga anggaran untuk agen AI — memeriksa pengeluaran sebelum agen membayar.",
+     "project": "SpendGuard Agent",
+     "summary": "Penjaga anggaran untuk agen AI — memeriksa pengeluaran sebelum agen membayar.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Penjaga anggaran untuk agen AI — memeriksa pengeluaran sebelum agen membayar."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Kredo is a multilingual Telegram bot that sits on top of your existing bank: connect your account, send text, Pidgin, a",
+     "project": "Kredo",
+     "summary": "Kredo is a multilingual Telegram bot that sits on top of your existing bank: connect your account, send text, Pidgin, a",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Kredo is a multilingual Telegram bot that sits on top of your existing bank: connect your account, send text, Pidgin, a"
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Freelancers build client apps with AI. FORGE tests them like real users and gives the client one link with proof.",
+     "project": "Forge AI",
+     "summary": "Freelancers build client apps with AI. FORGE tests them like real users and gives the client one link with proof.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Freelancers build client apps with AI. FORGE tests them like real users and gives the client one link with proof."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A universal payment platform connecting personal and business finances through seamless, cross-border payments.",
+     "project": "PAYBRIDGE",
+     "summary": "A universal payment platform connecting personal and business finances through seamless, cross-border payments.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A universal payment platform connecting personal and business finances through seamless, cross-border payments."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "use-less is a startup project built around one simple idea: helping nigerians spend less money when shopping.",
+     "project": "use-less",
+     "summary": "use-less is a startup project built around one simple idea: helping nigerians spend less money when shopping.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "use-less is a startup project built around one simple idea: helping nigerians spend less money when shopping."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "illuminate the unanswered for solutions to problems and share ideas for innovation for the betterment of humanity.",
+     "project": "Medlite",
+     "summary": "illuminate the unanswered for solutions to problems and share ideas for innovation for the betterment of humanity.",
+     "domains": [
+      "Social impact"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "illuminate the unanswered for solutions to problems and share ideas for innovation for the betterment of humanity."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "Snap a solar quote, say what your house runs, and see if it will carry your home before you pay.",
+     "project": "FitCarry",
+     "summary": "Snap a solar quote, say what your house runs, and see if it will carry your home before you pay.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "Snap a solar quote, say what your house runs, and see if it will carry your home before you pay."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "MyBuddi is an AI-powered student platform combining academic support, productivity tools and mental wellbeing care.",
+     "project": "MyBuddi",
+     "summary": "MyBuddi is an AI-powered student platform combining academic support, productivity tools and mental wellbeing care.",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "MyBuddi is an AI-powered student platform combining academic support, productivity tools and mental wellbeing care."
+      }
+     ]
+    },
+    {
+     "src": "results",
+     "quote": "A shared payment pot for Nigerian creative teams: one client payment, everyone paid per milestone.",
+     "project": "Splitpot",
+     "summary": "A shared payment pot for Nigerian creative teams: one client payment, everyone paid per milestone.",
+     "domains": [
+      "Fintech and payments"
+     ],
+     "results": [
+      {
+       "type": "participant",
+       "src": [
+        "results"
+       ],
+       "quote": "A shared payment pot for Nigerian creative teams: one client payment, everyone paid per milestone."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "whether the numbered list below 3rd place is a ranking: the page names only 1st to 3rd as winners and numbers the rest without saying",
+  "judges and scores",
+  "team names are kept out of this public file"
+ ]
+}
