@@ -6,3 +6,4 @@ __pycache__/
 .ruff_cache/
 celerybeat-schedule*
 data/pilot/people.json
+data/collection/people.json

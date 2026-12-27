@@ -25,7 +25,8 @@ restart; a job lost that way stays `queued` and can be re-run with
    - `NHI_X_BEARER_TOKEN`: from [console.x.com](https://console.x.com), with pay-per-use credits.
 
 Migrations run before each deploy. The first deploy also loads the reference events in
-`data/pilot` as unpublished candidates, and publishes the researched winners in `data/research`.
+`data/pilot` and the collected events in `data/collection` as unpublished candidates, and publishes
+the researched winners in `data/research`.
 The API is healthy when `/health/ready` answers.
 
 ## 2. Publish the reference events

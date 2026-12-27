@@ -1,9 +1,10 @@
-"""Read the hand-researched reference files under data/pilot."""
+"""Read the hand-researched event files under data/pilot and data/collection."""
 
 import json
 from pathlib import Path
 
 DEFAULT_DIR = Path(__file__).resolve().parents[2] / "data" / "pilot"
+COLLECTION_DIR = DEFAULT_DIR.parent / "collection"
 
 
 def load_events(directory: Path = DEFAULT_DIR) -> list[dict]:
