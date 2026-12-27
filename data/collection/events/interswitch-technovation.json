@@ -1,0 +1,423 @@
+{
+ "id": "interswitch-technovation",
+ "hackathon": {
+  "name": "Interswitch Technovation",
+  "aliases": [
+   "Technovation Hackathon",
+   "Interswitch Technovation Hackathon"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2023
+ },
+ "sources": {
+  "t2_interswitch": {
+   "url": "https://interswitchgroup.com/interswitchs-technovation-2-0-hackathon-ends-on-a-high-note",
+   "authority": "official",
+   "title": "Interswitch: Technovation 2.0 hackathon ends on a high note",
+   "checked": "2026-12-27"
+  },
+  "t2_thisday": {
+   "url": "https://www.thisdaylive.com/2023/07/12/interswitch-fosters-innovation-with-technovation-competition/",
+   "authority": "independent",
+   "title": "ThisDay: Interswitch fosters innovation with Technovation competition",
+   "checked": "2026-12-27"
+  },
+  "t3_interswitch": {
+   "url": "https://interswitchgroup.com/news/interswitch-technovation-hackathon-2024-fueling-innovation-for-a-better",
+   "authority": "official",
+   "title": "Interswitch: Technovation Hackathon 2024",
+   "checked": "2026-12-27"
+  },
+  "t4_interswitch": {
+   "url": "https://interswitchgroup.com/news/newsletters/details/interswitch-awards-ngn10-million-to-winners-of-technovation-4-0-hackathon",
+   "authority": "official",
+   "title": "Interswitch: NGN10 million to winners of Technovation 4.0",
+   "checked": "2026-12-27"
+  },
+  "t4_businesspost": {
+   "url": "https://businesspost.ng/technology/interswitch-technovation-4-0-hackathon-winners-share-n10m",
+   "authority": "independent",
+   "title": "Business Post: Technovation 4.0 winners share N10m",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Interswitch",
+   "role": "host",
+   "src": "t2_thisday",
+   "quote": "a hackathon aimed at nurturing innovation and creativity among its employees"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2.0",
+   "year": 2023,
+   "start_date": "2023-07-07",
+   "end_date": "2023-07-07",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Radisson Blu Hotel, Victoria Island",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "t2_interswitch",
+   "quote": "The grand finale was held on \"Friday, July 7.\"",
+   "entries": [
+    {
+     "src": "t2_interswitch",
+     "quote": "Team Flash, with the Grassroots prototype",
+     "team": "Team Flash",
+     "project": "Grassroots",
+     "summary": "Digital financial services for the unbanked",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t2_interswitch",
+        "t2_thisday"
+       ],
+       "quote": "Team Flash emerged winner of Technovation 2.0, receiving N1,000,000.",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t2_interswitch",
+         "t2_thisday"
+        ],
+        "quote": "Team Flash emerged winner of Technovation 2.0, receiving N1,000,000."
+       }
+      }
+     ]
+    },
+    {
+     "src": "t2_interswitch",
+     "quote": "Clinching the first runner-up spot was Team Spark, demoing a robust solution",
+     "team": "Team Spark",
+     "summary": "Tracks recurring business expenses",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t2_interswitch",
+        "t2_thisday"
+       ],
+       "quote": "Clinching the first runner-up spot was Team Spark, demoing a robust solution",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 750000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t2_thisday"
+        ],
+        "quote": "Team Spark followed closely behind in second place, wining N750,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "t2_interswitch",
+     "quote": "Following closely on their heels was The Paystars team, coming in second place",
+     "team": "The Paystars",
+     "summary": "Fast meal options from many vendors",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t2_thisday"
+       ],
+       "quote": "Team Paystars emerged in third place, winning the sum of N500,000.",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t2_interswitch",
+         "t2_thisday"
+        ],
+        "quote": "Both teams were rewarded with the sum of N500,000 each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "t2_interswitch",
+     "quote": "Team Innovators came third for developing a platform that helps consumers make informed decisions",
+     "team": "Team Innovators",
+     "summary": "Compares products and services for consumers",
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "t2_interswitch"
+       ],
+       "quote": "Team Innovators came third for developing a platform that helps consumers make informed decisions",
+       "prize": {
+        "kind": "cash",
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t2_interswitch"
+        ],
+        "quote": "Both teams were rewarded with the sum of N500,000 each."
+       }
+      }
+     ]
+    },
+    {
+     "src": "t2_interswitch",
+     "quote": "In fourth place, and carting away a cash prize of N300,00, was The Pioneers team",
+     "team": "The Pioneers",
+     "domains": [
+      "Healthtech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t2_interswitch"
+       ],
+       "quote": "In fourth place, and carting away a cash prize of N300,00, was The Pioneers team",
+       "rank": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "3.0",
+   "year": 2024,
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "src": "t3_interswitch",
+   "quote": "the 3rd edition of the Interswitch Technovation Hackathon",
+   "entries": [
+    {
+     "src": "t3_interswitch",
+     "quote": "a child-friendly, easy-to-use mobile banking and savings platform",
+     "team": "Skoot Labs",
+     "summary": "Banking and savings app that teaches children about money",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t3_interswitch"
+       ],
+       "quote": "Winner: Skoot Labs",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t3_interswitch"
+        ],
+        "quote": "five million Naira in seed capital"
+       }
+      }
+     ]
+    },
+    {
+     "src": "t3_interswitch",
+     "quote": "an all-in-one solar inverter system",
+     "team": "Technovate",
+     "summary": "All-in-one solar inverter system",
+     "domains": [
+      "Energy"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t3_interswitch"
+       ],
+       "quote": "1st Runners-Up: Technovate",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t3_interswitch"
+        ],
+        "quote": "three million Naira in start-up funds"
+       }
+      }
+     ]
+    },
+    {
+     "src": "t3_interswitch",
+     "quote": "solving one of the most persistent challenges for salary earners",
+     "team": "FusionBuild",
+     "summary": "Credit access for salary earners",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t3_interswitch"
+       ],
+       "quote": "2nd Runners-Up: FusionBuild",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t3_interswitch"
+        ],
+        "quote": "a generous two million Naira in start-up capital"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "4.0",
+   "year": 2026,
+   "start_date": "2026-03-04",
+   "end_date": "2026-03-04",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Interswitch Innovation Lab and Co-Working Space",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "The Wicked Hackathon",
+   "submission_count": 9,
+   "src": "t4_businesspost",
+   "quote": "Wednesday, March 4, 2026",
+   "entries": [
+    {
+     "src": "t4_businesspost",
+     "quote": "\"Team Quickteller Fashion\" received \"the grand prize of N4 million\"",
+     "team": "Team Quickteller Fashion",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t4_interswitch",
+        "t4_businesspost"
+       ],
+       "quote": "\"Team Quickteller Fashion\" received \"the grand prize of N4 million\"",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 4000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t4_interswitch",
+         "t4_businesspost"
+        ],
+        "quote": "\"Team Quickteller Fashion\" received \"the grand prize of N4 million\""
+       }
+      }
+     ]
+    },
+    {
+     "src": "t4_businesspost",
+     "quote": "Team Kampe: ₦2,500,000",
+     "team": "Team Kampe",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t4_interswitch",
+        "t4_businesspost"
+       ],
+       "quote": "Team Kampe: ₦2,500,000",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t4_interswitch",
+         "t4_businesspost"
+        ],
+        "quote": "Team Kampe: ₦2,500,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "t4_businesspost",
+     "quote": "Team Stable: ₦1,500,000",
+     "team": "Team Stable",
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "t4_interswitch",
+        "t4_businesspost"
+       ],
+       "quote": "Team Stable: ₦1,500,000",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 1500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "t4_interswitch",
+         "t4_businesspost"
+        ],
+        "quote": "Team Stable: ₦1,500,000"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2.0",
+   "field": "placings",
+   "note": "Interswitch lists Spark as first runner-up, Paystars as second and Innovators as third; ThisDay has Spark second and Paystars third",
+   "claims": [
+    {
+     "value": "Paystars second place",
+     "src": "t2_interswitch",
+     "quote": "Following closely on their heels was The Paystars team, coming in second place"
+    },
+    {
+     "value": "Paystars third place",
+     "src": "t2_thisday",
+     "quote": "Team Paystars emerged in third place, winning the sum of N500,000."
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "open to Interswitch staff only (internal hackathon)",
+  "1.0 (the 2.0 article mentions a first edition; year and winners not found)",
+  "3.0 dates and venue",
+  "4.0 4th to 9th places (up to N300,000 each)",
+  "4.0 projects are mostly confidential",
+  "2.0 The Pioneers prize printed as N300,00"
+ ]
+}
