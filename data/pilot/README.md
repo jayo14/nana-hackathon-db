@@ -14,7 +14,7 @@ benchmark to measure that pipeline against. One file per hackathon in `events/`.
   post links, which carry names, are in the same file and marked `url_withheld` here. Public
   repository links can still show an owner's handle.
 
-Selection: Lagos 2 (Cavista, Amala; Zenith Zecathon was the third and now lives in
+Selection: Lagos 2 (Cavista, with its 2023 Babcock edition added on 2026-12-27, Amala; Zenith Zecathon was the third and now lives in
 `data/collection` with every edition from 2019), FCT 2 (Startup Abuja, Abuja Hackathon),
 Enugu 1, Rivers 1 (PH Tech Expo), Ogun 1, Kaduna 1, Kano 1.
 

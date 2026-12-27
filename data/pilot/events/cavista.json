@@ -45,6 +45,18 @@
   "dp24home": {
    "url": "https://cavista-hackathon-2024.devpost.com/",
    "authority": "official"
+  },
+  "techpoint_2023": {
+   "url": "https://techpoint.africa/?p=239011",
+   "authority": "independent",
+   "title": "Techpoint: Cavista and Babcock University campus hackathon",
+   "checked": "2026-12-27"
+  },
+  "businessday_2023": {
+   "url": "https://businessday.ng/?p=719436",
+   "authority": "independent",
+   "title": "BusinessDay: Cavista's maiden campus hackathon at Babcock University",
+   "checked": "2026-12-27"
   }
  },
  "organisers": [
@@ -56,6 +68,96 @@
   }
  ],
  "editions": [
+  {
+   "label": "2023",
+   "year": 2023,
+   "state": "Ogun",
+   "venue": "Babcock University",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "businessday_2023",
+   "quote": "Speaking during its maiden campus hackathon event at Babcock University at Ogun State on Friday",
+   "entries": [
+    {
+     "src": "techpoint_2023",
+     "quote": "Team DevNinjas won the grand prize of ₦1,000,000, followed by Team Javascript Developers and Team Spontaneous",
+     "team": "Team DevNinjas",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "techpoint_2023"
+       ],
+       "quote": "Team DevNinjas won the grand prize of ₦1,000,000, followed by Team Javascript Developers and Team Spontaneous",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techpoint_2023",
+         "businessday_2023"
+        ],
+        "quote": "and the winning group got N1 million."
+       }
+      }
+     ]
+    },
+    {
+     "src": "techpoint_2023",
+     "quote": "Team DevNinjas won the grand prize of ₦1,000,000, followed by Team Javascript Developers and Team Spontaneous",
+     "team": "Team Javascript Developers",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "techpoint_2023"
+       ],
+       "quote": "Team DevNinjas won the grand prize of ₦1,000,000, followed by Team Javascript Developers and Team Spontaneous",
+       "prize": {
+        "kind": "cash",
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techpoint_2023",
+         "businessday_2023"
+        ],
+        "quote": "who won ₦500,000 and ₦300,000, respectively."
+       }
+      }
+     ]
+    },
+    {
+     "src": "techpoint_2023",
+     "quote": "Team DevNinjas won the grand prize of ₦1,000,000, followed by Team Javascript Developers and Team Spontaneous",
+     "team": "Team Spontaneous",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "techpoint_2023"
+       ],
+       "quote": "Team DevNinjas won the grand prize of ₦1,000,000, followed by Team Javascript Developers and Team Spontaneous",
+       "prize": {
+        "kind": "cash",
+        "amount": 300000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "techpoint_2023",
+         "businessday_2023"
+        ],
+        "quote": "who won ₦500,000 and ₦300,000, respectively."
+       }
+      }
+     ]
+    }
+   ]
+  },
   {
    "label": "2024",
    "year": 2024,
@@ -682,8 +784,8 @@
   }
  ],
  "unknown": [
-  "2023 first edition results (Babcock University)",
   "names of the 4th and 5th placed teams, 2026",
-  "projects of the 2025 winners"
+  "projects of the 2025 winners",
+  "2023 exact date (Techpoint article of April 4, 2023) and projects; team names have one source"
  ]
 }
