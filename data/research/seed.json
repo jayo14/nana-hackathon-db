@@ -69,24 +69,6 @@
    ]
   },
   {
-   "series": "GTCO HabariPay Squad Hackathon",
-   "number": "3.0",
-   "year": 2026,
-   "state": "Lagos",
-   "city": "Lagos",
-   "source": "https://x.com/i/status/2056670537196167229",
-   "authority": "personal",
-   "results": [
-    {
-     "name": "Guild",
-     "type": "overall",
-     "rank": 1,
-     "amount": 5000000,
-     "currency": "NGN"
-    }
-   ]
-  },
-  {
    "series": "3MTT Hackathon",
    "year": 2025,
    "state": "Lagos",

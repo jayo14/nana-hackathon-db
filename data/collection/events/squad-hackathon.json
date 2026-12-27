@@ -1,0 +1,405 @@
+{
+ "id": "squad-hackathon",
+ "hackathon": {
+  "name": "GTCO HabariPay Squad Hackathon",
+  "aliases": [
+   "Squad Hackathon",
+   "Take-on-Squad Hackathon",
+   "HabariPay Squad Hackathon"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2024
+ },
+ "sources": {
+  "s1_squad": {
+   "url": "https://medium.com/@squadco/three-teams-win-big-in-habaripays-take-on-squad-hackathon-1-0-8475e348830c",
+   "authority": "official",
+   "title": "Squad: Three teams win big in Take-on-Squad Hackathon 1.0",
+   "checked": "2026-12-27"
+  },
+  "s1_businesspost": {
+   "url": "https://businesspost.ng/technology/habaripay-take-on-squad-hackathon-1-0-produces-three-winners",
+   "authority": "independent",
+   "title": "Business Post: Take-on-Squad Hackathon 1.0 produces three winners",
+   "checked": "2026-12-27"
+  },
+  "s1_eagle": {
+   "url": "https://theeagleonline.com.ng/winners-emerge-in-habaripays-take-on-squad-hackathon-1-0-for-undergraduates",
+   "authority": "independent",
+   "title": "The Eagle Online: Winners emerge in Take-on-Squad Hackathon 1.0",
+   "checked": "2026-12-27"
+  },
+  "s2_thisday": {
+   "url": "https://www.thisdaylive.com/2025/03/20/driving-financial-inclusion-how-habaripays-hackathon-is-shaping-nigerias-fintech-future/",
+   "authority": "independent",
+   "title": "ThisDay: How HabariPay's hackathon is shaping Nigeria's fintech future",
+   "checked": "2026-12-27"
+  },
+  "s2_tribune": {
+   "url": "https://tribuneonlineng.com/how-we-built-solution-that-improves-financial-inclusion-makes-budgeting-easier-winners-of-habaripays-squad-hackathon-contest",
+   "authority": "independent",
+   "title": "Tribune: winners of HabariPay's Squad Hackathon on their solution",
+   "checked": "2026-12-27"
+  },
+  "s2_brandicon": {
+   "url": "https://www.brandiconimage.com/2025/04/habaripays-squad-hackathon-20-awards.html",
+   "authority": "independent",
+   "title": "Brand Icon Image: Squad Hackathon 2.0 awards",
+   "checked": "2026-12-27"
+  },
+  "s3_techeconomy": {
+   "url": "https://techeconomy.ng/squad-hackathon-3-0-records-10x-growth-as-team-block-x-wins-top-prize/",
+   "authority": "independent",
+   "title": "Techeconomy: Squad Hackathon 3.0, Team Block X wins top prize",
+   "checked": "2026-12-27"
+  },
+  "s3_dailytrust": {
+   "url": "https://dailytrust.com/team-block-x-wins-gtcos-habaripay-squad-hackathon-3-0/",
+   "authority": "independent",
+   "title": "Daily Trust: Team Block X wins GTCO's HabariPay Squad Hackathon 3.0",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "HabariPay (Squad)",
+   "role": "host",
+   "src": "s1_squad",
+   "quote": "Three Teams Win Big in Squad’s Take-on-Squad Hackathon 1.0 Powered by HabariPay"
+  },
+  {
+   "name": "GTCO",
+   "role": "parent company",
+   "src": "s3_dailytrust",
+   "quote": "Team ‘Block X’ wins GTCO’s HabariPay squad Hackathon 3.0"
+  }
+ ],
+ "editions": [
+  {
+   "label": "1.0",
+   "year": 2024,
+   "start_date": "2024-01-18",
+   "end_date": "2024-01-20",
+   "state": "Ogun",
+   "city": "Abeokuta",
+   "venue": "GTCO Training Complex, Tayo's Plaza",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "s1_businesspost",
+   "quote": "at the GTCO Training Complex, Tayo's Plaza, Abeokuta, Ogun State, from January 18 to 20, 2024.",
+   "entries": [
+    {
+     "src": "s1_squad",
+     "quote": "The coveted first place went to Team Within",
+     "team": "Team Within",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "s1_squad",
+        "s1_businesspost",
+        "s1_eagle"
+       ],
+       "quote": "The grand prize of N2.5 million was won by Team Within",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "s1_businesspost",
+         "s1_eagle"
+        ],
+        "quote": "The grand prize of N2.5 million was won by Team Within"
+       }
+      }
+     ],
+     "summary": "Streamlines school departmental payments and contributions",
+     "domains": [
+      "Fintech",
+      "Edtech"
+     ]
+    },
+    {
+     "src": "s1_businesspost",
+     "quote": "Team X, consisting of […] from the Federal University of Technology, Minna, claimed the second prize",
+     "team": "Team X",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "s1_squad",
+        "s1_businesspost",
+        "s1_eagle"
+       ],
+       "quote": "claimed the second prize, earning a prize of N1.5 million.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "s1_eagle",
+         "s1_squad"
+        ],
+        "quote": "claimed the second prize, earning a prize of N1.5 million."
+       }
+      }
+     ],
+     "summary": "AI and machine learning for bundled payments",
+     "domains": [
+      "Fintech",
+      "AI"
+     ]
+    },
+    {
+     "src": "s1_businesspost",
+     "quote": "Their winning solution, Storepoint, facilitates quick access to an online marketplace for local shops",
+     "team": "Team Storepoint",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "s1_squad",
+        "s1_businesspost",
+        "s1_eagle"
+       ],
+       "quote": "from the University of Lagos, secured third position",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "s1_squad",
+         "s1_eagle"
+        ],
+        "quote": "secured third position and a prize of N1 million."
+       }
+      }
+     ],
+     "project": "Storepoint",
+     "summary": "Online marketplace access for local shops, paid through Squad's API",
+     "domains": [
+      "Commerce",
+      "Fintech"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2.0",
+   "year": 2025,
+   "state": "Ogun",
+   "city": "Abeokuta",
+   "venue": "GTCO Training Complex, Tayo's Plaza",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Finclusion Revolution: Unlocking Access, Empowering Communities",
+   "submission_count": 20,
+   "src": "s2_brandicon",
+   "quote": "Held at the GTCO Training Complex, Tayo's Plaza in Abeokuta",
+   "entries": [
+    {
+     "src": "s2_tribune",
+     "quote": "won the second edition of the HarabiPay’s Squad Hackathon 2.0 contest with their fintech solution SplitWise",
+     "team": "Team Savvy",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "s2_thisday",
+        "s2_tribune",
+        "s2_brandicon"
+       ],
+       "quote": "After intense competition, Team Savvy emerged as the overall winner, receiving a cash prize of five million naira.",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "s2_thisday",
+         "s2_brandicon",
+         "s2_tribune"
+        ],
+        "quote": "Team Savvy captured the grand prize of N5 million for their innovative solution, Splitwise."
+       }
+      }
+     ],
+     "project": "SplitWise",
+     "summary": "Fintech solution for budgeting and financial inclusion",
+     "domains": [
+      "Fintech"
+     ]
+    },
+    {
+     "src": "s2_thisday",
+     "quote": "Team Farmceries secured second place, earning three million naira,",
+     "team": "Team Farmceries",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "s2_thisday",
+        "s2_brandicon"
+       ],
+       "quote": "Team Farmceries secured second place, earning three million naira,",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "s2_thisday",
+         "s2_brandicon"
+        ],
+        "quote": "Securing the first runner-up position and a N3 million prize was Team Farmceries."
+       }
+      }
+     ]
+    },
+    {
+     "src": "s2_brandicon",
+     "quote": "Team TBD earned the N2 million third-place prize for Housify,",
+     "team": "Team TBD",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "s2_thisday",
+        "s2_brandicon"
+       ],
+       "quote": "Team TBD came in third with a prize of two million naira.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "s2_thisday",
+         "s2_brandicon"
+        ],
+        "quote": "Team TBD earned the N2 million third-place prize for Housify,"
+       }
+      }
+     ],
+     "project": "Housify"
+    }
+   ]
+  },
+  {
+   "label": "3.0",
+   "year": 2026,
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "GTCentre, Victoria Island",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Smart Systems: The Intelligent Economy",
+   "participant_count": 1600,
+   "src": "s3_techeconomy",
+   "quote": "held at the GTCentre, Victoria Island, Lagos, recently.",
+   "entries": [
+    {
+     "src": "s3_dailytrust",
+     "quote": "emerged winners after impressing judges with “Guild,”",
+     "team": "Team Block X",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "s3_dailytrust",
+        "s3_techeconomy"
+       ],
+       "quote": "from Obafemi Awolowo University emerged as champions and taking home a ₦5 million prize.",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "s3_techeconomy"
+        ],
+        "quote": "from Obafemi Awolowo University emerged as champions and taking home a ₦5 million prize."
+       }
+      }
+     ],
+     "project": "Guild",
+     "summary": "AI-powered platform connecting informal workers with the formal financial system",
+     "domains": [
+      "Fintech",
+      "AI"
+     ]
+    },
+    {
+     "src": "s3_techeconomy",
+     "quote": "Team Setld claimed second place with ₦3 million.",
+     "team": "Team Setld",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "s3_techeconomy"
+       ],
+       "quote": "Team Setld claimed second place with ₦3 million.",
+       "prize": {
+        "kind": "cash",
+        "amount": 3000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "s3_techeconomy"
+        ],
+        "quote": "Team Setld claimed second place with ₦3 million."
+       }
+      }
+     ]
+    },
+    {
+     "src": "s3_techeconomy",
+     "quote": "Team Supermart earned ₦2 million in third.",
+     "team": "Team Supermart",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "s3_techeconomy"
+       ],
+       "quote": "Team Supermart earned ₦2 million in third.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "s3_techeconomy"
+        ],
+        "quote": "Team Supermart earned ₦2 million in third."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "2.0 exact dates (articles from March and April 2025)",
+  "3.0 exact finale date (articles from 18 and 19 May 2026)",
+  "3.0 second and third places have one source each",
+  "finalists below 3rd",
+  "judges and team members",
+  "projects of Team Within, Team X, Team Farmceries, Setld and Supermart",
+  "Tribune counts 21 teams in 2.0, ThisDay says twenty"
+ ]
+}
