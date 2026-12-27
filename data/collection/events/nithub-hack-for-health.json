@@ -1,0 +1,227 @@
+{
+ "id": "nithub-hack-for-health",
+ "hackathon": {
+  "name": "NITHub Hack for Health Hackathon",
+  "aliases": [
+   "NITHUB x META Hack for Health",
+   "Hack for Health Hackathon UNILAG"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2025
+ },
+ "sources": {
+  "unilag": {
+   "url": "https://unilag.edu.ng/?p=56541",
+   "authority": "official",
+   "title": "UNILAG: Project Theia Wins NITHUB x META Hack for Health Hackathon",
+   "checked": "2026-12-27"
+  },
+  "nan": {
+   "url": "https://nannews.ng/unilag-dvc-tasks-students-on-problem-solving-with-technology/",
+   "authority": "independent",
+   "title": "NAN: UNILAG DVC tasks students on problem solving with technology",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "NITDA IT Hub (NITHub), University of Lagos",
+   "role": "host",
+   "src": "nan",
+   "quote": "Hack for Health Hackathon grand finale organised by the National Information Technology Hub (NITHUB) at UNILAG."
+  },
+  {
+   "name": "Meta",
+   "role": "sponsor",
+   "src": "unilag",
+   "quote": "Project Theia Wins NITHUB x META Hack for Health Hackathon"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "end_date": "2025-06-05",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Rahamon Bello Lecture Hall, University of Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Bots, Brains and Bandages",
+   "src": "unilag",
+   "quote": "Project Theia outwitted nine (9) other teams that made it to the grand finale of the hackathon",
+   "entries": [
+    {
+     "src": "unilag",
+     "quote": "with its AI co-pilot for Malaria Diagnosis.",
+     "team": "Project Theia",
+     "summary": "AI co-pilot for malaria diagnosis",
+     "domains": [
+      "Health",
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "unilag",
+        "nan"
+       ],
+       "quote": "NAN reports that Project Theia came first in the competition, winning 2,500 dollars.",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "unilag",
+         "nan"
+        ],
+        "quote": "NAN reports that Project Theia came first in the competition, winning 2,500 dollars."
+       }
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Team Kapssul emerged as the first runner up while Team Precision finished as the second runner up,",
+     "team": "Team Kapssul",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "unilag"
+       ],
+       "quote": "Team Kapssul emerged as the first runner up while Team Precision finished as the second runner up,",
+       "prize": {
+        "kind": "cash",
+        "amount": 1500,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "unilag",
+         "nan"
+        ],
+        "quote": "both smiling home with $1,500 (One thousand five hundred) & $1,000 (one thousand) dollars respectively."
+       }
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Team Kapssul emerged as the first runner up while Team Precision finished as the second runner up,",
+     "team": "Team Precision",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "unilag",
+        "nan"
+       ],
+       "quote": "while Team Precision emerged third and got 1,000 dollars.",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "unilag",
+         "nan"
+        ],
+        "quote": "while Team Precision emerged third and got 1,000 dollars."
+       }
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Team Clodocs which occupied the 4th position, Team Excellence which came 5th",
+     "team": "Team Clodocs",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 4,
+       "src": [
+        "unilag"
+       ],
+       "quote": "Team Clodocs which occupied the 4th position, Team Excellence which came 5th"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Team Clodocs which occupied the 4th position, Team Excellence which came 5th",
+     "team": "Team Excellence",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 5,
+       "src": [
+        "unilag"
+       ],
+       "quote": "Team Clodocs which occupied the 4th position, Team Excellence which came 5th"
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Team Clodocs which occupied the 4th position, Team Excellence which came 5th",
+     "team": "Team Lifeline",
+     "domains": [
+      "Health"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 6,
+       "src": [
+        "unilag"
+       ],
+       "quote": "Team Lifeline which clinched the 6th position."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2025",
+   "field": "second_place",
+   "note": "UNILAG names Team Kapssul as first runner-up; NAN names Team Castle as second.",
+   "claims": [
+    {
+     "value": "Team Kapssul",
+     "src": "unilag",
+     "quote": "Team Kapssul emerged as the first runner up while Team Precision finished as the second runner up,"
+    },
+    {
+     "value": "Team Castle",
+     "src": "nan",
+     "quote": "Team Castle came second and received 1,500 dollars, while Team Precision emerged third and got 1,000 dollars."
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "prizes for 4th to 6th (consolation prizes, amounts not given)",
+  "the 4 other finalists",
+  "any 2026 edition (NITHub said it plans to hold it yearly)",
+  "the 2023 NITHub Innovation Challenge: Ideation Hack was ideation only, left out"
+ ]
+}
