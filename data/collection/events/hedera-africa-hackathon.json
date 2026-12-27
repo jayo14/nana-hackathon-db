@@ -1,0 +1,496 @@
+{
+ "id": "hedera-africa-hackathon",
+ "hackathon": {
+  "name": "Hedera Africa Hackathon",
+  "aliases": [
+   "Hedera Africa Hackathon 2025"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2025
+ },
+ "sources": {
+  "rel": {
+   "url": "https://africa.com/happening/2025-hedera-africa-hackathon-announces-winners-officially-becomes-the-largest-web3-hackathon-globally",
+   "authority": "official",
+   "title": "Hashgraph Association and Exponential Science release: 2025 Hedera Africa Hackathon winners",
+   "checked": "2026-12-27"
+  },
+  "techish": {
+   "url": "https://tech-ish.com/2026/04/30/hedera-africa-hackathon-winners-2025/",
+   "authority": "independent",
+   "title": "Tech-ish: Hedera Africa Hackathon winners 2025",
+   "checked": "2026-12-27"
+  },
+  "gncrypto": {
+   "url": "https://www.gncrypto.news/news/greenafrica-wins-100k-hedera-africa-hackathon/",
+   "authority": "independent",
+   "title": "GNcrypto: Greenafrica wins $100K at Hedera Africa hackathon",
+   "checked": "2026-12-27"
+  },
+  "bitcoincom": {
+   "url": "https://news.bitcoin.com/nigerias-greenafrica-claims-100k-top-prize-as-hedera-hackathon-draws-45000-participants/",
+   "authority": "independent",
+   "title": "Bitcoin.com: Nigeria's Greenafrica claims $100k top prize",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "The Hashgraph Association",
+   "role": "co-funder",
+   "src": "rel",
+   "quote": "The Hashgraph Association (THA), the Swiss-based non-profit"
+  },
+  {
+   "name": "Exponential Science",
+   "role": "co-funder",
+   "src": "rel",
+   "quote": "Exponential Science (ES), a global non-profit dedicated to accelerating emerging technologies"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "format": "hybrid",
+   "nigeria_link": "international_with_participation",
+   "src": "gncrypto",
+   "quote": "The multi-hub event ran across 20 African centers and online platforms.",
+   "participant_count": 13000,
+   "submission_count": 1300,
+   "entries": [
+    {
+     "src": "rel",
+     "quote": "1st place ($100,000): GreenAfrica (Nigeria)",
+     "team": "GreenAfrica",
+     "project": "GreenAfrica",
+     "summary": "Environmental verification platform enabling transparent tracking of sustainability initiatives; team from Nigeria",
+     "domains": [
+      "Climate"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "category": "Cross-track champions",
+       "src": [
+        "rel",
+        "techish",
+        "gncrypto"
+       ],
+       "quote": "1st place ($100,000): GreenAfrica (Nigeria)",
+       "prize": {
+        "kind": "cash",
+        "amount": 100000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "rel"
+        ],
+        "quote": "1st place ($100,000): GreenAfrica (Nigeria)"
+       }
+      },
+      {
+       "type": "track",
+       "category": "AI & DePIN",
+       "src": [
+        "rel"
+       ],
+       "quote": "AI & DePIN: GreenAfrica (Nigeria)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "2nd place ($70,000): Carboni Renewable Energy Certificate Platform (Egypt)",
+     "team": "Carboni Renewable Energy Certificate Platform",
+     "project": "Carboni Renewable Energy Certificate Platform",
+     "summary": "team from Egypt",
+     "domains": [
+      "Energy"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "category": "Cross-track champions",
+       "src": [
+        "rel",
+        "gncrypto"
+       ],
+       "quote": "2nd place ($70,000): Carboni Renewable Energy Certificate Platform (Egypt)",
+       "prize": {
+        "kind": "cash",
+        "amount": 70000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "rel"
+        ],
+        "quote": "2nd place ($70,000): Carboni Renewable Energy Certificate Platform (Egypt)"
+       }
+      },
+      {
+       "type": "track",
+       "category": "DLT for Operations",
+       "src": [
+        "rel"
+       ],
+       "quote": "DLT for Operations: Carboni Renewable Energy Certificate Platform (Egypt)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "3rd place ($60,000): Effisend X Africa (Mexico)",
+     "team": "Effisend X Africa",
+     "project": "Effisend X Africa",
+     "summary": "AI-powered payment routing system; team from Mexico",
+     "domains": [
+      "Fintech",
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "category": "Cross-track champions",
+       "src": [
+        "rel",
+        "gncrypto"
+       ],
+       "quote": "3rd place ($60,000): Effisend X Africa (Mexico)",
+       "prize": {
+        "kind": "cash",
+        "amount": 60000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "rel"
+        ],
+        "quote": "3rd place ($60,000): Effisend X Africa (Mexico)"
+       }
+      },
+      {
+       "type": "track",
+       "category": "AI & DePIN",
+       "src": [
+        "rel"
+       ],
+       "quote": "AI & DePIN: Effisend X Africa (Mexico)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "4th place ($40,000): Silsilat Finance (Malaysia)",
+     "team": "Silsilat Finance",
+     "project": "Silsilat Finance",
+     "summary": "Cross-border settlement infrastructure for emerging markets; team from Malaysia",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 4,
+       "category": "Cross-track champions",
+       "src": [
+        "rel",
+        "techish"
+       ],
+       "quote": "4th place ($40,000): Silsilat Finance (Malaysia)",
+       "prize": {
+        "kind": "cash",
+        "amount": 40000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "rel"
+        ],
+        "quote": "4th place ($40,000): Silsilat Finance (Malaysia)"
+       }
+      },
+      {
+       "type": "track",
+       "category": "On-Chain Finance & Real-World Assets",
+       "src": [
+        "rel"
+       ],
+       "quote": "On-Chain Finance & Real-World Assets: Silsilat Finance (Malaysia)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "5th place ($30,000): Beyond Service (Nigeria)",
+     "team": "Beyond Service",
+     "project": "Beyond Service",
+     "summary": "Mobile game with persistent digital identity and asset ownership; team from Nigeria",
+     "domains": [
+      "Gaming"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 5,
+       "category": "Cross-track champions",
+       "src": [
+        "rel",
+        "techish"
+       ],
+       "quote": "5th place ($30,000): Beyond Service (Nigeria)",
+       "prize": {
+        "kind": "cash",
+        "amount": 30000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "rel"
+        ],
+        "quote": "5th place ($30,000): Beyond Service (Nigeria)"
+       }
+      },
+      {
+       "type": "track",
+       "category": "Immersive Experiences",
+       "src": [
+        "rel"
+       ],
+       "quote": "Immersive Experiences: Beyond Service (Nigeria)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "On-Chain Finance & Real-World Assets: Direla (South Africa)",
+     "team": "Direla",
+     "project": "Direla",
+     "summary": "team from South Africa",
+     "results": [
+      {
+       "type": "track",
+       "category": "On-Chain Finance & Real-World Assets",
+       "src": [
+        "rel"
+       ],
+       "quote": "On-Chain Finance & Real-World Assets: Direla (South Africa)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "On-Chain Finance & Real-World Assets: Upesa (Nigeria)",
+     "team": "Upesa",
+     "project": "Upesa",
+     "summary": "team from Nigeria",
+     "results": [
+      {
+       "type": "track",
+       "category": "On-Chain Finance & Real-World Assets",
+       "src": [
+        "rel"
+       ],
+       "quote": "On-Chain Finance & Real-World Assets: Upesa (Nigeria)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "On-Chain Finance & Real-World Assets: Tedera (Romania)",
+     "team": "Tedera",
+     "project": "Tedera",
+     "summary": "team from Romania",
+     "results": [
+      {
+       "type": "track",
+       "category": "On-Chain Finance & Real-World Assets",
+       "src": [
+        "rel"
+       ],
+       "quote": "On-Chain Finance & Real-World Assets: Tedera (Romania)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "On-Chain Finance & Real-World Assets: Nia (Madagascar)",
+     "team": "Nia",
+     "project": "Nia",
+     "summary": "team from Madagascar",
+     "results": [
+      {
+       "type": "track",
+       "category": "On-Chain Finance & Real-World Assets",
+       "src": [
+        "rel"
+       ],
+       "quote": "On-Chain Finance & Real-World Assets: Nia (Madagascar)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "DLT for Operations: Building a Chain of Trust in the Green Power-to-X Market (USA)",
+     "team": "Building a Chain of Trust in the Green Power-to-X Market",
+     "project": "Building a Chain of Trust in the Green Power-to-X Market",
+     "summary": "team from USA",
+     "results": [
+      {
+       "type": "track",
+       "category": "DLT for Operations",
+       "src": [
+        "rel"
+       ],
+       "quote": "DLT for Operations: Building a Chain of Trust in the Green Power-to-X Market (USA)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "DLT for Operations: RDZ Health (Zimbabwe)",
+     "team": "RDZ Health",
+     "project": "RDZ Health",
+     "summary": "team from Zimbabwe",
+     "results": [
+      {
+       "type": "track",
+       "category": "DLT for Operations",
+       "src": [
+        "rel"
+       ],
+       "quote": "DLT for Operations: RDZ Health (Zimbabwe)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "DLT for Operations: Afiya (Nigeria)",
+     "team": "Afiya",
+     "project": "Afiya",
+     "summary": "team from Nigeria",
+     "results": [
+      {
+       "type": "track",
+       "category": "DLT for Operations",
+       "src": [
+        "rel"
+       ],
+       "quote": "DLT for Operations: Afiya (Nigeria)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "DLT for Operations: W.A.T.A (Brazil)",
+     "team": "W.A.T.A",
+     "project": "W.A.T.A",
+     "summary": "team from Brazil",
+     "results": [
+      {
+       "type": "track",
+       "category": "DLT for Operations",
+       "src": [
+        "rel"
+       ],
+       "quote": "DLT for Operations: W.A.T.A (Brazil)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "Immersive Experiences: Cryptonia CITY (Nigeria)",
+     "team": "Cryptonia CITY",
+     "project": "Cryptonia CITY",
+     "summary": "team from Nigeria",
+     "results": [
+      {
+       "type": "track",
+       "category": "Immersive Experiences",
+       "src": [
+        "rel"
+       ],
+       "quote": "Immersive Experiences: Cryptonia CITY (Nigeria)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "Immersive Experiences: KeyRing (USA)",
+     "team": "KeyRing",
+     "project": "KeyRing",
+     "summary": "team from USA",
+     "results": [
+      {
+       "type": "track",
+       "category": "Immersive Experiences",
+       "src": [
+        "rel"
+       ],
+       "quote": "Immersive Experiences: KeyRing (USA)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "Immersive Experiences: CryptoMage (India)",
+     "team": "CryptoMage",
+     "project": "CryptoMage",
+     "summary": "team from India",
+     "results": [
+      {
+       "type": "track",
+       "category": "Immersive Experiences",
+       "src": [
+        "rel"
+       ],
+       "quote": "Immersive Experiences: CryptoMage (India)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "AI & DePIN: Hedron (Morocco)",
+     "team": "Hedron",
+     "project": "Hedron",
+     "summary": "team from Morocco",
+     "results": [
+      {
+       "type": "track",
+       "category": "AI & DePIN",
+       "src": [
+        "rel"
+       ],
+       "quote": "AI & DePIN: Hedron (Morocco)"
+      }
+     ]
+    },
+    {
+     "src": "rel",
+     "quote": "AI & DePIN: APIx: Intelligent Web3 Deployment Layer (Ivory Coast)",
+     "team": "APIx: Intelligent Web3 Deployment Layer",
+     "project": "APIx: Intelligent Web3 Deployment Layer",
+     "summary": "team from Ivory Coast",
+     "results": [
+      {
+       "type": "track",
+       "category": "AI & DePIN",
+       "src": [
+        "rel"
+       ],
+       "quote": "AI & DePIN: APIx: Intelligent Web3 Deployment Layer (Ivory Coast)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "exact dates (winners announced 29 to 30 Apr 2026)",
+  "which of the 20 hubs were in Nigeria",
+  "participant_count is developers per Tech-ish; Bitcoin.com reports 45,000 participants overall",
+  "track winners' order within each track is the release's list order, not a ranking",
+  "2026 edition announced, no details yet"
+ ]
+}
