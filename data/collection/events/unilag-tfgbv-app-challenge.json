@@ -1,0 +1,141 @@
+{
+ "id": "unilag-tfgbv-app-challenge",
+ "hackathon": {
+  "name": "UNILAG TFGBV App Challenge Hackathon",
+  "aliases": [
+   "TFGBV App Challenge"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "unilag": {
+   "url": "https://unilag.edu.ng/?p=70097",
+   "authority": "official",
+   "title": "UNILAG: Coding for Change: UNILAG Safeguarding Centre Leads Digital Innovation Against Gender-Based Violence",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "UNILAG Safeguarding Centre",
+   "role": "host",
+   "src": "unilag",
+   "quote": "Coding for Change: UNILAG Safeguarding Centre Leads Digital Innovation Against Gender-Based Violence"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "start_date": "2026-02-25",
+   "end_date": "2026-02-25",
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "University of Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Technology-facilitated gender-based violence (TFGBV)",
+   "participant_count": null,
+   "submission_count": 3,
+   "src": "unilag",
+   "quote": "Three teams presented their prototypes before a panel of judges:",
+   "entries": [
+    {
+     "src": "unilag",
+     "quote": "Team LibreHub developed a mobile-based platform providing private, student-controlled support and reporting features.",
+     "team": "LibreHub",
+     "summary": "Mobile platform for private, student-controlled GBV support and reporting",
+     "domains": [
+      "Safety",
+      "Education"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "unilag"
+       ],
+       "quote": "received a ₦500,000 prize as the overall winner of the hackathon.",
+       "prize": {
+        "kind": "cash",
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "unilag"
+        ],
+        "quote": "received a ₦500,000 prize as the overall winner of the hackathon."
+       }
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "Team Safe Voice with Miss […] and Mr. […] as team mates won the second prize of ₦300,000.",
+     "team": "Safe Voice",
+     "summary": "Rapid-response system for anonymous reporting of TFGBV cases",
+     "domains": [
+      "Safety"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "unilag"
+       ],
+       "quote": "Team Safe Voice with Miss […] and Mr. […] as team mates won the second prize of ₦300,000.",
+       "prize": {
+        "kind": "cash",
+        "amount": 300000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "unilag"
+        ],
+        "quote": "won the second prize of ₦300,000."
+       }
+      }
+     ]
+    },
+    {
+     "src": "unilag",
+     "quote": "The third prize of ₦200,000 went to Team Safe Guardian Campus.",
+     "team": "Safe Guardian Campus",
+     "summary": "Cross-platform app for confidential reporting and institutional response",
+     "domains": [
+      "Safety",
+      "Education"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "unilag"
+       ],
+       "quote": "The third prize of ₦200,000 went to Team Safe Guardian Campus.",
+       "prize": {
+        "kind": "cash",
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "unilag"
+        ],
+        "quote": "The third prize of ₦200,000 went to Team Safe Guardian Campus."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "whether it repeats in later years",
+  "how many teams applied before the final three"
+ ]
+}
