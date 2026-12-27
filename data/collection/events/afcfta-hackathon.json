@@ -1,0 +1,176 @@
+{
+ "id": "afcfta-hackathon",
+ "hackathon": {
+  "name": "AfCFTA Digital Trade Protocol Hackathon",
+  "aliases": [
+   "AfCFTA Hackathon",
+   "AfCFTA Digital Trade Hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2025
+ },
+ "sources": {
+  "pt": {
+   "url": "https://www.premiumtimesng.com/business/business-news/793346-exportplug-claims-%E2%82%A620-million-grand-prize-at-afcfta-hackathon-paving-way-for-intra-african-trade-innovation.html",
+   "authority": "independent",
+   "title": "Premium Times: ExportPlug claims ₦20 million grand prize at AfCFTA hackathon",
+   "checked": "2026-12-27"
+  },
+  "sp": {
+   "url": "https://shippingposition.com.ng/exportplug-wins-n20m-grand-prize-at-afcfta-digital-trade-hackathon-grand-finale/",
+   "authority": "independent",
+   "title": "Shipping Position: ExportPlug wins N20m grand prize at AfCFTA Digital Trade Hackathon",
+   "checked": "2026-12-27"
+  },
+  "nm": {
+   "url": "https://nairametrics.com/2025/05/22/science-of-trade-conference-2025-delivers-bold-vision-for-africa-certification-innovation-trade-access-women-empowerment-across-3-transformative-days/",
+   "authority": "independent",
+   "title": "Nairametrics: Science of Trade Conference 2025 recap",
+   "checked": "2026-12-27"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Nigeria AfCFTA Coordination Office",
+   "role": "host",
+   "src": "pt",
+   "quote": "The Nigeria African Continental Free Trade Area (AfCFTA) Coordination Office"
+  },
+  {
+   "name": "NITDA",
+   "role": "partner",
+   "src": "pt",
+   "quote": "the National Information Technology Development Agency (NITDA), Ascend Studios Foundation"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "Landmark Event Centre",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "pt",
+   "quote": "the inaugural AfCFTA Hackathon, held during the Science of Trade Conference 2025",
+   "entries": [
+    {
+     "src": "pt",
+     "quote": "groundbreaking export-enabling platform designed to revolutionise cross-border trade",
+     "team": "ExportPlug",
+     "project": "ExportPlug",
+     "summary": "Export-enabling platform connecting African producers with new markets",
+     "domains": [
+      "Trade",
+      "Commerce"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "pt",
+        "sp",
+        "nm"
+       ],
+       "quote": "claiming the ₦20 million grand prize",
+       "prize": {
+        "kind": "cash",
+        "amount": 20000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "pt",
+         "sp",
+         "nm"
+        ],
+        "quote": "the team Export PLUG emerged victorious, winning N20,000,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "pt",
+     "quote": "drives intelligent transaction automation across African marketplaces",
+     "team": "GET AI",
+     "project": "GET AI",
+     "summary": "Regulatory sandbox solution for transaction automation across African marketplaces",
+     "domains": [
+      "Commerce",
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "pt",
+        "nm"
+       ],
+       "quote": "2nd Runner-Up Team GET AI won N10 Million E-Commerce Regulatory Sandbox Innovation Prize (courtesy of NITDA)",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "pt",
+         "sp",
+         "nm"
+        ],
+        "quote": "was awarded the ₦10 million Innovation Prize by the National Information Technology Development Agency"
+       }
+      }
+     ]
+    },
+    {
+     "src": "pt",
+     "quote": "practical and scalable product",
+     "team": "SyncAll",
+     "project": "SyncAll",
+     "summary": "Digital solution that preserves African cultural identity",
+     "domains": [
+      "Culture"
+     ],
+     "results": [
+      {
+       "type": "category",
+       "category": "Most Innovative Team",
+       "src": [
+        "pt",
+        "sp"
+       ],
+       "quote": "The most innovative team was SyncAll, provided Mentorship and special recognition"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2025",
+   "field": "Most Innovative Team prize",
+   "note": "Premium Times gives SyncAll mentorship and recognition; Nairametrics says the most innovative team got an extra ₦10 million without naming it",
+   "claims": [
+    {
+     "value": "mentorship and special recognition",
+     "src": "pt",
+     "quote": "The most innovative team was SyncAll, provided Mentorship and special recognition"
+    },
+    {
+     "value": "₦10,000,000",
+     "src": "nm",
+     "quote": "the most innovative team received an additional N10,000,000."
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "exact dates (finale reported 5 May 2025)",
+  "the first runner-up",
+  "venue named by Nairametrics only",
+  "later editions"
+ ]
+}
