@@ -6,8 +6,8 @@
    "MarkHack 4.0",
    "Marketing Hackathon"
   ],
-  "recurrence": "unknown",
-  "first_known_year": null,
+  "recurrence": "annual",
+  "first_known_year": 2022,
   "event_type": "ideathon",
   "event_type_note": "pitch contest: sources describe pitches or presented solutions, no build round; kept on the owner's call"
  },
@@ -28,6 +28,54 @@
    "url": "https://x.com/themarkhack",
    "authority": "official",
    "title": "MarkHack (@themarkhack) on X, post text as shown in search results; page not opened",
+   "checked": "2026-12-27"
+  },
+  "guardian22": {
+   "url": "https://guardian.ng/?p=1757626",
+   "authority": "independent",
+   "title": "The Guardian: Hackathon canvasses technological innovations to disrupt marketing landscape (23 May 2022)",
+   "checked": "2026-12-27"
+  },
+  "techeconomy22": {
+   "url": "https://techeconomy.ng/markhack-1-0-livebic-clinches-10000-first-prize",
+   "authority": "independent",
+   "title": "Techeconomy: MarkHack 1.0, LiveBIc clinches $10,000 first prize",
+   "checked": "2026-12-27"
+  },
+  "thisday23": {
+   "url": "https://www.thisdaylive.com/2023/07/14/markhack-2-0-aremu-ozi-zander-emerge-winners-as-top-5-finalists-to-get-50000-seed-capital/",
+   "authority": "independent",
+   "title": "ThisDay: Markhack 2.0, Aremu, Ozi, Zander emerge winners",
+   "checked": "2026-12-27"
+  },
+  "technext23": {
+   "url": "https://technext24.com/2023/07/11/markhack-2-0-top-5-finalists-emerge/",
+   "authority": "independent",
+   "title": "Technext: MarkHack 2.0, 5 finalists to receive $50,000 seed capital",
+   "checked": "2026-12-27"
+  },
+  "brandcom24": {
+   "url": "https://brandcom.ng/2024/07/09/martech-startups-get-usd-20000-boost-at-markhack-3-0-as-experts-chart-course-for-marketing-beyond-limits/",
+   "authority": "independent",
+   "title": "Brand Communicator: Martech startups get USD 20,000 boost at MarkHack 3.0",
+   "checked": "2026-12-27"
+  },
+  "tribune24": {
+   "url": "https://tribuneonlineng.com/?p=923997",
+   "authority": "independent",
+   "title": "Tribune: Martech startups get $20,000 boost at MarkHack 3.0",
+   "checked": "2026-12-27"
+  },
+  "techeconomy26": {
+   "url": "https://techeconomy.ng/markhack-5-0-celebrates-innovation-with-hackathon-and-the-2nd-nigeria-martech-award/",
+   "authority": "independent",
+   "title": "Techeconomy: MarkHack 5.0 celebrates innovation with hackathon and the 2nd Nigeria MarTech Award",
+   "checked": "2026-12-27"
+  },
+  "africa26": {
+   "url": "https://africa.com/event-recaps-reviews/markhack-5-0-celebrates-innovation-with-hackathon-and-the-2nd-nigeria-martech-award",
+   "authority": "independent",
+   "title": "Africa.com: MarkHack 5.0 celebrates innovation with hackathon and the 2nd Nigeria MarTech Award",
    "checked": "2026-12-27"
   }
  },
@@ -52,6 +100,465 @@
   }
  ],
  "editions": [
+  {
+   "label": "1.0",
+   "year": 2022,
+   "state": "Lagos",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "src": "guardian22",
+   "quote": "the maiden media and marketing hackathon",
+   "entries": [
+    {
+     "src": "techeconomy22",
+     "quote": "for developing a new platform for content creators to market and deliver their content.",
+     "team": "LiveBIc",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian22",
+        "techeconomy22"
+       ],
+       "quote": "LiveBIc won the star prize of $10,000 for developing a new platform for content creators",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 10000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "guardian22",
+         "techeconomy22"
+        ],
+        "quote": "LiveBIc won the star prize of $10,000 for developing a new platform for content creators"
+       }
+      }
+     ],
+     "summary": "Platform for creators to market and deliver content"
+    },
+    {
+     "src": "techeconomy22",
+     "quote": "for innovating a new way for social gifting and content monetization.",
+     "team": "Sprayme",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian22",
+        "techeconomy22"
+       ],
+       "quote": "Sprayme bagged the second spot, going home with $4,000 prize money",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 4000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "guardian22",
+         "techeconomy22"
+        ],
+        "quote": "Sprayme clinched the second position and $4,000 prize money"
+       }
+      }
+     ],
+     "summary": "Social gifting and content monetisation"
+    },
+    {
+     "src": "techeconomy22",
+     "quote": "an intuitive platform that helps brands connect and command higher brand loyalty.",
+     "team": "Reelbuzz",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian22",
+        "techeconomy22"
+       ],
+       "quote": "Reelbuzz came third with a $3,000 cash reward",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 3000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "guardian22",
+         "techeconomy22"
+        ],
+        "quote": "Reelbuzz emerged the third winner with $3,000"
+       }
+      }
+     ],
+     "summary": "Brand loyalty platform"
+    },
+    {
+     "src": "techeconomy22",
+     "quote": "directing the leads for businesses and turning them to paying customers.",
+     "team": "Innovatoras",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "techeconomy22"
+       ],
+       "quote": "Innovatoras took the fourth position as well as $2,000 prize money",
+       "rank": 4,
+       "prize": {
+        "kind": "cash",
+        "amount": 2000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "techeconomy22"
+        ],
+        "quote": "Innovatoras took the fourth position as well as $2,000 prize money"
+       }
+      }
+     ],
+     "summary": "Routes leads to businesses and converts them"
+    },
+    {
+     "src": "techeconomy22",
+     "quote": "developing a browser tool that provides its users the ability to block all unsolicited ads.",
+     "team": "Monify Cookies",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "guardian22",
+        "techeconomy22"
+       ],
+       "quote": "Monify Cookies nicked fifth position and got rewarded with $1,000",
+       "rank": 5,
+       "prize": {
+        "kind": "cash",
+        "amount": 1000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "guardian22",
+         "techeconomy22"
+        ],
+        "quote": "Monify Cookies, fifth position with $1,000"
+       }
+      }
+     ],
+     "summary": "Browser tool that blocks unsolicited ads"
+    }
+   ]
+  },
+  {
+   "label": "2.0",
+   "year": 2023,
+   "start_date": "2023-07-07",
+   "end_date": "2023-07-07",
+   "state": "Lagos",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "submission_count": 1365,
+   "src": "technext23",
+   "quote": "The event, which took place on Friday, July 7,",
+   "entries": [
+    {
+     "src": "thisday23",
+     "quote": "a robot-marketing tool that helps businesses run experiments to improve their product metric and conversion rate",
+     "team": "Aremu",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "thisday23",
+        "technext23"
+       ],
+       "quote": "Markhack 2.0: Aremu, Ozi, Zander Emerge Winners as Top 5 Finalists to Get $50,000 Seed Capital",
+       "rank": 1,
+       "prize": {
+        "kind": "cash",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "thisday23",
+         "technext23"
+        ],
+        "quote": "beat nine (9) other startups to clinch the grand prize of $5,000"
+       }
+      }
+     ],
+     "summary": "Marketing experiment tool for product metrics and conversion"
+    },
+    {
+     "src": "thisday23",
+     "quote": "a web application that helps businesses acquire, engage and manage customer conversions all from one place",
+     "team": "Ozi",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "thisday23",
+        "technext23"
+       ],
+       "quote": "Markhack 2.0: Aremu, Ozi, Zander Emerge Winners as Top 5 Finalists to Get $50,000 Seed Capital",
+       "rank": 2,
+       "prize": {
+        "kind": "cash",
+        "amount": 3000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "thisday23",
+         "technext23"
+        ],
+        "quote": "emerged as the first runner-up, carting away the sum of $3000"
+       }
+      }
+     ],
+     "summary": "Customer acquisition and engagement web app"
+    },
+    {
+     "src": "thisday23",
+     "quote": "a web-enabled and user-customised response AI tool for automating social media marketing/management",
+     "team": "Zander",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "thisday23",
+        "technext23"
+       ],
+       "quote": "Markhack 2.0: Aremu, Ozi, Zander Emerge Winners as Top 5 Finalists to Get $50,000 Seed Capital",
+       "rank": 3,
+       "prize": {
+        "kind": "cash",
+        "amount": 2000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "thisday23",
+         "technext23"
+        ],
+        "quote": "emerged as the second runner-up with a prize of $2000"
+       }
+      }
+     ],
+     "summary": "AI tool that automates social media marketing"
+    },
+    {
+     "src": "technext23",
+     "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen.",
+     "team": "Weeshr",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "technext23"
+       ],
+       "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen."
+      }
+     ]
+    },
+    {
+     "src": "technext23",
+     "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen.",
+     "team": "Markett AI",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "technext23"
+       ],
+       "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen."
+      }
+     ]
+    },
+    {
+     "src": "technext23",
+     "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen.",
+     "team": "VirtualX",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "technext23"
+       ],
+       "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen."
+      }
+     ]
+    },
+    {
+     "src": "technext23",
+     "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen.",
+     "team": "Contenting",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "technext23"
+       ],
+       "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen."
+      }
+     ]
+    },
+    {
+     "src": "technext23",
+     "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen.",
+     "team": "Shopalz",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "technext23"
+       ],
+       "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen."
+      }
+     ]
+    },
+    {
+     "src": "technext23",
+     "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen.",
+     "team": "ShopXR",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "technext23"
+       ],
+       "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen."
+      }
+     ]
+    },
+    {
+     "src": "technext23",
+     "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen.",
+     "team": "GetSeen",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "technext23"
+       ],
+       "quote": "Weeshr; Markett AI; VirtualX; Contenting; Shopalz; ShopXR and GetSeen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "3.0",
+   "year": 2024,
+   "state": "Lagos",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "submission_count": 75,
+   "src": "brandcom24",
+   "quote": "had 2,733 registrations and 75 startups from 4 countries submitting their innovative solutions for evaluation.",
+   "entries": [
+    {
+     "src": "brandcom24",
+     "quote": "And the winning team is Team Chao.",
+     "team": "Chao",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "brandcom24",
+        "tribune24"
+       ],
+       "quote": "And the winning team is Team Chao.",
+       "rank": 1
+      }
+     ]
+    },
+    {
+     "src": "brandcom24",
+     "quote": "They are followed by the first runners up, Team Market AI.",
+     "team": "Market AI",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "brandcom24",
+        "tribune24"
+       ],
+       "quote": "They are followed by the first runners up, Team Market AI.",
+       "rank": 2
+      }
+     ]
+    },
+    {
+     "src": "brandcom24",
+     "quote": "Second runners up winners are Team Convers AI.",
+     "team": "Convers AI",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "brandcom24",
+        "tribune24"
+       ],
+       "quote": "Second runners up winners are Team Convers AI.",
+       "rank": 3
+      }
+     ]
+    }
+   ]
+  },
   {
    "label": "4.0",
    "year": 2025,
@@ -241,6 +748,126 @@
      ]
     }
    ]
+  },
+  {
+   "label": "5.0",
+   "year": 2026,
+   "state": "Lagos",
+   "format": "unknown",
+   "nigeria_link": "held_in_nigeria",
+   "participant_count": 74,
+   "src": "techeconomy26",
+   "quote": "A total of 74 startups participated in the pitching sessions.",
+   "entries": [
+    {
+     "src": "techeconomy26",
+     "quote": "Team Lena emerged as the overall winner",
+     "team": "Lena",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "techeconomy26",
+        "africa26"
+       ],
+       "quote": "Team Lena emerged as the overall winner",
+       "rank": 1
+      }
+     ]
+    },
+    {
+     "src": "techeconomy26",
+     "quote": "Team Market Navigators secured second place as first runner-up",
+     "team": "Market Navigators",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "techeconomy26",
+        "africa26"
+       ],
+       "quote": "Team Market Navigators secured second place as first runner-up",
+       "rank": 2
+      }
+     ]
+    },
+    {
+     "src": "techeconomy26",
+     "quote": "Team Adminting took third place as second runner-up",
+     "team": "Adminting",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "src": [
+        "techeconomy26",
+        "africa26"
+       ],
+       "quote": "Team Adminting took third place as second runner-up",
+       "rank": 3
+      }
+     ]
+    },
+    {
+     "src": "techeconomy26",
+     "quote": "six startups advanced to the final day: Market Navigators, Adminting, Movable Games, Edenn, Lena, and Readversity",
+     "team": "Movable Games",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "techeconomy26"
+       ],
+       "quote": "six startups advanced to the final day: Market Navigators, Adminting, Movable Games, Edenn, Lena, and Readversity"
+      }
+     ]
+    },
+    {
+     "src": "techeconomy26",
+     "quote": "six startups advanced to the final day: Market Navigators, Adminting, Movable Games, Edenn, Lena, and Readversity",
+     "team": "Edenn",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "techeconomy26"
+       ],
+       "quote": "six startups advanced to the final day: Market Navigators, Adminting, Movable Games, Edenn, Lena, and Readversity"
+      }
+     ]
+    },
+    {
+     "src": "techeconomy26",
+     "quote": "six startups advanced to the final day: Market Navigators, Adminting, Movable Games, Edenn, Lena, and Readversity",
+     "team": "Readversity",
+     "domains": [
+      "Marketing"
+     ],
+     "results": [
+      {
+       "type": "finalist",
+       "src": [
+        "techeconomy26"
+       ],
+       "quote": "six startups advanced to the final day: Market Navigators, Adminting, Movable Games, Edenn, Lena, and Readversity"
+      }
+     ]
+    }
+   ]
   }
  ],
  "conflicts": [
@@ -265,12 +892,31 @@
      "quote": "Introducing the Champions of MarkHack 4.0 – Team Blue Sands STEM Labs!"
     }
    ]
+  },
+  {
+   "edition": "3.0",
+   "field": "third_place_name",
+   "note": "Brand Communicator spells it Convers AI, Tribune spells it Converse AI.",
+   "claims": [
+    {
+     "value": "Convers AI",
+     "src": "brandcom24",
+     "quote": "Second runners up winners are Team Convers AI."
+    },
+    {
+     "value": "Converse AI",
+     "src": "tribune24",
+     "quote": "Team Converse AI, Team Market AI and Team Chao, second, first runners up, and star prize winner respectively"
+    }
+   ]
   }
  ],
  "unknown": [
-  "editions 1.0 to 3.0 and their years",
-  "event date and venue",
-  "what each team built or pitched",
-  "value of the laptops given to the other finalists"
+  "the fourth and fifth 2.0 finalists who got incubation",
+  "prize split of the 3.0 $20,000 pool",
+  "5.0 prize amounts",
+  "what the 3.0, 4.0 and 5.0 teams built",
+  "exact dates of 1.0, 3.0, 4.0 and 5.0",
+  "value of the laptops given to the other 4.0 finalists"
  ]
 }
