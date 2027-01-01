@@ -1,0 +1,139 @@
+{
+ "id": "africa-creative-market-hackathon",
+ "hackathon": {
+  "name": "Africa Creative Market Hackathon",
+  "aliases": [
+   "ACM Hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2025
+ },
+ "sources": {
+  "bd": {
+   "url": "https://businessday.ng/bd-weekender/article/africa-creative-market-2025-showcasing-africas-creative-excellence-and-global-partnerships/",
+   "authority": "independent",
+   "title": "BusinessDay: Africa Creative Market 2025",
+   "checked": "2027-01-01"
+  },
+  "arise": {
+   "url": "https://www.arise.tv/africa-creative-market-2025-showcases-innovation-talent-investment/",
+   "authority": "independent",
+   "title": "Arise News: Africa Creative Market 2025 Showcases Innovation, Talent, Investment",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Africa Creative Market",
+   "role": "host",
+   "src": "bd",
+   "quote": "the ACM Hackathon brought together 27 teams"
+  },
+  {
+   "name": "Ascend Studios Foundation",
+   "role": "sponsor",
+   "src": "bd",
+   "quote": "Supported by Ascend Studios Foundation, Amazon Web Services (AWS), CcHub, Africa Creative Market (ACM), and NITDA"
+  },
+  {
+   "name": "Amazon Web Services (AWS)",
+   "role": "sponsor",
+   "src": "bd",
+   "quote": "Supported by Ascend Studios Foundation, Amazon Web Services (AWS), CcHub, Africa Creative Market (ACM), and NITDA"
+  },
+  {
+   "name": "CcHub",
+   "role": "sponsor",
+   "src": "bd",
+   "quote": "Supported by Ascend Studios Foundation, Amazon Web Services (AWS), CcHub, Africa Creative Market (ACM), and NITDA"
+  },
+  {
+   "name": "NITDA",
+   "role": "sponsor",
+   "src": "bd",
+   "quote": "Supported by Ascend Studios Foundation, Amazon Web Services (AWS), CcHub, Africa Creative Market (ACM), and NITDA"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Music and film distribution in Africa",
+   "participant_count": 107,
+   "team_count": 27,
+   "src": "bd",
+   "quote": "the ACM Hackathon brought together 27 teams (107 participants)",
+   "entries": [
+    {
+     "src": "bd",
+     "quote": "FairPlay emerged as the overall winner, claiming the ₦10 million grand prize",
+     "project": "FairPlay",
+     "domains": [
+      "Media"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "bd",
+        "arise"
+       ],
+       "quote": "FairPlay emerged as the overall winner",
+       "prize": {
+        "kind": "cash",
+        "amount": 10000000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "bd"
+        ],
+        "quote": "FairPlay emerged as the overall winner, claiming the ₦10 million grand prize"
+       }
+      }
+     ]
+    },
+    {
+     "src": "bd",
+     "quote": "Jara and Polaroid secured the first and second runner-up positions, respectively",
+     "project": "Jara",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "bd"
+       ],
+       "quote": "Jara and Polaroid secured the first and second runner-up positions, respectively"
+      }
+     ]
+    },
+    {
+     "src": "bd",
+     "quote": "Jara and Polaroid secured the first and second runner-up positions, respectively",
+     "project": "Polaroid",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "bd"
+       ],
+       "quote": "Jara and Polaroid secured the first and second runner-up positions, respectively"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "the hackathon's own dates and venue (BusinessDay gives 16-19 September 2025 at Landmark Event Centre, Lagos, for the whole market)",
+  "judging criteria",
+  "what Jara and Polaroid built, and any prizes they won",
+  "the other 24 teams",
+  "when the grand prize was paid"
+ ]
+}
