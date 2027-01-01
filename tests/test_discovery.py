@@ -24,10 +24,11 @@ def test_url_normalisation():
 
 
 def test_priority_states_lead_but_others_are_covered():
-    queries = query_generator.generate(limit=40)
+    years = list(range(2026, 2019, -1))
+    queries = query_generator.generate(limit=40, years=years)
     assert queries[0] == '"Lagos" "hackathon" 2026 winners'
     assert any("Abia State" in q for q in queries)
-    demoted = query_generator.generate(limit=40, yields={queries[0]: 0})
+    demoted = query_generator.generate(limit=40, years=years, yields={queries[0]: 0})
     assert demoted[0] != queries[0]
 
 
