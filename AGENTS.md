@@ -28,6 +28,17 @@ This repository is public. It stores sourced hackathon records for Nana, the hac
 - `nana-data/` holds the owner's ideas, choices and predictions. Never commit it or copy from it into public files.
 - Nana's tracking workflow is in the skill's `references/hackathon-tracking.md`.
 
+## When the owner chooses an idea
+
+When the owner says they will go forward with an idea for a hackathon, make a chosen idea dossier without being asked. It is one document the owner can edit, in four parts:
+
+1. Registration: every field on the registration form with the exact value to enter, checked on the live form where possible. Flag fields you could not see or fill, eligibility rules, and any step that accepts terms or submits, which stays the owner's.
+2. The idea as chosen: the problem, who has it, what the idea does, and why it won over the other ideas, with their scores.
+3. One-page PRD: stack, core flow, data model, MVP scope and what is left out, with a flow diagram.
+4. Presentation: what to show, a timed demo script, what to centre on, likely judge questions with answers, claims never to make, and research on the judges. Label anything inferred.
+
+Link the dossier from that hackathon's record in `nana-data/`, not from public files, because the choice is private.
+
 ## Before committing
 
 Run `uv run ruff check .` and `uv run pytest -q`. The tests need PostgreSQL; set `NHI_TEST_DATABASE_URL` to an empty test database. Do not push unless the owner asks.
