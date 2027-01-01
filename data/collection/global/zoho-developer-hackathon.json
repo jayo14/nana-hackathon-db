@@ -1,0 +1,64 @@
+{
+ "id": "zoho-developer-hackathon",
+ "hackathon": {
+  "name": "Zoho Developer Community Hackathon",
+  "aliases": [
+   "ZDC Hackathon",
+   "Zohotshot"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2024
+ },
+ "sources": {
+  "zdc26": {
+   "url": "https://community.zoho.com/developer/hackathon/2026/",
+   "authority": "official",
+   "title": "Zoho Developer Community Hackathon 2026",
+   "checked": "2027-01-02"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Zoho Developer Community (Zoho Corporation)",
+   "role": "host",
+   "src": "zdc26",
+   "quote": "The Zoho Developer Community Hackathon is back for its third year."
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "start_date": "2027-01-04",
+   "end_date": "2027-01-31",
+   "format": "virtual",
+   "nigeria_link": "global_online",
+   "participant_count": null,
+   "submission_count": null,
+   "team_size_max": 3,
+   "prize_pool": "Prizes worth $1000 and Zoho Developer Community Merchandise for the top 3 overall winners",
+   "judging_criteria": [
+    "Problem Statement & Use Case",
+    "Solution & Application Scope",
+    "Compulsory Sample Data",
+    "Presentation and Recorded Demo",
+    "Product Flow Diagram",
+    "UI/UX",
+    "Innovation & Creativity",
+    "Originality",
+    "Rate of Completion"
+   ],
+   "judging_weights": null,
+   "src": "zdc26",
+   "quote": "Develop your project in the designated Zoho One test account. ... Jan 4 \u2013 Jan 31",
+   "entries": []
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "the 2024 and 2025 editions and their winners, which are not recorded in this file yet",
+  "weights for the nine judging criteria; the page lists them without weights",
+  "how many teams registered for 2026",
+  "2026 results, due from Feb 1 2027"
+ ]
+}
