@@ -1,0 +1,178 @@
+{
+ "id": "nomba-devcareer-hackathon",
+ "hackathon": {
+  "name": "Nomba x DevCareer Hackathon",
+  "aliases": [
+   "Nomba Hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "nomba": {
+   "url": "https://nomba.com/blog/17-year-old-wins-nomba-x-devcareer-hackathon-walks-away-with-4000",
+   "authority": "official",
+   "title": "Nomba Blog: Nomba x DevCareer Hackathon winners",
+   "checked": "2027-01-01"
+  },
+  "metrics": {
+   "url": "https://themetricsng.com/teenager-wins-nomba-hackathon-with-ai-tool-for-smes/",
+   "authority": "independent",
+   "title": "The Metrics: Teenager wins Nomba Hackathon with AI tool for SMEs",
+   "checked": "2027-01-01"
+  },
+  "listing": {
+   "url": "https://internshala.com/competitions/nomba-x-devcareer-hackathon-2026/",
+   "authority": "independent",
+   "title": "Internshala: Nomba x DevCareer Hackathon 2026",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Nomba",
+   "role": "host",
+   "src": "nomba",
+   "quote": "Nomba and DevCareer ran the hackathon over five weeks"
+  },
+  {
+   "name": "DevCareer",
+   "role": "co-host",
+   "src": "nomba",
+   "quote": "Nomba and DevCareer ran the hackathon over five weeks"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "start_date": "2026-06-08",
+   "end_date": "2026-07-18",
+   "format": "virtual",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Payment technology, fintech innovation, and real-world payment integrations",
+   "src": "listing",
+   "quote": "5-week fully virtual developer hackathon",
+   "entries": [
+    {
+     "src": "nomba",
+     "quote": "an AI built into WhatsApp that helps small business owners track credit sales using voice notes in their own language",
+     "project": "PayWise",
+     "summary": "WhatsApp assistant that turns traders' voice notes in their own language into credit-sale records, sends reminders and marks debts settled",
+     "domains": [
+      "Fintech",
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "nomba",
+        "metrics"
+       ],
+       "quote": "PayWise secured the first prize of $4,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 4000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "nomba",
+         "metrics"
+        ],
+        "quote": "PayWise secured the first prize of $4,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "nomba",
+     "quote": "a money pooling tool built for how Nigerians already save together informally",
+     "project": "Glasspot",
+     "summary": "Group savings pot that releases money only when an agreed rule is met, such as a target, date, schedule or member approval",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "nomba",
+        "metrics"
+       ],
+       "quote": "Glasspot emerged second with a $1,500 prize",
+       "prize": {
+        "kind": "cash",
+        "amount": 1500,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "nomba",
+         "metrics"
+        ],
+        "quote": "Glasspot emerged second with a $1,500 prize"
+       }
+      }
+     ]
+    },
+    {
+     "src": "nomba",
+     "quote": "a payment routing layer built for developers instead of consumers",
+     "project": "Paye",
+     "summary": "One integration that routes payments across Nomba, OPay, Paystack and Flutterwave, with provider switching from a dashboard",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "nomba",
+        "metrics"
+       ],
+       "quote": "Third place went to Paye",
+       "prize": {
+        "kind": "cash",
+        "amount": 1000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "nomba"
+        ],
+        "quote": "Third place, and $1,000, went to"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "edition": "2026",
+   "field": "dates",
+   "note": "The listing gives the whole programme; the organiser gives the main challenge inside it",
+   "claims": [
+    {
+     "value": "2026-06-08 to 2026-07-18",
+     "src": "listing",
+     "quote": "8 June – 18 July 2026"
+    },
+    {
+     "value": "2026-06-30 to 2026-07-07",
+     "src": "nomba",
+     "quote": "a main challenge that ran from June 30 to July 7"
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "the seven other shortlisted entries (the organiser says ten made the shortlist)",
+  "judging criteria and weights",
+  "judges' comments on the placed entries",
+  "whether the final demo day was online or in person"
+ ]
+}
