@@ -2,6 +2,16 @@
 
 This repository is public. It stores sourced hackathon records for Nana, the hackathon strategy skill.
 
+## Keep `continue.md` current
+
+`continue.md` is the private handover file, so work can carry on in another chat, tool or computer.
+
+- Read it before starting, if it exists.
+- Update it before finishing any task that changes a decision, score, next step, file, contact or result. Do this without being asked.
+- Change the affected sections and the "Last updated" date, then add one line to its log. Keep it short: replace old facts instead of piling up new ones.
+- Record only what was said, done or checked. Mark anything unconfirmed.
+- Never commit it or copy from it into public files. If it is missing, ask the owner before creating a new one.
+
 ## Recording an event or result
 
 - Nigerian events go in `data/collection/events/`, one file per series. Results from elsewhere go in `data/collection/global/`. Copy the format of an existing file.
@@ -14,6 +24,7 @@ This repository is public. It stores sourced hackathon records for Nana, the hac
 
 ## Keep private
 
+- `continue.md` and `hsil-2027.md` hold private plans. Never commit them. In a fresh clone, add them and `nana-data/` to `.git/info/exclude` first.
 - `nana-data/` holds the owner's ideas, choices and predictions. Never commit it or copy from it into public files.
 - Nana's tracking workflow is in the skill's `references/hackathon-tracking.md`.
 
