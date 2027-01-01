@@ -1,0 +1,73 @@
+{
+ "id": "tezos-evm-ai",
+ "hackathon": {
+  "name": "Tezos EVM (Etherlink) AI Hackathon",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "s1_official": {
+   "url": "https://tezosevm.nowmedia.co/rules",
+   "authority": "official",
+   "title": "Tezos EVM (Etherlink) AI Hackathon — Arbiter",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Now Media + Trilitech",
+   "role": "host",
+   "src": "s1_official",
+   "quote": "Judges: escrow utility, excellent documentation, live Telegram bot judges could use. 2nd No-Code Agent Builder $1500, 3rd Slash Market $1000"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "format": "virtual",
+   "nigeria_link": "global_online_nigerian_winner",
+   "src": "s1_official",
+   "quote": "Judges: escrow utility, excellent documentation, live Telegram bot judges could use. 2nd No-Code Agent Builder $1500, 3rd Slash Market $1000",
+   "entries": [
+    {
+     "src": "s1_official",
+     "quote": "Judges: escrow utility, excellent documentation, live Telegram bot judges could use. 2nd No-Code Agent Builder $1500, 3rd Slash Market $1000",
+     "project": "Arbiter",
+     "team": "Enoch Idowu (@enochidx/@dreyethh)",
+     "summary": "AI-verdict escrow for freelance work",
+     "mechanism": "guardrail_before_action; funds held, AI evaluates delivery, release/refund; live Telegram bot",
+     "domains": [
+      "AI and agents",
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "s1_official"
+       ],
+       "quote": "Judges: escrow utility, excellent documentation, live Telegram bot judges could use. 2nd No-Code Agent Builder $1500, 3rd Slash Market $1000",
+       "prize": {
+        "kind": "cash",
+        "amount": 2500,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "s1_official"
+        ],
+        "quote": "Judges: escrow utility, excellent documentation, live Telegram bot judges could use. 2nd No-Code Agent Builder $1500, 3rd Slash Market $1000"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "2027 edition: no evidence"
+ ]
+}

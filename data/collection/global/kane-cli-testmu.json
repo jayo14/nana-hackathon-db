@@ -1,0 +1,72 @@
+{
+ "id": "kane-cli-testmu",
+ "hackathon": {
+  "name": "Kane CLI Hackathon",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "s1_official": {
+   "url": "https://www.testmuai.com/kane-cli/showcase/returntrip/",
+   "authority": "official",
+   "title": "Kane CLI Hackathon — ReturnTrip",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "TestMu AI",
+   "role": "host",
+   "src": "s1_official",
+   "quote": "Nigeria explicit eligible; team Popoola Timothy + Divine Dilibe"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "format": "online",
+   "nigeria_link": "global_online",
+   "src": "s1_official",
+   "quote": "Nigeria explicit eligible; team Popoola Timothy + Divine Dilibe",
+   "entries": [
+    {
+     "src": "s1_official",
+     "quote": "Nigeria explicit eligible; team Popoola Timothy + Divine Dilibe",
+     "project": "ReturnTrip",
+     "team": "Timothy Popoola (@winsznx)",
+     "summary": "Catches silent import corruption via export/re-upload/re-export byte proof",
+     "mechanism": "guardrail; only clean rerun counts",
+     "domains": [
+      "AI and agents"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "s1_official"
+       ],
+       "quote": "Nigeria explicit eligible; team Popoola Timothy + Divine Dilibe",
+       "prize": {
+        "kind": "cash",
+        "amount": 500,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "s1_official"
+        ],
+        "quote": "Nigeria explicit eligible; team Popoola Timothy + Divine Dilibe"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "Advertised prize is not proof of receipt"
+ ]
+}
