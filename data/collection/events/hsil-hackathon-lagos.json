@@ -1,0 +1,187 @@
+{
+ "id": "hsil-hackathon-lagos",
+ "hackathon": {
+  "name": "HSIL Hackathon (Lagos Hub)",
+  "aliases": [
+   "Harvard HSIL Hackathon Lagos",
+   "Health Systems Innovation Lab Hackathon Lagos"
+  ],
+  "recurrence": "annual",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "lagos_hub": {
+   "url": "https://bwanalytics.com.ng/hsil-hackathon-lagos-hub/",
+   "authority": "official",
+   "title": "BW Analytics: HSIL Hackathon - Lagos Hub",
+   "checked": "2027-01-01"
+  },
+  "guide27": {
+   "url": "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL_Hackathon_Participant_Guide_2027.pdf",
+   "authority": "official",
+   "title": "HSIL Hackathon 2027: Guide for Participants",
+   "checked": "2027-01-01"
+  },
+  "harvard27": {
+   "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
+   "authority": "official",
+   "title": "Harvard T.H. Chan School: HSIL Hackathon 2027",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Health Systems Innovation Lab, Harvard T.H. Chan School of Public Health",
+   "role": "host",
+   "src": "lagos_hub",
+   "quote": "The event was organized by Harvard’s Health Systems Innovation Lab (HSIL), Lagos State University College of Medicine (LASUCOM), and BW Analytics."
+  },
+  {
+   "name": "Lagos State University College of Medicine (LASUCOM)",
+   "role": "co-host",
+   "src": "harvard27",
+   "quote": "Lagos · LASUCOM & BW Analytics"
+  },
+  {
+   "name": "BW Analytics",
+   "role": "co-host",
+   "src": "harvard27",
+   "quote": "Lagos · LASUCOM & BW Analytics"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "start_date": "2026-04-10",
+   "end_date": "2026-04-11",
+   "state": "Lagos",
+   "city": "Ikeja",
+   "venue": "LASUCOM Medical Sciences Building",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Building High Value Health Systems: Leveraging AI",
+   "participant_count": null,
+   "submission_count": 15,
+   "src": "lagos_hub",
+   "quote": "after review, 15 teams participated in the two-day hackathon.",
+   "entries": [
+    {
+     "src": "lagos_hub",
+     "quote": "PharmChain, predictive, AI-powered drug intelligence and verification solution designed to secure pharmaceutical supply chains and prevent counterfeit medicines from reaching patients.",
+     "team": "FCMF",
+     "project": "PharmChain",
+     "summary": "AI drug intelligence and verification to secure pharmaceutical supply chains against counterfeits",
+     "domains": [
+      "Healthtech",
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "lagos_hub"
+       ],
+       "quote": "Team FCMF and their Prize money of ₦500,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "lagos_hub"
+        ],
+        "quote": "Team FCMF and their Prize money of ₦500,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "lagos_hub",
+     "quote": "Losing out very narrowly to the first-placed team, Team ONTRIA developed XYLA (Xtending Your Life’s Adherence), a smart medication adherence platform",
+     "team": "ONTRIA",
+     "project": "XYLA",
+     "summary": "Medication adherence platform linking patients, doctors and caregivers, with reminders and non-adherence prediction",
+     "domains": [
+      "Healthtech",
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "lagos_hub"
+       ],
+       "quote": "Team ONTRIA and their Prize money of ₦300,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 300000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "lagos_hub"
+        ],
+        "quote": "Team ONTRIA and their Prize money of ₦300,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "lagos_hub",
+     "quote": "The team developed an AI-powered hospital recommendation system designed to help people experiencing medical emergencies quickly identify the most appropriate healthcare facility.",
+     "team": "MEDICKORE",
+     "summary": "AI hospital recommendation for medical emergencies, by proximity, beds and expertise",
+     "domains": [
+      "Healthtech",
+      "AI"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "lagos_hub"
+       ],
+       "quote": "Team MEDICKORE and their Prize money of ₦200,000",
+       "prize": {
+        "kind": "cash",
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "lagos_hub"
+        ],
+        "quote": "Team MEDICKORE and their Prize money of ₦200,000"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2027",
+   "year": 2027,
+   "start_date": "2027-04-16",
+   "end_date": "2027-04-17",
+   "state": "Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "theme": "Building High-Value Health Systems: Leveraging AI",
+   "participant_count": null,
+   "submission_count": null,
+   "src": "guide27",
+   "quote": "This year's Hackathon takes place on Friday 16 and Saturday 17 April 2027.",
+   "entries": []
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "the 12 teams of 2026 outside the top three",
+  "the name of MEDICKORE's project",
+  "whether 3rd place for MEDICKORE is stated in words; it is read from the page order and prize size",
+  "the 2027 Lagos venue and results (the event is on 16-17 April 2027)",
+  "winners of the 2026 Ogun hub at Babcock University, which is a separate hub"
+ ]
+}
