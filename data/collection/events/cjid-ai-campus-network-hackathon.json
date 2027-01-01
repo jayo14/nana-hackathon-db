@@ -1,0 +1,131 @@
+{
+ "id": "cjid-ai-campus-network-hackathon",
+ "hackathon": {
+  "name": "CJID AI Campus Network Demo and Hackathon",
+  "aliases": [
+   "CJID Hackathon"
+  ],
+  "recurrence": "unknown",
+  "first_known_year": 2025
+ },
+ "sources": {
+  "mcs": {
+   "url": "https://mediacareerng.org/fact-checking-app-tops-ai-campus-network-demo/",
+   "authority": "independent",
+   "title": "Media Career Services: Fact-Checking app tops AI Campus Network Demo",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Centre for Journalism Innovation and Development (CJID)",
+   "role": "host",
+   "src": "mcs",
+   "quote": "held last week at the University of Lagos by the Centre for Journalism Innovation and Development (CJID)."
+  }
+ ],
+ "editions": [
+  {
+   "label": "2025",
+   "year": 2025,
+   "state": "Lagos",
+   "city": "Lagos",
+   "venue": "University of Lagos",
+   "format": "physical",
+   "nigeria_link": "held_in_nigeria",
+   "src": "mcs",
+   "quote": "AI Campus Network Demo and Hackathon held last week at the University of Lagos",
+   "entries": [
+    {
+     "src": "mcs",
+     "quote": "Verifact is an AI-powered news verification system to checkmate misinformation",
+     "team": "BitNomads",
+     "project": "Verifact",
+     "summary": "AI news verification that labels a claim verified, debunked or inconclusive, answers in the user's language and has a browser extension",
+     "domains": [
+      "AI",
+      "Media"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "mcs"
+       ],
+       "quote": "A fact-checking app, Verifact has emerged top at the AI Campus Network Demo and Hackathon",
+       "prize": {
+        "kind": "cash",
+        "amount": 500000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "mcs"
+        ],
+        "quote": "Verifact got N500,000 support"
+       }
+      }
+     ]
+    },
+    {
+     "src": "mcs",
+     "quote": "HealthMate AI was the first runner up",
+     "project": "HealthMate AI",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 2,
+       "src": [
+        "mcs"
+       ],
+       "quote": "HealthMate AI was the first runner up",
+       "prize": {
+        "kind": "cash",
+        "amount": 300000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "mcs"
+        ],
+        "quote": "HealthMate, N300,000"
+       }
+      }
+     ]
+    },
+    {
+     "src": "mcs",
+     "quote": "AidCare was the second runner up.",
+     "project": "AidCare",
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "mcs"
+       ],
+       "quote": "AidCare was the second runner up.",
+       "prize": {
+        "kind": "cash",
+        "amount": 200000,
+        "currency": "NGN",
+        "state": "awarded",
+        "src": [
+         "mcs"
+        ],
+        "quote": "AidCare, N200,000."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "exact event dates (the article is dated 7 June 2025 and says last week)",
+  "number of teams",
+  "judging criteria",
+  "teams behind HealthMate AI and AidCare, and what they built",
+  "other participating projects"
+ ]
+}
