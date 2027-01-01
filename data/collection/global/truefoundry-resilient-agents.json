@@ -8,10 +8,10 @@
  },
  "sources": {
   "s1_organiser": {
-   "url": "https://www.linkedin.com/posts/mnvsk97_resilient-agents-hackathon-by-truefoundry-share-7470952532501131264-1ROc",
    "authority": "organiser",
    "title": "TrueFoundry x AWS Resilient Agents Hackathon — Backstop",
-   "checked": "2027-01-01"
+   "checked": "2027-01-01",
+   "url_withheld": true
   }
  },
  "organisers": [
@@ -26,7 +26,7 @@
   {
    "label": "2026",
    "year": 2026,
-   "format": "online",
+   "format": "virtual",
    "nigeria_link": "global_online_nigerian_winner",
    "src": "s1_organiser",
    "quote": "Also Best Social Media; credits extra; prize detail secondary",
@@ -35,7 +35,6 @@
      "src": "s1_organiser",
      "quote": "Also Best Social Media; credits extra; prize detail secondary",
      "project": "Backstop",
-     "team": "Enoch Idowu; Arowosafe Damilare",
      "summary": "SRE agent validates/blocks dangerous actions before execution",
      "mechanism": "guardrail_before_action; human escalation",
      "domains": [

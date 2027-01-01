@@ -26,7 +26,7 @@
   {
    "label": "2026",
    "year": 2026,
-   "format": "online",
+   "format": "virtual",
    "nigeria_link": "global_online",
    "src": "s1_official",
    "quote": "Honorable mention no prize; not in Wrapped 23",
@@ -35,7 +35,6 @@
      "src": "s1_official",
      "quote": "Honorable mention no prize; not in Wrapped 23",
      "project": "Remlo",
-     "team": "Timothy Popoola (@winsznx)",
      "summary": "Borderless enterprise payroll HTTP 402",
      "mechanism": "guardrail",
      "domains": [

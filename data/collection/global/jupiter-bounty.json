@@ -19,23 +19,22 @@
    "name": "Jupiter",
    "role": "host",
    "src": "s1_official",
-   "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel"
+   "quote": "Same as DX bounty, do not double-count Frontier Sidetrack relabel"
   }
  ],
  "editions": [
   {
    "label": "2026",
    "year": 2026,
-   "format": "online",
+   "format": "virtual",
    "nigeria_link": "global_online",
    "src": "s1_official",
-   "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel",
+   "quote": "Same as DX bounty, do not double-count Frontier Sidetrack relabel",
    "entries": [
     {
      "src": "s1_official",
-     "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel",
+     "quote": "Same as DX bounty, do not double-count Frontier Sidetrack relabel",
      "project": "Artomik",
-     "team": "Timothy Popoola (@winsznx)",
      "summary": "DX report bounty, 258 entries",
      "mechanism": "",
      "domains": [
@@ -48,7 +47,7 @@
        "src": [
         "s1_official"
        ],
-       "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel",
+       "quote": "Same as DX bounty, do not double-count Frontier Sidetrack relabel",
        "prize": {
         "kind": "cash",
         "amount": 500,
@@ -57,7 +56,7 @@
         "src": [
          "s1_official"
         ],
-        "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel"
+        "quote": "Same as DX bounty, do not double-count Frontier Sidetrack relabel"
        }
       }
      ]

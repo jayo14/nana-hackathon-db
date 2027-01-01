@@ -8,10 +8,10 @@
  },
  "sources": {
   "s1_official": {
-   "url": "https://www.wemakedevs.org/winsznx",
    "authority": "official",
    "title": "Flip the Switch (WeMakeDevs x Switch) — Reissue",
-   "checked": "2027-01-01"
+   "checked": "2027-01-01",
+   "url_withheld": true
   }
  },
  "organisers": [
@@ -26,7 +26,7 @@
   {
    "label": "2026",
    "year": 2026,
-   "format": "online",
+   "format": "virtual",
    "nigeria_link": "global_online",
    "src": "s1_official",
    "quote": "Top20 Projects verified; Top5 Post social side-track unverified; Dibs/CareCircle won $2k tracks",
@@ -35,7 +35,6 @@
      "src": "s1_official",
      "quote": "Top20 Projects verified; Top5 Post social side-track unverified; Dibs/CareCircle won $2k tracks",
      "project": "Reissue",
-     "team": "Timothy Popoola (@winsznx)",
      "summary": "Invoice vs packing-list mismatch agent team in Slack/Telegram",
      "mechanism": "named_operator workflow",
      "domains": [

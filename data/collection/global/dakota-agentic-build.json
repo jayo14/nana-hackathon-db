@@ -26,7 +26,7 @@
   {
    "label": "2026",
    "year": 2026,
-   "format": "online",
+   "format": "virtual",
    "nigeria_link": "global_online_nigerian_winner",
    "src": "s1_organiser",
    "quote": "Organiser confirmed first place; $27500 prize self-reported only, no official prize found",
@@ -35,7 +35,6 @@
      "src": "s1_organiser",
      "quote": "Organiser confirmed first place; $27500 prize self-reported only, no official prize found",
      "project": "GuildPay",
-     "team": "Enoch Idowu (@enochidx/@dreyethh)",
      "summary": "Neobank for esports guilds: KYB, USD/USDC treasury, ACH player payouts on Dakota rails",
      "mechanism": "sponsor_api_in_core; built in 2h vs 9h bar; named_user",
      "domains": [

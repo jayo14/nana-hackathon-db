@@ -26,7 +26,7 @@
   {
    "label": "2026",
    "year": 2026,
-   "format": "online",
+   "format": "virtual",
    "nigeria_link": "global_online_nigerian_winner",
    "src": "s1_official",
    "quote": "Judges: complete demonstrable verifiable closed loop. FiberGuard Session look-alike 3rd in category",
@@ -35,7 +35,6 @@
      "src": "s1_official",
      "quote": "Judges: complete demonstrable verifiable closed loop. FiberGuard Session look-alike 3rd in category",
      "project": "Clasp",
-     "team": "Enoch Idowu (@enochidx/@dreyethh)",
      "summary": "Scoped revocable wallet sessions so apps/agents never hold permanent Fiber credentials",
      "mechanism": "guardrail_before_action; policy engine; allow-listed gateway; TS SDK",
      "domains": [

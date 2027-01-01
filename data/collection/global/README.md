@@ -10,8 +10,11 @@ Rules:
   Self-reported claims stay out until verified; a claim is not a result.
 - Prize `state: awarded` means the official prize for the placing; it is not proof of receipt.
   `state: claimed` means self-reported/advertised only.
+- People's names and handles are not kept here. Source links that carry one are marked
+  `url_withheld`.
+- `format` uses the database values: `physical`, `virtual`, `hybrid` or `unknown`.
 - Unknown outcome is not a loss. Winner-only additions are a biased sample.
 
-Added 2027-01-01 from the Enoch Idowu (@enochidx) / Tim (@winsznx) winner study:
+Added 2027-01-01 from a study of two repeat winners:
 10 verified global results. Squad Hackathon 3.0 (Guild, 1st) already exists in the
 Nigerian collection and was not duplicated.

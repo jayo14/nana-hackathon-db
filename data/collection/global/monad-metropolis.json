@@ -26,7 +26,7 @@
   {
    "label": "2026",
    "year": 2026,
-   "format": "global online",
+   "format": "virtual",
    "nigeria_link": "global_online_nigerian_winner",
    "src": "s1_independent",
    "quote": "Tab 1st, Spoke 2nd, Trendr 3rd in Nansen bounty",
@@ -35,7 +35,6 @@
      "src": "s1_independent",
      "quote": "Tab 1st, Spoke 2nd, Trendr 3rd in Nansen bounty",
      "project": "Spoke",
-     "team": "dreyethh; enochid",
      "summary": "",
      "mechanism": "",
      "domains": [

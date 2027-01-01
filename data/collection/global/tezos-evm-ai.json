@@ -35,7 +35,6 @@
      "src": "s1_official",
      "quote": "Judges: escrow utility, excellent documentation, live Telegram bot judges could use. 2nd No-Code Agent Builder $1500, 3rd Slash Market $1000",
      "project": "Arbiter",
-     "team": "Enoch Idowu (@enochidx/@dreyethh)",
      "summary": "AI-verdict escrow for freelance work",
      "mechanism": "guardrail_before_action; funds held, AI evaluates delivery, release/refund; live Telegram bot",
      "domains": [

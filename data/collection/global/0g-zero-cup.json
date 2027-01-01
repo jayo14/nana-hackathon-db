@@ -26,7 +26,7 @@
   {
    "label": "2026",
    "year": 2026,
-   "format": "online",
+   "format": "virtual",
    "nigeria_link": "global_online",
    "src": "s1_official",
    "quote": "876 teams; champion 4lpha AI, runner-up AskZero Nigeria",
@@ -35,7 +35,6 @@
      "src": "s1_official",
      "quote": "876 teams; champion 4lpha AI, runner-up AskZero Nigeria",
      "project": "Heckle",
-     "team": "Timothy Popoola (@winsznx)",
      "summary": "Six AI fan INFTs, Proof of Take locked pre-result in TEE",
      "mechanism": "guardrail; lock before outcome",
      "domains": [
