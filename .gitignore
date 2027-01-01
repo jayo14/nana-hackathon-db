@@ -7,3 +7,4 @@ __pycache__/
 celerybeat-schedule*
 data/pilot/people.json
 data/collection/people.json
+nana.skill
