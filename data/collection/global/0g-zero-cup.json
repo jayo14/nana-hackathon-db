@@ -1,0 +1,73 @@
+{
+ "id": "0g-zero-cup",
+ "hackathon": {
+  "name": "0G Zero Cup",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "s1_official": {
+   "url": "https://0g.ai/arena/zero-cup",
+   "authority": "official",
+   "title": "0G Zero Cup — Heckle",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "0G",
+   "role": "host",
+   "src": "s1_official",
+   "quote": "876 teams; champion 4lpha AI, runner-up AskZero Nigeria"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "format": "online",
+   "nigeria_link": "global_online",
+   "src": "s1_official",
+   "quote": "876 teams; champion 4lpha AI, runner-up AskZero Nigeria",
+   "entries": [
+    {
+     "src": "s1_official",
+     "quote": "876 teams; champion 4lpha AI, runner-up AskZero Nigeria",
+     "project": "Heckle",
+     "team": "Timothy Popoola (@winsznx)",
+     "summary": "Six AI fan INFTs, Proof of Take locked pre-result in TEE",
+     "mechanism": "guardrail; lock before outcome",
+     "domains": [
+      "AI and agents",
+      "Blockchain"
+     ],
+     "results": [
+      {
+       "type": "semifinalist",
+       "rank": "top_4",
+       "src": [
+        "s1_official"
+       ],
+       "quote": "876 teams; champion 4lpha AI, runner-up AskZero Nigeria",
+       "prize": {
+        "kind": "cash",
+        "amount": 1500,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "s1_official"
+        ],
+        "quote": "876 teams; champion 4lpha AI, runner-up AskZero Nigeria"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "Advertised prize is not proof of receipt"
+ ]
+}

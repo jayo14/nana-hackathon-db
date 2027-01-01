@@ -1,0 +1,62 @@
+{
+ "id": "monad-metropolis",
+ "hackathon": {
+  "name": "Monad Metropolis",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "s1_independent": {
+   "url": "https://tree.news/news/meet-the-metropolis-winners-metropolis-is-monads-global-hackathon-with-over-g3zsmt1wp6l3",
+   "authority": "independent",
+   "title": "Monad Metropolis — Spoke",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Monad",
+   "role": "host",
+   "src": "s1_independent",
+   "quote": "Tab 1st, Spoke 2nd, Trendr 3rd in Nansen bounty"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "format": "global online",
+   "nigeria_link": "global_online_nigerian_winner",
+   "src": "s1_independent",
+   "quote": "Tab 1st, Spoke 2nd, Trendr 3rd in Nansen bounty",
+   "entries": [
+    {
+     "src": "s1_independent",
+     "quote": "Tab 1st, Spoke 2nd, Trendr 3rd in Nansen bounty",
+     "project": "Spoke",
+     "team": "dreyethh; enochid",
+     "summary": "",
+     "mechanism": "",
+     "domains": [
+      "Blockchain"
+     ],
+     "results": [
+      {
+       "type": "bounty_nansen",
+       "rank": 2,
+       "src": [
+        "s1_independent"
+       ],
+       "quote": "Tab 1st, Spoke 2nd, Trendr 3rd in Nansen bounty"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "Organiser post via mirror"
+ ]
+}

@@ -1,0 +1,17 @@
+# Global collection
+
+Verified global (non-Nigeria-held) hackathon results, kept separate from the Nigerian
+records in `data/collection/events/` for mechanism borrowing. Same JSON schema:
+`id`, `hackathon`, `sources` (url/authority/title/checked), `organisers`, `editions[]`
+with `entries[]` and `results[]`, `conflicts`, `unknown`.
+
+Rules:
+- Only results verified against an official/organiser/independent source are added here.
+  Self-reported claims stay out until verified; a claim is not a result.
+- Prize `state: awarded` means the official prize for the placing; it is not proof of receipt.
+  `state: claimed` means self-reported/advertised only.
+- Unknown outcome is not a loss. Winner-only additions are a biased sample.
+
+Added 2027-01-01 from the Enoch Idowu (@enochidx) / Tim (@winsznx) winner study:
+10 verified global results. Squad Hackathon 3.0 (Guild, 1st) already exists in the
+Nigerian collection and was not duplicated.

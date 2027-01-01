@@ -1,0 +1,60 @@
+{
+ "id": "colosseum-breakout",
+ "hackathon": {
+  "name": "Solana Breakout Hackathon",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "s1_official": {
+   "url": "https://blog.colosseum.com/announcing-the-winners-of-the-solana-breakout-hackathon/",
+   "authority": "official",
+   "title": "Solana Breakout Hackathon — Remlo",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Colosseum",
+   "role": "host",
+   "src": "s1_official",
+   "quote": "Honorable mention no prize; not in Wrapped 23"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "format": "online",
+   "nigeria_link": "global_online",
+   "src": "s1_official",
+   "quote": "Honorable mention no prize; not in Wrapped 23",
+   "entries": [
+    {
+     "src": "s1_official",
+     "quote": "Honorable mention no prize; not in Wrapped 23",
+     "project": "Remlo",
+     "team": "Timothy Popoola (@winsznx)",
+     "summary": "Borderless enterprise payroll HTTP 402",
+     "mechanism": "guardrail",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "honorable_mention_stablecoins",
+       "rank": "placed_unranked",
+       "src": [
+        "s1_official"
+       ],
+       "quote": "Honorable mention no prize; not in Wrapped 23"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": []
+}

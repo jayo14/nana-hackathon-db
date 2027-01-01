@@ -1,0 +1,72 @@
+{
+ "id": "jupiter-bounty",
+ "hackathon": {
+  "name": "Jupiter Not Your Regular Bounty",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "s1_official": {
+   "url": "https://developers.jup.ag/changelog/2026-06",
+   "authority": "official",
+   "title": "Jupiter Not Your Regular Bounty — Artomik",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Jupiter",
+   "role": "host",
+   "src": "s1_official",
+   "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "format": "online",
+   "nigeria_link": "global_online",
+   "src": "s1_official",
+   "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel",
+   "entries": [
+    {
+     "src": "s1_official",
+     "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel",
+     "project": "Artomik",
+     "team": "Timothy Popoola (@winsznx)",
+     "summary": "DX report bounty, 258 entries",
+     "mechanism": "",
+     "domains": [
+      "Blockchain"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 3,
+       "src": [
+        "s1_official"
+       ],
+       "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel",
+       "prize": {
+        "kind": "cash",
+        "amount": 500,
+        "currency": "jupUSD",
+        "state": "awarded",
+        "src": [
+         "s1_official"
+        ],
+        "quote": "Timothy Popoola named winner; same as DX bounty, do not double-count Frontier Sidetrack relabel"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "Advertised prize is not proof of receipt"
+ ]
+}

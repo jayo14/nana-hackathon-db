@@ -1,0 +1,61 @@
+{
+ "id": "flip-the-switch",
+ "hackathon": {
+  "name": "Flip the Switch (WeMakeDevs x Switch)",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "s1_official": {
+   "url": "https://www.wemakedevs.org/winsznx",
+   "authority": "official",
+   "title": "Flip the Switch (WeMakeDevs x Switch) — Reissue",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "WeMakeDevs",
+   "role": "host",
+   "src": "s1_official",
+   "quote": "Top20 Projects verified; Top5 Post social side-track unverified; Dibs/CareCircle won $2k tracks"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "format": "online",
+   "nigeria_link": "global_online",
+   "src": "s1_official",
+   "quote": "Top20 Projects verified; Top5 Post social side-track unverified; Dibs/CareCircle won $2k tracks",
+   "entries": [
+    {
+     "src": "s1_official",
+     "quote": "Top20 Projects verified; Top5 Post social side-track unverified; Dibs/CareCircle won $2k tracks",
+     "project": "Reissue",
+     "team": "Timothy Popoola (@winsznx)",
+     "summary": "Invoice vs packing-list mismatch agent team in Slack/Telegram",
+     "mechanism": "named_operator workflow",
+     "domains": [
+      "AI and agents",
+      "Commerce"
+     ],
+     "results": [
+      {
+       "type": "top_20_projects+top_5_post",
+       "rank": "top_20",
+       "src": [
+        "s1_official"
+       ],
+       "quote": "Top20 Projects verified; Top5 Post social side-track unverified; Dibs/CareCircle won $2k tracks"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": []
+}

@@ -1,0 +1,73 @@
+{
+ "id": "nervos-fiber",
+ "hackathon": {
+  "name": "Nervos Fiber Gone in 60ms Infrastructure Hackathon",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "s1_official": {
+   "url": "https://talk.nervos.org/t/gone-in-60ms-fiber-network-infrastructure-hackathon-results/10671",
+   "authority": "official",
+   "title": "Nervos Fiber Gone in 60ms Infrastructure Hackathon — Clasp",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Nervos Community Catalyst / CKBoost",
+   "role": "host",
+   "src": "s1_official",
+   "quote": "Judges: complete demonstrable verifiable closed loop. FiberGuard Session look-alike 3rd in category"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "format": "online",
+   "nigeria_link": "global_online_nigerian_winner",
+   "src": "s1_official",
+   "quote": "Judges: complete demonstrable verifiable closed loop. FiberGuard Session look-alike 3rd in category",
+   "entries": [
+    {
+     "src": "s1_official",
+     "quote": "Judges: complete demonstrable verifiable closed loop. FiberGuard Session look-alike 3rd in category",
+     "project": "Clasp",
+     "team": "Enoch Idowu (@enochidx/@dreyethh)",
+     "summary": "Scoped revocable wallet sessions so apps/agents never hold permanent Fiber credentials",
+     "mechanism": "guardrail_before_action; policy engine; allow-listed gateway; TS SDK",
+     "domains": [
+      "Blockchain",
+      "Cybersecurity"
+     ],
+     "results": [
+      {
+       "type": "overall_and_category",
+       "rank": 1,
+       "src": [
+        "s1_official"
+       ],
+       "quote": "Judges: complete demonstrable verifiable closed loop. FiberGuard Session look-alike 3rd in category",
+       "prize": {
+        "kind": "cash",
+        "amount": 5000,
+        "currency": "USD",
+        "state": "awarded",
+        "src": [
+         "s1_official"
+        ],
+        "quote": "Judges: complete demonstrable verifiable closed loop. FiberGuard Session look-alike 3rd in category"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "Next CKBoost campaign expected early Jan 2027"
+ ]
+}

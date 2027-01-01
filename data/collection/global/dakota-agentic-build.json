@@ -1,0 +1,72 @@
+{
+ "id": "dakota-agentic-build",
+ "hackathon": {
+  "name": "Dakota Agentic Build",
+  "aliases": [],
+  "recurrence": "unknown",
+  "first_known_year": 2026
+ },
+ "sources": {
+  "s1_organiser": {
+   "url": "https://www.linkedin.com/posts/dakotahq_the-neobank-for-esports-guilds-activity-7480637112317464576-NlHE",
+   "authority": "organiser",
+   "title": "Dakota Agentic Build — GuildPay",
+   "checked": "2027-01-01"
+  }
+ },
+ "organisers": [
+  {
+   "name": "Dakota",
+   "role": "host",
+   "src": "s1_organiser",
+   "quote": "Organiser confirmed first place; $27500 prize self-reported only, no official prize found"
+  }
+ ],
+ "editions": [
+  {
+   "label": "2026",
+   "year": 2026,
+   "format": "online",
+   "nigeria_link": "global_online_nigerian_winner",
+   "src": "s1_organiser",
+   "quote": "Organiser confirmed first place; $27500 prize self-reported only, no official prize found",
+   "entries": [
+    {
+     "src": "s1_organiser",
+     "quote": "Organiser confirmed first place; $27500 prize self-reported only, no official prize found",
+     "project": "GuildPay",
+     "team": "Enoch Idowu (@enochidx/@dreyethh)",
+     "summary": "Neobank for esports guilds: KYB, USD/USDC treasury, ACH player payouts on Dakota rails",
+     "mechanism": "sponsor_api_in_core; built in 2h vs 9h bar; named_user",
+     "domains": [
+      "Fintech"
+     ],
+     "results": [
+      {
+       "type": "overall",
+       "rank": 1,
+       "src": [
+        "s1_organiser"
+       ],
+       "quote": "Organiser confirmed first place; $27500 prize self-reported only, no official prize found",
+       "prize": {
+        "kind": "cash",
+        "amount": 27500,
+        "currency": "USD",
+        "state": "claimed",
+        "src": [
+         "s1_organiser"
+        ],
+        "quote": "Organiser confirmed first place; $27500 prize self-reported only, no official prize found"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "unknown": [
+  "Other winners unknown; 2027 no edition announced"
+ ]
+}
