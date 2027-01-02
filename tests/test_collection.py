@@ -33,6 +33,23 @@ def test_collection_loads_as_candidates_without_people(db, tmp_path):
     assert db.scalar(select(func.count()).select_from(Person)) == 0
 
 
+def test_global_records_load_as_candidates_without_people(db, tmp_path):
+    shutil.copytree(COLLECTION_DIR / "global", tmp_path / "events")
+    public = [
+        event
+        for event in load_events(tmp_path)
+        if any("url" in event["sources"][e["src"]] for e in event["editions"])
+    ]
+    counts = load(db, tmp_path)
+
+    entries = [x for event in public for e in event["editions"] for x in e["entries"]]
+    assert public and counts["hackathon"] == len(public)
+    assert counts["result"] == sum(len(x["results"]) for x in entries)
+    for model in RECORD_TYPES.values():
+        assert set(db.scalars(select(model.review_state))) <= {ReviewState.CANDIDATE}
+    assert db.scalar(select(func.count()).select_from(Person)) == 0
+
+
 def test_hackaholics_covers_every_edition_from_the_first():
     event = json.loads((COLLECTION_DIR / "events" / "hackaholics.json").read_text())
     labels = [e["label"] for e in event["editions"]]
