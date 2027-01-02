@@ -27,7 +27,7 @@
    "label": "2026",
    "year": 2026,
    "format": "virtual",
-   "nigeria_link": "global_online_nigerian_winner",
+   "nigeria_link": "international_with_participation",
    "src": "s1_official",
    "quote": "Judges: complete demonstrable verifiable closed loop. FiberGuard Session look-alike 3rd in category",
    "entries": [
@@ -43,7 +43,7 @@
      ],
      "results": [
       {
-       "type": "overall_and_category",
+       "type": "overall",
        "rank": 1,
        "src": [
         "s1_official"
@@ -67,6 +67,7 @@
  ],
  "conflicts": [],
  "unknown": [
-  "Next CKBoost campaign expected early Jan 2027"
+  "Next CKBoost campaign expected early Jan 2027",
+  "Also recorded as a category win; the category name was not kept"
  ]
 }

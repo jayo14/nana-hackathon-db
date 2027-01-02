@@ -27,7 +27,7 @@
    "label": "2026",
    "year": 2026,
    "format": "virtual",
-   "nigeria_link": "global_online",
+   "nigeria_link": "international_with_participation",
    "src": "s1_official",
    "quote": "Top20 Projects verified; Top5 Post social side-track unverified; Dibs/CareCircle won $2k tracks",
    "entries": [
@@ -43,8 +43,8 @@
      ],
      "results": [
       {
-       "type": "top_20_projects+top_5_post",
-       "rank": "top_20",
+       "type": "unknown",
+       "category": "Top 20 projects",
        "src": [
         "s1_official"
        ],

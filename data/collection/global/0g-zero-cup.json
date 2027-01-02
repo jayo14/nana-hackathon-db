@@ -27,7 +27,7 @@
    "label": "2026",
    "year": 2026,
    "format": "virtual",
-   "nigeria_link": "global_online",
+   "nigeria_link": "international_with_participation",
    "src": "s1_official",
    "quote": "876 teams; champion 4lpha AI, runner-up AskZero Nigeria",
    "entries": [
@@ -43,8 +43,8 @@
      ],
      "results": [
       {
-       "type": "semifinalist",
-       "rank": "top_4",
+       "type": "unknown",
+       "category": "Semi-finalist (top 4)",
        "src": [
         "s1_official"
        ],

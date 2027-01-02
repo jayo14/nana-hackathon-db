@@ -9,7 +9,9 @@ Rules:
 - Only results verified against an official/organiser/independent source are added here.
   Self-reported claims stay out until verified; a claim is not a result.
 - Prize `state: awarded` means the official prize for the placing; it is not proof of receipt.
-  `state: claimed` means self-reported/advertised only.
+  `state: unknown` means the amount is self-reported or unconfirmed; `unknown` says why.
+- Placings that fit no database type use `type: unknown`, with the wording in `category`.
+- `nigeria_link` is always `international_with_participation`.
 - People's names and handles are not kept here. Source links that carry one are marked
   `url_withheld`.
 - `format` uses the database values: `physical`, `virtual`, `hybrid` or `unknown`.
