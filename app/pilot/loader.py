@@ -136,6 +136,9 @@ def _load_people(loader: _Event, editions: dict) -> None:
 
 def _load_event(db: Session, event: dict, organisations: dict, counts: Counter) -> None:
     loader = _Event(db, event, counts)
+    if not any(loader.cited(e) for e in event["editions"]):  # every source is withheld
+        counts["skipped_no_public_source"] += 1
+        return
     loader.cache.update(organisations)
     organisers = []
     for item in event["organisers"]:
